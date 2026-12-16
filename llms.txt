@@ -4,6 +4,7 @@
 
 ## Lists
 - [California restricted aquarium species](https://fishlegality.com/california/)
+- [Machine-readable data (JSON)](https://fishlegality.com/data/california.json)
 - [Federal rules](https://fishlegality.com/federal/)
 
 ## Species
@@ -12,26 +13,37 @@
 - [Are blind cave tetras legal in California?](https://fishlegality.com/california/banded-tetra/): Restricted in California
 - [Are gars legal in California?](https://fishlegality.com/california/gar/): Restricted in California
 - [Are bowfins legal in California?](https://fishlegality.com/california/bowfin/): Restricted in California
-- [Are livebearers legal in California?](https://fishlegality.com/california/pike-killifish/): Restricted in California
+- [Are pike killifish legal in California?](https://fishlegality.com/california/pike-killifish/): Restricted in California
 - [Are dwarf snakeheads legal in California?](https://fishlegality.com/california/snakehead/): Restricted in CA + federal
 - [Are walking catfish legal in California?](https://fishlegality.com/california/walking-catfish/): Restricted in CA + federal
 - [Are pencil catfish legal in California?](https://fishlegality.com/california/parasitic-catfish/): Restricted in California
 - [Are whale catfish legal in California?](https://fishlegality.com/california/whale-catfish/): Restricted in California
 - [Are stinging catfish legal in California?](https://fishlegality.com/california/stinging-catfish/): Restricted in California
 - [Are freshwater stingrays legal in California?](https://fishlegality.com/california/freshwater-stingray/): Restricted in California
-- [Are bala sharks and red-tailed sharks legal in California?](https://fishlegality.com/california/freshwater-shark-carcharhinus/): Restricted in California
-- [Are fire eels legal in California?](https://fishlegality.com/california/freshwater-eel-anguilla/): Restricted in California
-- [Are flowerhorns legal in California?](https://fishlegality.com/california/tilapia/): Restricted in California
+- [Are bull sharks legal to keep in California?](https://fishlegality.com/california/freshwater-shark-carcharhinus/): Restricted in California
+- [Are freshwater eels (Anguilla) legal in California?](https://fishlegality.com/california/freshwater-eel-anguilla/): Restricted in California
+- [Is tilapia legal to keep in California?](https://fishlegality.com/california/tilapia/): Restricted in California
 - [Can I keep a barramundi in an aquarium in California?](https://fishlegality.com/california/barramundi/): Restricted in California
 - [Are golden orfe legal in California?](https://fishlegality.com/california/asian-carp-and-ide/): Restricted in CA + federal
 - [Are pike legal in California?](https://fishlegality.com/california/other-restricted-fish/): Restricted in California
 - [Are axolotls legal in California?](https://fishlegality.com/california/axolotl/): Restricted in California
-- [Are African dwarf frogs legal in California?](https://fishlegality.com/california/african-clawed-frog/): Restricted in California
+- [Are African clawed frogs legal in California?](https://fishlegality.com/california/african-clawed-frog/): Restricted in California
 - [Are dwarf crayfish (CPO) legal in California?](https://fishlegality.com/california/crayfish/): Restricted in California
-- [Are vampire crabs legal in California?](https://fishlegality.com/california/mitten-crab/): Restricted in CA + federal
-- [Are mystery snails legal in California?](https://fishlegality.com/california/apple-snail/): Restricted in California
-- [What should I do if I find a mussel on a moss ball?](https://fishlegality.com/california/zebra-mussel/): Restricted in CA + federal
+- [Are mitten crabs legal in California?](https://fishlegality.com/california/mitten-crab/): Restricted in CA + federal
+- [Are apple snails legal in California?](https://fishlegality.com/california/apple-snail/): Restricted in California
+- [Are pond mussels legal in California?](https://fishlegality.com/california/zebra-mussel/): Restricted in CA + federal
 - [Are Asian arowanas legal in the US?](https://fishlegality.com/california/asian-arowana/): Federally prohibited
+- [Are flowerhorns legal in California?](https://fishlegality.com/california/flowerhorn/): Not named in CA restricted list
+- [Are pacu legal in California?](https://fishlegality.com/california/pacu/): Not named in CA restricted list
+- [Are silver arowanas legal in California?](https://fishlegality.com/california/silver-arowana/): Not named in CA restricted list
+- [Are African dwarf frogs legal in California?](https://fishlegality.com/california/african-dwarf-frog/): Not named in CA restricted list
+- [Are mystery snails legal in California?](https://fishlegality.com/california/mystery-snail/): Not named in CA restricted list
+- [Are koi legal in California?](https://fishlegality.com/california/koi-and-goldfish/): Not named in CA restricted list
+- [Are redclaw crayfish legal in California?](https://fishlegality.com/california/redclaw-crayfish/): Not named in CA restricted list
+- [Are bichirs legal in California?](https://fishlegality.com/california/bichir/): Not named in CA restricted list
+- [Are red-tailed catfish legal in California?](https://fishlegality.com/california/red-tailed-catfish/): Not named in CA restricted list
+- [Are peacock bass legal in California?](https://fishlegality.com/california/peacock-bass/): Not named in CA restricted list
+- [Are vampire crabs legal in California?](https://fishlegality.com/california/vampire-crab/): Not named in CA restricted list
 
 ## About
 - [About and corrections](https://fishlegality.com/about/)

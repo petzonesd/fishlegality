@@ -1,0 +1,603 @@
+{
+ "name": "Fish Legality",
+ "jurisdiction": "California, USA",
+ "checked": "2026-12-16",
+ "license": "CC BY 4.0, attribute fishlegality.com",
+ "sources": {
+  "ca": "https://www.law.cornell.edu/regulations/california/14-CCR-671",
+  "federal": "https://www.law.cornell.edu/cfr/text/50/16.13"
+ },
+ "entries": [
+  {
+   "slug": "piranha",
+   "url": "https://fishlegality.com/california/piranha/",
+   "name": "Piranhas",
+   "taxon": "Pygocentrus, Serrasalmus, Pygopristis (plus older genus names Serrasalmo, Taddyella, Rooseveltiella)",
+   "group": "Fish",
+   "status": "restricted",
+   "california": "14 CCR §671(c), family Characidae: all species of the piranha genera are listed as detrimental.",
+   "federal": null,
+   "also_known_as": [
+    "red-bellied piranha",
+    "black piranha",
+    "Serrasalmus",
+    "Pygocentrus"
+   ]
+  },
+  {
+   "slug": "wolf-fish",
+   "url": "https://fishlegality.com/california/wolf-fish/",
+   "name": "Wolf fish (Hoplias malabaricus)",
+   "taxon": "Hoplias malabaricus",
+   "group": "Fish",
+   "status": "restricted",
+   "california": "14 CCR §671(c), family Characidae: Hoplias malabaricus is listed as detrimental.",
+   "federal": null,
+   "also_known_as": [
+    "trahira",
+    "tiger wolf fish"
+   ]
+  },
+  {
+   "slug": "banded-tetra",
+   "url": "https://fishlegality.com/california/banded-tetra/",
+   "name": "Banded tetra (Astyanax fasciatus)",
+   "taxon": "Astyanax fasciatus",
+   "group": "Fish",
+   "status": "restricted",
+   "california": "14 CCR §671(c), family Characidae: Astyanax fasciatus is listed as detrimental.",
+   "federal": null,
+   "also_known_as": [
+    "Astyanax fasciatus",
+    "Mexican tetra",
+    "blind cave tetra"
+   ]
+  },
+  {
+   "slug": "gar",
+   "url": "https://fishlegality.com/california/gar/",
+   "name": "Gars (all species)",
+   "taxon": "Family Lepisosteidae, all species",
+   "group": "Fish",
+   "status": "restricted",
+   "california": "14 CCR §671(c), family Lepisosteidae: all species listed as detrimental.",
+   "federal": null,
+   "also_known_as": [
+    "alligator gar",
+    "Florida gar",
+    "spotted gar",
+    "longnose gar",
+    "Lepisosteus",
+    "Atractosteus"
+   ]
+  },
+  {
+   "slug": "bowfin",
+   "url": "https://fishlegality.com/california/bowfin/",
+   "name": "Bowfin (Amia)",
+   "taxon": "Family Amiidae, all species",
+   "group": "Fish",
+   "status": "restricted",
+   "california": "14 CCR §671(c), family Amiidae: all species listed as detrimental.",
+   "federal": null,
+   "also_known_as": [
+    "Amia calva",
+    "dogfish",
+    "mudfish"
+   ]
+  },
+  {
+   "slug": "pike-killifish",
+   "url": "https://fishlegality.com/california/pike-killifish/",
+   "name": "Pike killifish (Belonesox belizanus)",
+   "taxon": "Belonesox belizanus",
+   "group": "Fish",
+   "status": "restricted",
+   "california": "14 CCR §671(c), family Poeciliidae: Belonesox belizanus listed as detrimental.",
+   "federal": null,
+   "also_known_as": [
+    "pike livebearer",
+    "Belonesox"
+   ]
+  },
+  {
+   "slug": "snakehead",
+   "url": "https://fishlegality.com/california/snakehead/",
+   "name": "Snakeheads (all species)",
+   "taxon": "Family Channidae, all species",
+   "group": "Fish",
+   "status": "both",
+   "california": "14 CCR §671(c), family Channidae: all species listed as detrimental.",
+   "federal": "50 CFR §16.13: Channa and Parachanna species are listed as injurious wildlife under the Lacey Act, which bars import and interstate transport.",
+   "also_known_as": [
+    "Channa",
+    "Parachanna",
+    "dwarf snakehead",
+    "Channa gachua",
+    "Channa andrao",
+    "Channa pulchra",
+    "rainbow snakehead"
+   ]
+  },
+  {
+   "slug": "walking-catfish",
+   "url": "https://fishlegality.com/california/walking-catfish/",
+   "name": "Walking catfish (Clarias)",
+   "taxon": "Clarias, Dinotopterus, Heterobranchus (family Clariidae)",
+   "group": "Fish",
+   "status": "both",
+   "california": "14 CCR §671(c), family Clariidae: all species of Clarias, Dinotopterus and Heterobranchus listed as detrimental.",
+   "federal": "50 CFR §16.13: the whole family Clariidae is listed as injurious wildlife.",
+   "also_known_as": [
+    "Clarias batrachus",
+    "albino walking catfish",
+    "Heterobranchus",
+    "Dinotopterus"
+   ]
+  },
+  {
+   "slug": "parasitic-catfish",
+   "url": "https://fishlegality.com/california/parasitic-catfish/",
+   "name": "Parasitic catfish / candiru (Trichomycteridae)",
+   "taxon": "Family Trichomycteridae (Pygidiidae), all species",
+   "group": "Fish",
+   "status": "restricted",
+   "california": "14 CCR §671(c), family Trichomycteridae: all species listed as detrimental.",
+   "federal": null,
+   "also_known_as": [
+    "candiru",
+    "pencil catfish",
+    "Trichomycterus",
+    "Vandellia"
+   ]
+  },
+  {
+   "slug": "whale-catfish",
+   "url": "https://fishlegality.com/california/whale-catfish/",
+   "name": "Whalelike catfish (Cetopsidae)",
+   "taxon": "Family Cetopsidae, all species",
+   "group": "Fish",
+   "status": "restricted",
+   "california": "14 CCR §671(c), family Cetopsidae: all species listed as detrimental.",
+   "federal": null,
+   "also_known_as": [
+    "whale catfish",
+    "Cetopsis"
+   ]
+  },
+  {
+   "slug": "stinging-catfish",
+   "url": "https://fishlegality.com/california/stinging-catfish/",
+   "name": "Stinging / airsac catfish (Heteropneustes)",
+   "taxon": "Family Heteropneustidae (Saccobranchidae), all species",
+   "group": "Fish",
+   "status": "restricted",
+   "california": "14 CCR §671(c), family Heteropneustidae: all species listed as detrimental.",
+   "federal": null,
+   "also_known_as": [
+    "Heteropneustes fossilis",
+    "fossil cat",
+    "Asian stinging catfish"
+   ]
+  },
+  {
+   "slug": "freshwater-stingray",
+   "url": "https://fishlegality.com/california/freshwater-stingray/",
+   "name": "Freshwater stingrays (Potamotrygonidae)",
+   "taxon": "Family Potamotrygonidae, all species",
+   "group": "Fish",
+   "status": "restricted",
+   "california": "14 CCR §671(c), family Potamotrygonidae: all species listed as detrimental.",
+   "federal": null,
+   "also_known_as": [
+    "motoro stingray",
+    "Potamotrygon",
+    "river stingray",
+    "polka dot stingray"
+   ]
+  },
+  {
+   "slug": "freshwater-shark-carcharhinus",
+   "url": "https://fishlegality.com/california/freshwater-shark-carcharhinus/",
+   "name": "Requiem sharks (Carcharhinus)",
+   "taxon": "All species of Carcharhinus",
+   "group": "Fish",
+   "status": "restricted",
+   "california": "14 CCR §671(c), family Carcharhinidae: all species of Carcharhinus listed as detrimental.",
+   "federal": null,
+   "also_known_as": [
+    "bull shark",
+    "Carcharhinus leucas"
+   ]
+  },
+  {
+   "slug": "freshwater-eel-anguilla",
+   "url": "https://fishlegality.com/california/freshwater-eel-anguilla/",
+   "name": "Freshwater eels (Anguilla)",
+   "taxon": "All species of Anguilla",
+   "group": "Fish",
+   "status": "restricted",
+   "california": "14 CCR §671(c), family Anguillidae: all species of Anguilla listed as detrimental.",
+   "federal": null,
+   "also_known_as": [
+    "American eel",
+    "European eel",
+    "Japanese eel"
+   ]
+  },
+  {
+   "slug": "tilapia",
+   "url": "https://fishlegality.com/california/tilapia/",
+   "name": "Tilapia (four listed species)",
+   "taxon": "Tilapia sparrmani, Tilapia zillii, Oreochromis aureus, Oreochromis niloticus",
+   "group": "Fish",
+   "status": "restricted",
+   "california": "14 CCR §671(c), family Cichlidae: four tilapia species listed. Permits may be issued for Tilapia zillii in San Bernardino, Los Angeles, Orange, Riverside, San Diego and Imperial counties.",
+   "federal": null,
+   "also_known_as": [
+    "Nile tilapia",
+    "blue tilapia",
+    "redbelly tilapia",
+    "banded tilapia",
+    "Oreochromis"
+   ]
+  },
+  {
+   "slug": "barramundi",
+   "url": "https://fishlegality.com/california/barramundi/",
+   "name": "Barramundi (Lates calcarifer)",
+   "taxon": "Lates calcarifer",
+   "group": "Fish",
+   "status": "restricted",
+   "california": "14 CCR §671(c), family Latidae: Lates calcarifer listed. Permits may be issued under §671.7; live retail sale is allowed for fish of 1-3 lb or 300-500 mm total length.",
+   "federal": null,
+   "also_known_as": [
+    "Asian sea bass"
+   ]
+  },
+  {
+   "slug": "asian-carp-and-ide",
+   "url": "https://fishlegality.com/california/asian-carp-and-ide/",
+   "name": "Grass carp, Asian carps and ide (golden orfe)",
+   "taxon": "Leuciscus idus; Ctenopharyngodon idella; Hypophthalmichthys molitrix, H. harmandi; Aristichthys (Hypophthalmichthys) nobilis; Mylopharyngodon piceus",
+   "group": "Fish",
+   "status": "both",
+   "california": "14 CCR §671(c), family Cyprinidae: these six species listed. Permits may be issued for triploid grass carp under §238.6.",
+   "federal": "50 CFR §16.13: silver, largescale silver, bighead and black carp are listed as injurious wildlife. Ide and grass carp are not on the federal list.",
+   "also_known_as": [
+    "golden orfe",
+    "ide",
+    "Leuciscus idus",
+    "grass carp",
+    "silver carp",
+    "bighead carp",
+    "black carp"
+   ]
+  },
+  {
+   "slug": "other-restricted-fish",
+   "url": "https://fishlegality.com/california/other-restricted-fish/",
+   "name": "Other restricted fish (game and food species)",
+   "taxon": "Perca flavescens; Sander vitreus; Esocidae (all pikes); Morone americana, M. chrysops; Ictiobus (all); Aplodinotus grunniens; Dorosoma cepedianum; Cyprinodon variegatus; Salmo salar (Smith River watershed only); all nonnative lampreys",
+   "group": "Fish",
+   "status": "restricted",
+   "california": "14 CCR §671(c): each of these taxa is listed as detrimental.",
+   "federal": null,
+   "also_known_as": [
+    "yellow perch",
+    "walleye",
+    "pike",
+    "white bass",
+    "white perch",
+    "buffalo fish",
+    "freshwater drum",
+    "gizzard shad",
+    "sheepshead minnow",
+    "Atlantic salmon"
+   ]
+  },
+  {
+   "slug": "axolotl",
+   "url": "https://fishlegality.com/california/axolotl/",
+   "name": "Axolotls and tiger salamanders (Ambystoma)",
+   "taxon": "Genus Ambystoma (the regulation names the genus, no species)",
+   "group": "Amphibians",
+   "status": "restricted",
+   "california": "14 CCR §671(c), family Ambystomatidae: the genus Ambystoma is listed as detrimental.",
+   "federal": null,
+   "also_known_as": [
+    "axolotl",
+    "Ambystoma mexicanum",
+    "tiger salamander",
+    "Mexican walking fish"
+   ]
+  },
+  {
+   "slug": "african-clawed-frog",
+   "url": "https://fishlegality.com/california/african-clawed-frog/",
+   "name": "African clawed frogs (Xenopus)",
+   "taxon": "Genus Xenopus",
+   "group": "Amphibians",
+   "status": "restricted",
+   "california": "14 CCR §671(c), family Pipidae: the genus Xenopus is listed as detrimental.",
+   "federal": null,
+   "also_known_as": [
+    "albino clawed frog",
+    "Xenopus laevis"
+   ]
+  },
+  {
+   "slug": "crayfish",
+   "url": "https://fishlegality.com/california/crayfish/",
+   "name": "Crayfish (Cambaridae)",
+   "taxon": "Family Cambaridae, all species except Procambarus clarkii and Orconectes (Faxonius) virilis",
+   "group": "Invertebrates",
+   "status": "restricted",
+   "california": "14 CCR §671(c), family Cambaridae: all species listed as detrimental, except Procambarus clarkii and Orconectes virilis.",
+   "federal": null,
+   "also_known_as": [
+    "dwarf crayfish",
+    "CPO",
+    "Cambarellus patzcuarensis",
+    "blue crayfish",
+    "Procambarus alleni",
+    "marbled crayfish",
+    "Procambarus virginalis"
+   ]
+  },
+  {
+   "slug": "mitten-crab",
+   "url": "https://fishlegality.com/california/mitten-crab/",
+   "name": "Mitten crabs (Eriocheir)",
+   "taxon": "Genus Eriocheir",
+   "group": "Invertebrates",
+   "status": "both",
+   "california": "14 CCR §671(c): all species of Eriocheir listed as detrimental.",
+   "federal": "50 CFR §16.13: genus Eriocheir listed as injurious wildlife.",
+   "also_known_as": [
+    "Chinese mitten crab",
+    "Eriocheir sinensis"
+   ]
+  },
+  {
+   "slug": "apple-snail",
+   "url": "https://fishlegality.com/california/apple-snail/",
+   "name": "Channeled apple snail (Pomacea canaliculata)",
+   "taxon": "Pomacea canaliculata",
+   "group": "Invertebrates",
+   "status": "restricted",
+   "california": "14 CCR §671(c), class Gastropoda: Pomacea canaliculata listed as detrimental.",
+   "federal": null,
+   "also_known_as": [
+    "apple snail",
+    "Pomacea canaliculata",
+    "golden apple snail"
+   ]
+  },
+  {
+   "slug": "zebra-mussel",
+   "url": "https://fishlegality.com/california/zebra-mussel/",
+   "name": "Zebra, quagga, golden and pond mussels",
+   "taxon": "Genus Dreissena; genus Limnoperna (incl. golden mussel, L. fortunei); genus Sinanodonta (pond mussels); genus Xenostrobus (axe-head mussels)",
+   "group": "Invertebrates",
+   "status": "both",
+   "california": "14 CCR §671(c), class Bivalvia: Dreissena and golden mussel are listed as detrimental. In October 2025 the Fish and Game Commission adopted an amendment adding the Limnoperna, Sinanodonta and Xenostrobus genera (and the European green crab, Carcinus maenas).",
+   "federal": "50 CFR §16.13: genus Dreissena listed as injurious wildlife.",
+   "also_known_as": [
+    "Dreissena",
+    "zebra mussel",
+    "quagga mussel",
+    "golden mussel",
+    "Limnoperna fortunei",
+    "Chinese pond mussel",
+    "Sinanodonta woodiana",
+    "pond mussel",
+    "axe-head mussel",
+    "Xenostrobus",
+    "moss ball mussels"
+   ]
+  },
+  {
+   "slug": "asian-arowana",
+   "url": "https://fishlegality.com/california/asian-arowana/",
+   "name": "Asian arowana (Scleropages formosus)",
+   "taxon": "Scleropages formosus",
+   "group": "Fish",
+   "status": "federal",
+   "california": "Not named in 14 CCR §671 as of the check date.",
+   "federal": "Listed as Endangered under the US Endangered Species Act since 1976. Import and interstate commerce are prohibited, including captive-bred, microchipped fish from CITES-registered farms.",
+   "also_known_as": [
+    "dragon fish",
+    "super red arowana",
+    "Asian bonytongue",
+    "golden arowana"
+   ]
+  },
+  {
+   "slug": "flowerhorn",
+   "url": "https://fishlegality.com/california/flowerhorn/",
+   "name": "Flowerhorn cichlids",
+   "taxon": "Hybrid cichlids (mostly Amphilophus, Vieja and Paraneetroplus lineage)",
+   "group": "Fish",
+   "status": "not-listed",
+   "california": "Not named in 14 CCR §671 as of the check date.",
+   "federal": null,
+   "also_known_as": [
+    "flowerhorn",
+    "louhan",
+    "kamfa",
+    "zhen zhu",
+    "kml",
+    "srd"
+   ]
+  },
+  {
+   "slug": "pacu",
+   "url": "https://fishlegality.com/california/pacu/",
+   "name": "Pacu",
+   "taxon": "Piaractus and Colossoma",
+   "group": "Fish",
+   "status": "not-listed",
+   "california": "Not named in 14 CCR §671 as of the check date.",
+   "federal": null,
+   "also_known_as": [
+    "red-bellied pacu",
+    "black pacu",
+    "Piaractus",
+    "Colossoma",
+    "tambaqui"
+   ]
+  },
+  {
+   "slug": "silver-arowana",
+   "url": "https://fishlegality.com/california/silver-arowana/",
+   "name": "Silver arowana",
+   "taxon": "Osteoglossum bicirrhosum, O. ferreirai",
+   "group": "Fish",
+   "status": "not-listed",
+   "california": "Not named in 14 CCR §671 as of the check date.",
+   "federal": null,
+   "also_known_as": [
+    "silver arowana",
+    "black arowana",
+    "Osteoglossum bicirrhosum",
+    "Osteoglossum ferreirai"
+   ]
+  },
+  {
+   "slug": "african-dwarf-frog",
+   "url": "https://fishlegality.com/california/african-dwarf-frog/",
+   "name": "African dwarf frogs",
+   "taxon": "Hymenochirus",
+   "group": "Amphibians",
+   "status": "not-listed",
+   "california": "Not named in 14 CCR §671 as of the check date.",
+   "federal": null,
+   "also_known_as": [
+    "ADF",
+    "Hymenochirus",
+    "dwarf clawed frog"
+   ]
+  },
+  {
+   "slug": "mystery-snail",
+   "url": "https://fishlegality.com/california/mystery-snail/",
+   "name": "Mystery snails (Pomacea diffusa)",
+   "taxon": "Pomacea diffusa",
+   "group": "Invertebrates",
+   "status": "not-listed",
+   "california": "Not named in 14 CCR §671 as of the check date.",
+   "federal": null,
+   "also_known_as": [
+    "mystery snail",
+    "spike-topped apple snail",
+    "Pomacea diffusa",
+    "Pomacea bridgesii"
+   ]
+  },
+  {
+   "slug": "koi-and-goldfish",
+   "url": "https://fishlegality.com/california/koi-and-goldfish/",
+   "name": "Koi and goldfish",
+   "taxon": "Cyprinus carpio / C. rubrofuscus (koi); Carassius auratus (goldfish)",
+   "group": "Fish",
+   "status": "not-listed",
+   "california": "Not named in 14 CCR §671 as of the check date.",
+   "federal": null,
+   "also_known_as": [
+    "koi",
+    "goldfish",
+    "Cyprinus rubrofuscus",
+    "Carassius auratus",
+    "butterfly koi",
+    "fancy goldfish"
+   ]
+  },
+  {
+   "slug": "redclaw-crayfish",
+   "url": "https://fishlegality.com/california/redclaw-crayfish/",
+   "name": "Redclaw and other Cherax crayfish",
+   "taxon": "Genus Cherax (family Parastacidae)",
+   "group": "Invertebrates",
+   "status": "not-listed",
+   "california": "Not named in 14 CCR §671 as of the check date.",
+   "federal": "Cherax destructor (common yabby) is listed as injurious under 50 CFR §16.13. Other Cherax species are not.",
+   "also_known_as": [
+    "redclaw",
+    "Cherax quadricarinatus",
+    "Cherax",
+    "blue moon crayfish",
+    "yabby",
+    "Cherax destructor"
+   ]
+  },
+  {
+   "slug": "bichir",
+   "url": "https://fishlegality.com/california/bichir/",
+   "name": "Bichirs and rope fish",
+   "taxon": "Family Polypteridae (Polypterus, Erpetoichthys)",
+   "group": "Fish",
+   "status": "not-listed",
+   "california": "Not named in 14 CCR §671 as of the check date.",
+   "federal": null,
+   "also_known_as": [
+    "bichir",
+    "Polypterus",
+    "senegal bichir",
+    "ornate bichir",
+    "rope fish",
+    "reedfish",
+    "Erpetoichthys"
+   ]
+  },
+  {
+   "slug": "red-tailed-catfish",
+   "url": "https://fishlegality.com/california/red-tailed-catfish/",
+   "name": "Red-tailed catfish",
+   "taxon": "Phractocephalus hemioliopterus",
+   "group": "Fish",
+   "status": "not-listed",
+   "california": "Not named in 14 CCR §671 as of the check date.",
+   "federal": null,
+   "also_known_as": [
+    "RTC",
+    "Phractocephalus hemioliopterus"
+   ]
+  },
+  {
+   "slug": "peacock-bass",
+   "url": "https://fishlegality.com/california/peacock-bass/",
+   "name": "Peacock bass (Cichla)",
+   "taxon": "Genus Cichla",
+   "group": "Fish",
+   "status": "not-listed",
+   "california": "Not named in 14 CCR §671 as of the check date.",
+   "federal": null,
+   "also_known_as": [
+    "peacock bass",
+    "Cichla ocellaris",
+    "Cichla temensis",
+    "tucunaré"
+   ]
+  },
+  {
+   "slug": "vampire-crab",
+   "url": "https://fishlegality.com/california/vampire-crab/",
+   "name": "Vampire crabs and other aquarium crabs",
+   "taxon": "Geosesarma, Perisesarma/Chiromantes, Limnopilos and others",
+   "group": "Invertebrates",
+   "status": "not-listed",
+   "california": "Not named in 14 CCR §671 as of the check date.",
+   "federal": null,
+   "also_known_as": [
+    "vampire crab",
+    "Geosesarma",
+    "red claw crab",
+    "Perisesarma",
+    "thai micro crab",
+    "fiddler crab",
+    "panther crab"
+   ]
+  }
+ ]
+}

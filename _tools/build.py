@@ -2,7 +2,7 @@
 import html, json, os, sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from data import SPECIES, CHECKED, CHECKED_HUMAN, CCR, CFR, CDFW  # noqa: E402
+from data import SPECIES, CHECKED, CHECKED_HUMAN, CCR, CFR, CDFW, FGC6400  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE = "https://fishlegality.com"
@@ -13,7 +13,7 @@ STATUS = {
     "restricted": ("Restricted in California", "stamp-ca", "CA restricted"),
     "federal": ("Federally prohibited", "stamp-fed", "Federal"),
     "both": ("Restricted in CA + federal", "stamp-both", "CA + federal"),
-    "not-listed": ("Not listed", "stamp-ok", "Not listed"),
+    "not-listed": ("Not named in CA restricted list", "stamp-ok", "Not named"),
 }
 
 FAMILY = [
@@ -53,7 +53,7 @@ def page(path, title, desc, body, schema, crumbs=None):
 <title>{e(title)}</title><meta name="description" content="{e(desc)}"><link rel="canonical" href="{url}">
 <meta property="og:type" content="website"><meta property="og:site_name" content="{NAME}"><meta property="og:title" content="{e(title)}">
 <meta property="og:description" content="{e(desc)}"><meta property="og:url" content="{url}">
-<meta name="twitter:card" content="summary"><meta name="twitter:title" content="{e(title)}"><meta name="twitter:description" content="{e(desc)}">
+<meta property="og:image" content="{SITE}/og.png"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="{SITE}/og.png"><meta name="twitter:title" content="{e(title)}"><meta name="twitter:description" content="{e(desc)}">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">{FONTS}<link rel="stylesheet" href="/style.css">{ld}</head>
 <body>{nav}<main>{crumb_html}{body}</main>{foot}</body></html>'''
     out = os.path.join(ROOT, path.strip("/"), "index.html") if path != "/" else os.path.join(ROOT, "index.html")
@@ -91,16 +91,26 @@ for s in SPECIES:
             f"<li><strong>{e(n)}</strong> — {e(t)}</li>" for n, t in s["alts"]) + "</ul>"
     faqs = "<h2>Questions</h2>" + "".join(f"<details open><summary>{e(q)}</summary><p>{e(a)}</p></details>" for q, a in s["faqs"])
     sources = [("14 CCR §671, restricted species (Cornell LII)", CCR), ("CDFW Restricted Species Permits", CDFW)]
-    if s["fed"]:
+    if s["fed"] and s["status"] == "not-listed":
+        sources.append(("50 CFR §16.13, injurious fish, mollusks and crustaceans", CFR))
+    elif s["fed"]:
         sources.append(("50 CFR §16.13, injurious fish, mollusks and crustaceans", CFR) if "16.13" in (s["fed"] or "") else
                        ("USAQUA notice on the Asian arowana ESA listing (Amazonas, Feb 2026)", "https://www.amazonasmagazine.com/2026/02/20/alert-usaqua-files-intent-to-sue-after-us-fish-wildlife-service-fails-to-consider-allowing-imports-of-captive-bred-asian-arowana-from-cites-registered-facilities/"))
+    sources += s.get("src", [])
+    if s["status"] == "not-listed":
+        sources.append(("California Fish and Game Code §6400 (release into state waters)", FGC6400))
     src = "<h2>Sources</h2><ul class=\"src\">" + "".join(f'<li><a href="{u}">{e(n)}</a></li>' for n, u in sources) + "</ul>"
     aka = ", ".join(s["aka"])
+    note = ""
+    if s["status"] == "not-listed":
+        note = ('<aside class="note"><strong>"Not named" isn\'t a permit to release.</strong> It is illegal to put any live fish, '
+                'aquatic animal or aquatic plant into California waters without CDFW\'s written permission '
+                f'(<a href="{FGC6400}">Fish and Game Code §6400</a>). If you can\'t keep it anymore, ask a store or club to rehome it.</aside>')
     body = (f'<article class="sp"><p class="kicker">{e(s["group"])} · California</p>'
             f'<h1>{e(verdict_q)}</h1><div class="verdict"><span class="stamp {cls}">{e(label)}</span>'
             f'<p class="lede">{e(s["summary"])}</p></div>'
             f'<table class="facts">{table}</table>'
-            f'<p class="aka"><span>Also searched as:</span> {e(aka)}</p>{alts}{faqs}{src}'
+            f'<p class="aka"><span>Also searched as:</span> {e(aka)}</p>{note}{alts}{faqs}{src}'
             f'<p class="byline">Compiled by Roger Ma, founder of Pet Zone Tropical Fish. Checked against the regulation text on <time datetime="{CHECKED}">{CHECKED_HUMAN}</time>.</p></article>')
     title = f"{verdict_q} | {NAME}"
     desc = (s["summary"][:150].rsplit(" ", 1)[0] + "…") if len(s["summary"]) > 155 else s["summary"]
@@ -155,21 +165,29 @@ home_body = (
     + SEARCH_JS)
 web = {"@context": "https://schema.org", "@type": "WebSite", "name": NAME, "url": SITE + "/", "publisher": ORG,
        "description": "Which aquarium fish, amphibians and invertebrates are restricted in California, with regulation citations."}
-urls.insert(0, page("/", "Is that fish legal in California? Restricted aquarium species | Fish Legality",
+urls.insert(0, page("/", "Is that fish legal in California? | Fish Legality",
                     "Which aquarium fish, axolotls, crayfish and snails are restricted in California under 14 CCR §671, with the regulation each answer comes from.",
                     home_body, [web, faq_schema(home_faqs)]))
 
 # ---------- california hub ----------
 groups = {}
 for s in SPECIES:
-    groups.setdefault(s["group"], []).append(s)
+    if s["status"] != "not-listed":
+        groups.setdefault(s["group"], []).append(s)
+notlisted = [s for s in SPECIES if s["status"] == "not-listed"]
 ca_body = ('<h1>California restricted aquarium species</h1>'
            '<p class="lede">Everything in 14 CCR §671(c) that an aquarium, pond or paludarium keeper is likely to run into, grouped by type. '
            'Section 671 also covers mammals, birds and reptiles, which this site doesn\'t cover.</p>'
            f'<p>Regulation text: <a href="{CCR}">14 CCR §671</a>. Permits: <a href="{CDFW}">CDFW Restricted Species Permits</a>.</p>')
+ca_body += ('<p class="note">Recent change: in October 2025 the Fish and Game Commission adopted an amendment adding the '
+            '<a href="/california/zebra-mussel/">Limnoperna, Sinanodonta (pond mussel) and Xenostrobus mussel genera</a> and the European green crab. '
+            'Some online copies of the regulation may not show it yet.</p>')
 for g, items in groups.items():
     ca_body += f'<h2>{e(g)}</h2><table class="list"><tbody>{table_rows(items)}</tbody></table>'
-urls.append(page("/california/", "California restricted aquarium species list (14 CCR §671) | Fish Legality",
+ca_body += ('<h2>Asked about often, but not named</h2><p>These come up all the time at the counter. None is named in §671 as of the check date, '
+            'but releasing any of them into California waters is still illegal.</p>'
+            f'<table class="list"><tbody>{table_rows(notlisted)}</tbody></table>')
+urls.append(page("/california/", "California restricted aquarium species (14 CCR §671)",
                  "Every aquarium-relevant fish, amphibian, crayfish and snail on California's restricted species list, with citations.",
                  ca_body, [crumbs_schema([("Home", "/"), ("California", "/california/")])],
                  crumbs=[("Home", "/"), ("California", None)]))
@@ -187,7 +205,7 @@ fed_body = ('<h1>Federal rules that apply in every state</h1>'
             '<h2>Endangered Species Act</h2><p>The Asian arowana (Scleropages formosus) has been listed as endangered since 1976. '
             'Import and interstate sale are prohibited, including captive-bred fish from CITES-registered farms.</p>'
             f'<table class="list"><tbody>{table_rows(fed_items)}</tbody></table>')
-urls.append(page("/federal/", "Federal aquarium fish bans: Lacey Act and Endangered Species Act | Fish Legality",
+urls.append(page("/federal/", "Federal aquarium fish bans: Lacey Act and ESA | Fish Legality",
                  "Which aquarium fish and invertebrates are barred nationwide under the Lacey Act injurious wildlife list and the Endangered Species Act.",
                  fed_body, [crumbs_schema([("Home", "/"), ("Federal", "/federal/")])], crumbs=[("Home", "/"), ("Federal", None)]))
 
@@ -218,8 +236,15 @@ open(os.path.join(ROOT, "robots.txt"), "w").write(f"User-agent: *\nAllow: /\n\nS
 open(os.path.join(ROOT, "CNAME"), "w").write("fishlegality.com\n")
 llms = [f"# {NAME}", "", "> Which aquarium fish, amphibians and invertebrates are restricted in California (14 CCR §671) and federally (Lacey Act, ESA), "
         f"with the regulation behind each answer. Run by Pet Zone Tropical Fish, San Diego. Last checked {CHECKED}.", "",
-        "## Lists", f"- [California restricted aquarium species]({SITE}/california/)", f"- [Federal rules]({SITE}/federal/)", "", "## Species"]
+        "## Lists", f"- [California restricted aquarium species]({SITE}/california/)", f"- [Machine-readable data (JSON)]({SITE}/data/california.json)", f"- [Federal rules]({SITE}/federal/)", "", "## Species"]
 llms += [f"- [{s['faqs'][0][0]}]({SITE}/california/{s['slug']}/): {STATUS[s['status']][0]}" for s in SPECIES]
 llms += ["", "## About", f"- [About and corrections]({SITE}/about/)"]
 open(os.path.join(ROOT, "llms.txt"), "w").write("\n".join(llms) + "\n")
+os.makedirs(os.path.join(ROOT, "data"), exist_ok=True)
+json.dump({"name": NAME, "jurisdiction": "California, USA", "checked": CHECKED, "license": "CC BY 4.0, attribute fishlegality.com",
+           "sources": {"ca": CCR, "federal": CFR},
+           "entries": [{"slug": s["slug"], "url": f"{SITE}/california/{s['slug']}/", "name": s["name"], "taxon": s["taxon"],
+                        "group": s["group"], "status": s["status"], "california": s["ca"], "federal": s["fed"],
+                        "also_known_as": s["aka"]} for s in SPECIES]},
+          open(os.path.join(ROOT, "data", "california.json"), "w"), ensure_ascii=False, indent=1)
 print(f"built {len(urls)} pages")
