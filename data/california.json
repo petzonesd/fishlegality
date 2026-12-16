@@ -49,8 +49,8 @@
    "federal": null,
    "also_known_as": [
     "Astyanax fasciatus",
-    "Mexican tetra",
-    "blind cave tetra"
+    "banded astyanax",
+    "Central American tetra"
    ]
   },
   {
@@ -429,6 +429,22 @@
     "zhen zhu",
     "kml",
     "srd"
+   ]
+  },
+  {
+   "slug": "blind-cave-tetra",
+   "url": "https://fishlegality.com/california/blind-cave-tetra/",
+   "name": "Blind cave tetra (Astyanax mexicanus)",
+   "taxon": "Astyanax mexicanus",
+   "group": "Fish",
+   "status": "not-listed",
+   "california": "Not named in 14 CCR §671 as of the check date.",
+   "federal": null,
+   "also_known_as": [
+    "blind cave fish",
+    "Mexican tetra",
+    "Astyanax mexicanus",
+    "Astyanax jordani"
    ]
   },
   {
