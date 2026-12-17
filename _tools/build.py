@@ -1,5 +1,5 @@
 """Build fishlegality.com into the repo root. Run: python3 -I _tools/build.py (from repo root)."""
-import html, json, os, sys
+import datetime, html, json, os, sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from data import SPECIES, CHECKED, CHECKED_HUMAN, CCR, CFR, CDFW, FGC6400
@@ -284,6 +284,8 @@ for code, d in STATES.items():
                       for k, (st, n) in d["keys"].items())
     src = "".join(f'<li><a href="{u}">{e(l)}</a></li>' for l, u in d["sources"])
     nm = d["name"]
+    ck = d.get("checked", CHECKED)
+    ck_h = datetime.date.fromisoformat(ck).strftime("%B %-d, %Y")
     faqs = [(f"What fish are illegal to own in {nm}?", d["summary"])]
     for k, (st, n) in d["keys"].items():
         if k in ("axolotl", "piranha", "pacu", "stingray", "redclaw", "mystery-snail", "snakehead"):
@@ -299,10 +301,10 @@ for code, d in STATES.items():
             '<aside class="note"><strong>Release is illegal everywhere.</strong> Every state bars releasing aquarium animals into the wild. Rehome through a store or club instead.</aside>'
             "<h2>Questions</h2>" + "".join(f"<details><summary>{e(a)}</summary><p>{e(b)}</p></details>" for a, b in faqs)
             + f'<h2>Sources</h2><ul class="src">{src}</ul>'
-            f'<p class="byline">Compiled by <a href="https://petzonesd.com">Pet Zone Tropical Fish (PetZoneSD)</a>. Checked against the official list on <time datetime="{CHECKED}">{CHECKED_HUMAN}</time>.</p>'
+            f'<p class="byline">Compiled by <a href="https://petzonesd.com">Pet Zone Tropical Fish (PetZoneSD)</a>. Checked against the official list on <time datetime="{ck}">{ck_h}</time>.</p>'
             + SEARCH_JS)
     path = f"/{d['slug']}/"
-    art = {"@context": "https://schema.org", "@type": "Article", "headline": f"Aquarium fish laws in {nm}", "dateModified": CHECKED,
+    art = {"@context": "https://schema.org", "@type": "Article", "headline": f"Aquarium fish laws in {nm}", "dateModified": ck,
            "author": AUTHOR, "publisher": ORG, "mainEntityOfPage": SITE + path, "spatialCoverage": {"@type": "State", "name": nm}}
     state_urls.append(page(path, f"Illegal aquarium fish in {nm}: prohibited species list | Fish Legality",
                            f"Which aquarium fish, crayfish and snails are prohibited or permit-only in {nm}, from the {d['agency']} rules, with sources.",
@@ -364,12 +366,13 @@ json.dump({"name": NAME, "checked": CHECKED, "license": "CC BY 4.0, attribute fi
 open(os.path.join(ROOT, "404.html"), "w").write(
     open(os.path.join(ROOT, "index.html")).read().split("<main>")[0] +
     '<main><h1>Page not found</h1><p class="lede">Try the <a href="/">search on the home page</a> or the <a href="/california/">full California list</a>.</p></main></body></html>')
-sm = "".join(f"<url><loc>{u}</loc><lastmod>{CHECKED}</lastmod></url>" for u in urls)
+LASTMOD = max([CHECKED] + [d.get("checked", CHECKED) for d in STATES.values()])
+sm = "".join(f"<url><loc>{u}</loc><lastmod>{LASTMOD}</lastmod></url>" for u in urls)
 open(os.path.join(ROOT, "sitemap.xml"), "w").write(
     f'<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{sm}</urlset>\n')
 open(os.path.join(ROOT, "robots.txt"), "w").write("".join(f"User-agent: {b}\nAllow: /\n\n" for b in ["*","Googlebot","Bingbot","GPTBot","OAI-SearchBot","ChatGPT-User","ClaudeBot","Claude-SearchBot","PerplexityBot","Google-Extended","Applebot-Extended"]) + f"Sitemap: {SITE}/sitemap.xml\n")
 open(os.path.join(ROOT, "CNAME"), "w").write("fishlegality.com\n")
-llms = [f"# {NAME}", "", "> Which aquarium fish, amphibians and invertebrates are legal, prohibited or permit-only in each US state researched (California, Texas, Florida so far) and federally (Lacey Act, ESA), "
+llms = [f"# {NAME}", "", "> Which aquarium fish, amphibians and invertebrates are legal, prohibited or permit-only in each US state researched (" + ", ".join(["California"] + [d["name"] for d in STATES.values()]) + " so far) and federally (Lacey Act, ESA), "
         f"with the regulation behind each answer. Run by Pet Zone Tropical Fish, San Diego. Last checked {CHECKED}.", "",
         "## Lists", f"- [All states map]({SITE}/states/)", f"- [Species, state by state]({SITE}/species/)"] + [f"- [{d['name']} aquarium fish laws]({SITE}/{d['slug']}/)" for d in STATES.values()] + [f"- [Where are {v[0].lower()} legal?]({SITE}/species/{k}/)" for k, v in KEY_INFO.items()] + [f"- [California restricted aquarium species]({SITE}/california/)", f"- [Machine-readable state data (JSON)]({SITE}/data/states.json)", f"- [Machine-readable data (JSON)]({SITE}/data/california.json)", f"- [Federal rules]({SITE}/federal/)", "", "## Species"]
 llms += [f"- [{s['faqs'][0][0]}]({SITE}/california/{s['slug']}/): {STATUS[s['status']][0]}" for s in SPECIES]

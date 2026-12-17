@@ -522,6 +522,611 @@
      "note": "Conditional, with regional exceptions."
     }
    ]
+  },
+  "OR": {
+   "name": "Oregon",
+   "url": "https://fishlegality.com/oregon/",
+   "rule": "Oregon Administrative Rules 635-056 (Importation, Possession, Confinement, Transportation and Sale of Nonnative Wildlife), as amended August 2025, and ORS 498.242 (walking catfish and piranha)",
+   "sources": [
+    [
+     "OAR 635-056, Division 56 (Cornell LII)",
+     "https://www.law.cornell.edu/regulations/oregon/chapter-635/division-56"
+    ],
+    [
+     "ODFW permanent rule filing for Division 56, filed Aug. 19, 2025 (PDF)",
+     "https://www.dfw.state.or.us/OARs/perm/Permanent%20Filing_Div%2056_Tracked%20Changes_Filed%208-19-25.pdf"
+    ],
+    [
+     "ORS Chapter 498, including 498.242 (Oregon Legislature)",
+     "https://www.oregonlegislature.gov/bills_laws/ors/ors498.html"
+    ]
+   ],
+   "species": {
+    "piranha": {
+     "status": "gray",
+     "note": "ORS 498.242 and OAR 635-056-0050 exempt 'carnivorous species' of Pygocentrus, Serrasalmus and Pristobrycon (red-bellied and most pet-trade piranhas) but prohibit the rest of the subfamily. An older ODFW web page words this differently; confirm with ODFW."
+    },
+    "pacu": {
+     "status": "prohibited",
+     "note": "Pacu belong to subfamily Serrasalminae, which is prohibited except for the carnivorous piranha genera."
+    },
+    "snakehead": {
+     "status": "prohibited",
+     "note": "Channa, all species."
+    },
+    "stingray": {
+     "status": "not-listed",
+     "note": "Potamotrygonidae are not named on Oregon's Prohibited or Controlled lists."
+    },
+    "arowana": {
+     "status": "not-listed",
+     "note": "Not named; the Asian arowana is still banned federally."
+    },
+    "arapaima": {
+     "status": "not-listed",
+     "note": "Not named."
+    },
+    "crayfish": {
+     "status": "permit",
+     "note": "All Cambaridae are Controlled: import only with prior ODFW authorization for education or immediate consumption."
+    },
+    "redclaw": {
+     "status": "permit",
+     "note": "All Parastacidae are Controlled, same terms as other crayfish."
+    },
+    "mystery-snail": {
+     "status": "gray",
+     "note": "Oregon prohibits 'mystery snails', meaning family Viviparidae. The aquarium mystery snail is an apple snail (Pomacea), which is not named. Because the common names overlap, ask ODFW."
+    },
+    "tilapia": {
+     "status": "permit",
+     "note": "Four species and hybrids are Controlled."
+    },
+    "walking-catfish": {
+     "status": "prohibited",
+     "note": "All Clariidae."
+    },
+    "electric-eel": {
+     "status": "not-listed",
+     "note": "Not named."
+    },
+    "axolotl": {
+     "status": "not-listed",
+     "note": "Listed as Noncontrolled: no ODFW permit needed."
+    },
+    "gar": {
+     "status": "prohibited",
+     "note": "All Lepisosteidae."
+    },
+    "flowerhorn": {
+     "status": "not-listed",
+     "note": "Not named; only four tilapia species are Controlled among cichlids."
+    }
+   },
+   "groups": [
+    {
+     "group": "Pacu, silver dollars and other serrasalmids",
+     "taxa": "Characidae subfamily Serrasalminae, all species and hybrids except carnivorous species of Pygocentrus, Serrasalmus or Pristobrycon",
+     "status": "prohibited",
+     "note": "Mirrors ORS 498.242. The exemption covers the common carnivorous piranhas, not the rest of the subfamily."
+    },
+    {
+     "group": "Snakeheads",
+     "taxa": "Channidae: Channa, all species and hybrids",
+     "status": "prohibited",
+     "note": "The entry names the genus Channa."
+    },
+    {
+     "group": "Walking catfishes",
+     "taxa": "Family Clariidae, all species and hybrids",
+     "status": "prohibited",
+     "note": ""
+    },
+    {
+     "group": "Gars",
+     "taxa": "Family Lepisosteidae, all species and hybrids",
+     "status": "prohibited",
+     "note": ""
+    },
+    {
+     "group": "Bowfin",
+     "taxa": "Amia calva",
+     "status": "prohibited",
+     "note": ""
+    },
+    {
+     "group": "Pikes, pickerels and muskellunge",
+     "taxa": "Family Esocidae",
+     "status": "prohibited",
+     "note": "Except tiger muskellunge in Phillips Reservoir."
+    },
+    {
+     "group": "Asian and black carp, ide, rudd, weatherfish",
+     "taxa": "Hypophthalmichthys (all); Mylopharyngodon piceus; Leuciscus idus; Scardinius erythrophthalmus; Misgurnus anguillicaudatus",
+     "status": "prohibited",
+     "note": "The oriental weatherfish (dojo loach) is on the list."
+    },
+    {
+     "group": "Mystery snails",
+     "taxa": "Family Viviparidae, all species and hybrids",
+     "status": "prohibited",
+     "note": "See the mystery snail note above."
+    },
+    {
+     "group": "Zebra, quagga and golden mussels; Asian clam",
+     "taxa": "Dreissenidae; Limnoperna (Mytilidae); Corbiculidae",
+     "status": "prohibited",
+     "note": ""
+    },
+    {
+     "group": "Blue crab and mitten crabs",
+     "taxa": "Callinectes sapidus; Eriocheir",
+     "status": "prohibited",
+     "note": ""
+    },
+    {
+     "group": "African clawed frogs",
+     "taxa": "Xenopus (Pipidae), all species and hybrids",
+     "status": "prohibited",
+     "note": "Dwarf clawed frogs (Hymenochirus) are Noncontrolled."
+    },
+    {
+     "group": "Aquatic salamanders",
+     "taxa": "Sirens, amphiumas, hellbenders, Necturus (waterdogs/mudpuppies), firebelly newts; nonnative tiger salamanders",
+     "status": "prohibited",
+     "note": ""
+    },
+    {
+     "group": "Crayfish",
+     "taxa": "Families Cambaridae and Parastacidae, all species (includes redclaw and marbled crayfish)",
+     "status": "permit",
+     "note": "Controlled: import only by recognized educational institutions or for immediate consumption with prior ODFW authorization; no propagation, release or bait use."
+    },
+    {
+     "group": "Tilapia",
+     "taxa": "Oreochromis mossambicus, O. niloticus, O. urolepis, Sarotherodon melanotheron, and hybrids",
+     "status": "permit",
+     "note": "Controlled. Other cichlids are not listed."
+    },
+    {
+     "group": "Grass carp",
+     "taxa": "Ctenopharyngodon idella",
+     "status": "permit",
+     "note": "Controlled."
+    },
+    {
+     "group": "Bullfrog",
+     "taxa": "Rana catesbeiana",
+     "status": "permit",
+     "note": "Controlled: no import, purchase or sale of live bullfrogs."
+    },
+    {
+     "group": "Aquarium fish",
+     "taxa": "Fish sold in the pet store trade, except game fish, protected species, and anything Prohibited or Controlled",
+     "status": "not-listed",
+     "note": "Listed as Noncontrolled ('Aquaria fish ... All species'): no ODFW permit needed."
+    },
+    {
+     "group": "Axolotl",
+     "taxa": "Ambystoma mexicanum",
+     "status": "not-listed",
+     "note": "Listed as Noncontrolled: no ODFW permit needed."
+    }
+   ]
+  },
+  "NV": {
+   "name": "Nevada",
+   "url": "https://fishlegality.com/nevada/",
+   "rule": "Nevada Administrative Code 503.110 (Restrictions on importation, transportation and possession of certain species), as amended by LCB File No. R053-25",
+   "sources": [
+    [
+     "NAC Chapter 503 (Nevada Legislature)",
+     "https://www.leg.state.nv.us/NAC/NAC-503.html"
+    ],
+    [
+     "LCB File No. R053-25, approved regulation filed Dec. 18, 2025 (PDF)",
+     "https://www.leg.state.nv.us/Register/2025Register/R053-25AP.pdf"
+    ]
+   ],
+   "species": {
+    "piranha": {
+     "status": "prohibited",
+     "note": "Seven piranha genera are listed."
+    },
+    "pacu": {
+     "status": "not-listed",
+     "note": "Pacu genera (Colossoma, Piaractus) are not named."
+    },
+    "snakehead": {
+     "status": "prohibited",
+     "note": "Channa and Parachanna."
+    },
+    "stingray": {
+     "status": "prohibited",
+     "note": "All Potamotrygonidae."
+    },
+    "arowana": {
+     "status": "not-listed",
+     "note": "Not named; the Asian arowana is still banned federally."
+    },
+    "arapaima": {
+     "status": "not-listed",
+     "note": "Not named."
+    },
+    "crayfish": {
+     "status": "prohibited",
+     "note": "All Cambaridae except red swamp crayfish (Procambarus clarkii) and Orconectes causeyi."
+    },
+    "redclaw": {
+     "status": "prohibited",
+     "note": "All Parastacidae."
+    },
+    "mystery-snail": {
+     "status": "prohibited",
+     "note": "All species of Pomacea, the genus the aquarium mystery snail belongs to."
+    },
+    "tilapia": {
+     "status": "prohibited",
+     "note": "Seven tilapia genera, all species."
+    },
+    "walking-catfish": {
+     "status": "prohibited",
+     "note": "Clarias, Heteropneustes and Dinotopterus."
+    },
+    "electric-eel": {
+     "status": "not-listed",
+     "note": "Not named."
+    },
+    "axolotl": {
+     "status": "not-listed",
+     "note": "No salamanders are named in NAC 503.110."
+    },
+    "gar": {
+     "status": "prohibited",
+     "note": "All Lepisosteidae."
+    },
+    "flowerhorn": {
+     "status": "not-listed",
+     "note": "Not named; among cichlids only tilapia genera and peacock bass are listed."
+    }
+   },
+   "groups": [
+    {
+     "group": "Piranhas",
+     "taxa": "Serrasalmus, Serrasalmo, Pygocentrus, Pristobrycon, Hydrolycus, Rooseveltiella, Pygopristis (all species)",
+     "status": "prohibited",
+     "note": "Pacu genera are not named."
+    },
+    {
+     "group": "Freshwater stingrays",
+     "taxa": "Family Potamotrygonidae, all",
+     "status": "prohibited",
+     "note": ""
+    },
+    {
+     "group": "Freshwater sharks",
+     "taxa": "Genus Carcharhinus",
+     "status": "prohibited",
+     "note": ""
+    },
+    {
+     "group": "Snakeheads",
+     "taxa": "Genera Channa and Parachanna",
+     "status": "prohibited",
+     "note": ""
+    },
+    {
+     "group": "Walking and airsac catfishes",
+     "taxa": "Genera Clarias, Heteropneustes, Dinotopterus",
+     "status": "prohibited",
+     "note": ""
+    },
+    {
+     "group": "Parasitic catfishes",
+     "taxa": "Families Cetopsidae and Trichomycteridae (candiru)",
+     "status": "prohibited",
+     "note": ""
+    },
+    {
+     "group": "Gars and bowfin",
+     "taxa": "Family Lepisosteidae; Amia calva",
+     "status": "prohibited",
+     "note": ""
+    },
+    {
+     "group": "Tigerfish and wolf fish",
+     "taxa": "Genera Hydrocynus and Hoplias",
+     "status": "prohibited",
+     "note": ""
+    },
+    {
+     "group": "Mexican tetra",
+     "taxa": "Astyanax mexicanus",
+     "status": "prohibited",
+     "note": "This is the species sold as the blind cave tetra."
+    },
+    {
+     "group": "Pike top minnow",
+     "taxa": "Belonesox belizanus",
+     "status": "prohibited",
+     "note": ""
+    },
+    {
+     "group": "Tilapia",
+     "taxa": "Coelotilapia, Coptodon, Heterotilapia, Oreochromis, Pelmatolapia, Tilapia, Sarotherodon (all species)",
+     "status": "prohibited",
+     "note": ""
+    },
+    {
+     "group": "Peacock bass",
+     "taxa": "Genus Cichla",
+     "status": "prohibited",
+     "note": ""
+    },
+    {
+     "group": "Sticklebacks",
+     "taxa": "Apeltes, Eucalia, Gasterosteus, Pungitius",
+     "status": "prohibited",
+     "note": ""
+    },
+    {
+     "group": "Swamp eels",
+     "taxa": "Genus Monopterus",
+     "status": "prohibited",
+     "note": ""
+    },
+    {
+     "group": "Nile perch",
+     "taxa": "Lates and Luciolates",
+     "status": "prohibited",
+     "note": ""
+    },
+    {
+     "group": "Carps and other coldwater fish",
+     "taxa": "Bighead, black, crucian (Carassius carassius), Indian and silver carp; grass carp (except permitted triploids); rudd; goldeye; herring and shad (most); lampreys; northern pike; round goby; white perch; freshwater drum; flathead catfish; European whitefish (Leuciscus)",
+     "status": "prohibited",
+     "note": "Goldfish and common carp/koi are not named."
+    },
+    {
+     "group": "Crayfish",
+     "taxa": "Families Parastacidae, Cambaridae and Astacidae, all, except Procambarus clarkii, Orconectes causeyi and native Pacifastacus",
+     "status": "prohibited",
+     "note": "Covers redclaw and other Cherax, and marbled crayfish."
+    },
+    {
+     "group": "Asiatic mitten crab",
+     "taxa": "Eriocheir sinensis",
+     "status": "prohibited",
+     "note": ""
+    },
+    {
+     "group": "Apple snails",
+     "taxa": "Genus Pomacea, all species",
+     "status": "prohibited",
+     "note": "Includes the aquarium mystery snail."
+    },
+    {
+     "group": "New Zealand mudsnail and giant African snail",
+     "taxa": "Potamopyrgus antipodarum, P. jenkinsi; Achatina fulica",
+     "status": "prohibited",
+     "note": ""
+    },
+    {
+     "group": "Zebra, quagga and golden mussels",
+     "taxa": "Genus Dreissena; Limnoperna fortunei",
+     "status": "prohibited",
+     "note": ""
+    },
+    {
+     "group": "Clawed frogs",
+     "taxa": "Genus Xenopus, all species",
+     "status": "prohibited",
+     "note": ""
+    },
+    {
+     "group": "Giant or marine toads",
+     "taxa": "Bufo horribilis, B. marinus, B. paracnemis",
+     "status": "prohibited",
+     "note": ""
+    },
+    {
+     "group": "Snapping turtles",
+     "taxa": "Family Chelydridae",
+     "status": "prohibited",
+     "note": ""
+    }
+   ]
+  },
+  "HI": {
+   "name": "Hawaii",
+   "url": "https://fishlegality.com/hawaii/",
+   "rule": "Hawaii Administrative Rules Chapter 4-71 (Non-Domestic Animal Import Rules), with the List of Prohibited Animals and the List of Conditionally Approved Animals (both dated November 28, 2006)",
+   "sources": [
+    [
+     "HAR 4-71, Non-Domestic Animal Import Rules (HDOA, PDF)",
+     "https://dab.hawaii.gov/wp-content/uploads/2019/02/Chap.-4-71-HAR-Non-Domestic-Animal-Import-Rules-1.pdf"
+    ],
+    [
+     "HAR 4-71, List of Conditionally Approved Animals (HDOA, PDF)",
+     "https://dab.hawaii.gov/wp-content/uploads/2019/02/Chap.-4-71-HAR-List-of-Conditionally-Approved-Animals-1.pdf"
+    ],
+    [
+     "HAR 4-71P, List of Prohibited Animals (Cornell LII)",
+     "https://www.law.cornell.edu/regulations/hawaii/Haw-Code-R-tit-4-subtit-6-ch-71P"
+    ]
+   ],
+   "species": {
+    "piranha": {
+     "status": "prohibited",
+     "note": "Pygocentrus, Serrasalmus, Serrasalmo, Catoprion and most of Serrasalminae."
+    },
+    "pacu": {
+     "status": "gray",
+     "note": "Colossoma pacu are Conditionally Approved (permit), but the rest of Serrasalminae is Prohibited. The red-bellied pacu is now Piaractus brachypomus, formerly Colossoma brachypomum, so its status depends on which name HDOA applies; ask HDOA."
+    },
+    "snakehead": {
+     "status": "prohibited",
+     "note": "All Channidae except Ophiocephalus striatus, which is federally injurious anyway."
+    },
+    "stingray": {
+     "status": "gray",
+     "note": "The Prohibited list names family Dasyatidae with the common name 'stingrays, freshwater'. Freshwater stingrays are now placed in Potamotrygonidae, which is not named; ask HDOA."
+    },
+    "arowana": {
+     "status": "permit",
+     "note": "Every animal import needs an HDOA permit. Arapaima is Prohibited; we could not confirm which list other arowanas are on. The Asian arowana is also federally banned."
+    },
+    "arapaima": {
+     "status": "prohibited",
+     "note": "Arapaima gigas."
+    },
+    "crayfish": {
+     "status": "permit",
+     "note": "Not on the Prohibited or Conditionally Approved lists; unlisted animals need a permit to import and possess, limited to research, medical or exhibition uses."
+    },
+    "redclaw": {
+     "status": "permit",
+     "note": "Not on the Prohibited or Conditionally Approved lists; same permit limits as other unlisted animals."
+    },
+    "mystery-snail": {
+     "status": "permit",
+     "note": "Pomacea is not on the Prohibited or Conditionally Approved lists; unlisted animals need a permit limited to research, medical or exhibition uses."
+    },
+    "tilapia": {
+     "status": "gray",
+     "note": "Not in the parts of the Prohibited list we could verify, and we could not confirm a Conditionally Approved listing; any import needs an HDOA permit. Ask HDOA."
+    },
+    "walking-catfish": {
+     "status": "prohibited",
+     "note": "All Clariidae except Clarias fuscus."
+    },
+    "electric-eel": {
+     "status": "prohibited",
+     "note": "Electrophorus electricus."
+    },
+    "axolotl": {
+     "status": "permit",
+     "note": "Ambystoma mexicanum is Conditionally Approved: import by HDOA permit."
+    },
+    "gar": {
+     "status": "prohibited",
+     "note": "All Lepisosteidae."
+    },
+    "flowerhorn": {
+     "status": "gray",
+     "note": "Hybrids are reviewed case by case under HAR 4-71-6.1; any import needs an HDOA permit. Ask HDOA."
+    }
+   },
+   "groups": [
+    {
+     "group": "Piranhas and relatives",
+     "taxa": "Pygocentrus, Serrasalmo, Serrasalmus, Catoprion (all species); subfamily Serrasalminae, all except Colossoma, Metynnis, Myleus, Myloplus, Mylossoma",
+     "status": "prohibited",
+     "note": "Silver dollars and Colossoma pacu are Conditionally Approved."
+    },
+    {
+     "group": "Dogtooth characins",
+     "taxa": "Hydrolycus; Acestrorhynchus",
+     "status": "prohibited",
+     "note": ""
+    },
+    {
+     "group": "Snakeheads",
+     "taxa": "Family Channidae, all except Ophiocephalus striatus",
+     "status": "prohibited",
+     "note": "The excepted species is the striped snakehead, now Channa striata; it is still federally injurious."
+    },
+    {
+     "group": "Walking catfishes",
+     "taxa": "Family Clariidae, all except Clarias fuscus",
+     "status": "prohibited",
+     "note": ""
+    },
+    {
+     "group": "Gars",
+     "taxa": "Family Lepisosteidae, all",
+     "status": "prohibited",
+     "note": ""
+    },
+    {
+     "group": "Electric eel",
+     "taxa": "Electrophorus electricus",
+     "status": "prohibited",
+     "note": ""
+    },
+    {
+     "group": "Arapaima",
+     "taxa": "Arapaima gigas",
+     "status": "prohibited",
+     "note": ""
+    },
+    {
+     "group": "Pike cichlids",
+     "taxa": "Crenicichla and Batrachops",
+     "status": "prohibited",
+     "note": ""
+    },
+    {
+     "group": "Stingrays",
+     "taxa": "Family Dasyatidae ('stingrays, freshwater')",
+     "status": "prohibited",
+     "note": "See the stingray note above."
+    },
+    {
+     "group": "Freshwater crabs",
+     "taxa": "Family Potamidae, all",
+     "status": "prohibited",
+     "note": ""
+    },
+    {
+     "group": "Asian clam",
+     "taxa": "Corbicula fluminea",
+     "status": "prohibited",
+     "note": ""
+    },
+    {
+     "group": "Clawed frogs and Surinam toads",
+     "taxa": "Family Pipidae, all",
+     "status": "prohibited",
+     "note": "Xenopus laevis and Pipa pipa only for government research and exhibition."
+    },
+    {
+     "group": "Aquatic salamanders",
+     "taxa": "Amphiuma, Necturus, Siren intermedia, S. lacertina, Pseudobranchus striatus",
+     "status": "prohibited",
+     "note": ""
+    },
+    {
+     "group": "Common aquarium fish",
+     "taxa": "Poeciliidae, Cyprinodontidae, Goodeidae, Melanotaeniidae, Pseudomugilidae, many Characidae, Cyprinidae (incl. goldfish and koi), Cobitidae and others, by listed genus or species",
+     "status": "permit",
+     "note": "Conditionally Approved: import by HDOA permit, available to individuals and businesses. Check that the exact genus is listed."
+    },
+    {
+     "group": "Pacu and silver dollars",
+     "taxa": "Colossoma (three species); Metynnis, Myleus, Myloplus, Mylossoma",
+     "status": "permit",
+     "note": "Conditionally Approved."
+    },
+    {
+     "group": "Axolotl and some newts and salamanders",
+     "taxa": "Ambystoma mexicanum, A. tigrinum, Cynops pyrrhogaster, Taricha, Triturus, Salamandra and others",
+     "status": "permit",
+     "note": "Conditionally Approved."
+    },
+    {
+     "group": "Freshwater shrimp and snails",
+     "taxa": "Macrobrachium lar, M. rosenbergii; Physa, Helisoma, Planorbis, Radix auricularia, Cipangopaludina chinensis",
+     "status": "permit",
+     "note": "Conditionally Approved."
+    },
+    {
+     "group": "Anything not on a list",
+     "taxa": "e.g. crayfish (Cambaridae, Parastacidae), apple snails (Pomacea)",
+     "status": "permit",
+     "note": "Permit needed to import and possess; available only for research, medical or exhibition purposes."
+    }
+   ]
   }
  }
 }
