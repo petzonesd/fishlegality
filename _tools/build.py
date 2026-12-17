@@ -73,8 +73,8 @@ def crumbs_schema(items):
         {"@type": "ListItem", "position": i + 1, "name": n, "item": SITE + u} for i, (n, u) in enumerate(items)]}
 
 
-ORG = {"@type": "Organization", "name": "Pet Zone Tropical Fish", "url": "https://petzonesd.com"}
-AUTHOR = {"@type": "Person", "name": "Roger Ma", "jobTitle": "Founder, Pet Zone Tropical Fish", "url": "https://petzonesd.com"}
+ORG = {"@type": "Organization", "name": "Pet Zone Tropical Fish (PetZoneSD)", "url": "https://petzonesd.com"}
+AUTHOR = {"@type": "Organization", "name": "Pet Zone Tropical Fish (PetZoneSD)", "url": "https://petzonesd.com"}
 
 urls = []
 
@@ -112,7 +112,7 @@ for s in SPECIES:
             f'<p class="lede">{e(s["summary"])}</p></div>'
             f'<table class="facts">{table}</table>'
             f'<p class="aka"><span>Also searched as:</span> {e(aka)}</p>{note}{alts}{faqs}{src}'
-            f'<p class="byline">Compiled by Roger Ma, founder of Pet Zone Tropical Fish. Checked against the regulation text on <time datetime="{CHECKED}">{CHECKED_HUMAN}</time>.</p></article>')
+            f'<p class="byline">Compiled by <a href="https://petzonesd.com">Pet Zone Tropical Fish (PetZoneSD)</a>. Checked against the regulation text on <time datetime="{CHECKED}">{CHECKED_HUMAN}</time>.</p></article>')
     title = f"{verdict_q} | {NAME}"
     desc = (s["summary"][:150].rsplit(" ", 1)[0] + "…") if len(s["summary"]) > 155 else s["summary"]
     art = {"@context": "https://schema.org", "@type": "Article", "headline": verdict_q, "about": s["name"],
@@ -186,7 +186,7 @@ urls.append(page("/federal/", "Federal aquarium fish bans: Lacey Act and ESA | F
 about_body = ('<h1>About Fish Legality</h1>'
               '<p class="lede">Fish Legality is run by <a href="https://petzonesd.com">Pet Zone Tropical Fish</a>, a freshwater aquarium store in San Diego, open since 2007. '
               'We built it because "can I keep this in California?" is one of the questions we get most, and the answer is buried in regulation text.</p>'
-              '<h2>Who writes it</h2><p>Roger Ma, founder of Pet Zone Tropical Fish. Every entry quotes or summarizes the regulation it comes from and links to it. '
+              '<h2>Who writes it</h2><p>The Pet Zone Tropical Fish (PetZoneSD) team. Every entry quotes or summarizes the regulation it comes from and links to it. '
               'We sell fish, so we have an interest here: we\'d rather you buy something you can legally keep.</p>'
               '<h2>How entries are checked</h2><p>Each page shows the date it was last compared with the current regulation text. '
               'When a rule changes, we update the page and the date.</p>'
@@ -299,7 +299,7 @@ for code, d in STATES.items():
             '<aside class="note"><strong>Release is illegal everywhere.</strong> Every state bars releasing aquarium animals into the wild. Rehome through a store or club instead.</aside>'
             "<h2>Questions</h2>" + "".join(f"<details><summary>{e(a)}</summary><p>{e(b)}</p></details>" for a, b in faqs)
             + f'<h2>Sources</h2><ul class="src">{src}</ul>'
-            f'<p class="byline">Compiled by Roger Ma, founder of Pet Zone Tropical Fish. Checked against the official list on <time datetime="{CHECKED}">{CHECKED_HUMAN}</time>.</p>'
+            f'<p class="byline">Compiled by <a href="https://petzonesd.com">Pet Zone Tropical Fish (PetZoneSD)</a>. Checked against the official list on <time datetime="{CHECKED}">{CHECKED_HUMAN}</time>.</p>'
             + SEARCH_JS)
     path = f"/{d['slug']}/"
     art = {"@context": "https://schema.org", "@type": "Article", "headline": f"Aquarium fish laws in {nm}", "dateModified": CHECKED,
