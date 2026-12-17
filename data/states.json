@@ -1,0 +1,527 @@
+{
+ "name": "Fish Legality",
+ "checked": "2026-12-16",
+ "license": "CC BY 4.0, attribute fishlegality.com",
+ "federal": {
+  "snakehead": "Channa and Parachanna are injurious wildlife under the Lacey Act (50 CFR §16.13): no import or interstate transport.",
+  "walking-catfish": "Family Clariidae is injurious wildlife under the Lacey Act.",
+  "arowana": "The Asian arowana (Scleropages formosus) is listed as endangered under the Endangered Species Act: no import or interstate sale.",
+  "redclaw": "Only the common yabby (Cherax destructor) is federally injurious; redclaw is not."
+ },
+ "jurisdictions": {
+  "CA": {
+   "name": "California",
+   "url": "https://fishlegality.com/california/",
+   "species": {
+    "piranha": {
+     "status": "prohibited",
+     "note": "All piranha genera (14 CCR §671)."
+    },
+    "pacu": {
+     "status": "not-listed",
+     "note": "Not named."
+    },
+    "snakehead": {
+     "status": "prohibited",
+     "note": "All Channidae."
+    },
+    "stingray": {
+     "status": "prohibited",
+     "note": "All Potamotrygonidae."
+    },
+    "arowana": {
+     "status": "not-listed",
+     "note": "Not named in §671; the Asian arowana is still banned federally."
+    },
+    "arapaima": {
+     "status": "not-listed",
+     "note": "Not named in §671."
+    },
+    "crayfish": {
+     "status": "prohibited",
+     "note": "All Cambaridae except red swamp and virile crayfish."
+    },
+    "redclaw": {
+     "status": "not-listed",
+     "note": "Parastacidae are not named."
+    },
+    "mystery-snail": {
+     "status": "not-listed",
+     "note": "Only Pomacea canaliculata is restricted."
+    },
+    "tilapia": {
+     "status": "prohibited",
+     "note": "Four named species."
+    },
+    "walking-catfish": {
+     "status": "prohibited",
+     "note": "Clarias, Dinotopterus, Heterobranchus."
+    },
+    "electric-eel": {
+     "status": "not-listed",
+     "note": "Not named."
+    },
+    "axolotl": {
+     "status": "prohibited",
+     "note": "Genus Ambystoma."
+    },
+    "gar": {
+     "status": "prohibited",
+     "note": "All Lepisosteidae."
+    },
+    "flowerhorn": {
+     "status": "not-listed",
+     "note": "Not named."
+    }
+   }
+  },
+  "TX": {
+   "name": "Texas",
+   "url": "https://fishlegality.com/texas/",
+   "rule": "31 Texas Administrative Code, Chapter 57, Subchapter A (Harmful or Potentially Harmful Exotic Fish, Shellfish and Aquatic Plants)",
+   "sources": [
+    [
+     "TPWD: Prohibited/Controlled Exotic Species list",
+     "https://tpwd.texas.gov/huntwild/wild/species/exotic/prohibited_aquatic.phtml"
+    ],
+    [
+     "31 TAC Ch. 57, Subchapter A (Texas Register)",
+     "https://texreg.sos.state.tx.us/public/readtac$ext.ViewTAC?tac_view=5&ti=31&pt=2&ch=57&sch=A&rl=Y"
+    ]
+   ],
+   "species": {
+    "piranha": {
+     "status": "prohibited",
+     "note": "Piranha genera are prohibited."
+    },
+    "pacu": {
+     "status": "not-listed",
+     "note": "Not named; only the piranha genera are listed."
+    },
+    "snakehead": {
+     "status": "prohibited",
+     "note": "All Channidae."
+    },
+    "stingray": {
+     "status": "prohibited",
+     "note": "All Potamotrygonidae."
+    },
+    "arowana": {
+     "status": "not-listed",
+     "note": "Only Arapaima gigas is named; the Asian arowana is still banned federally."
+    },
+    "arapaima": {
+     "status": "prohibited",
+     "note": "Arapaima gigas."
+    },
+    "crayfish": {
+     "status": "not-listed",
+     "note": "Cambaridae crayfish such as CPO are not named."
+    },
+    "redclaw": {
+     "status": "prohibited",
+     "note": "All Parastacidae, including Cherax."
+    },
+    "mystery-snail": {
+     "status": "gray",
+     "note": "Pomacea is prohibited except P. bridgesii. The mystery snail is usually sold as P. diffusa, once treated as a P. bridgesii subspecies; confirm with TPWD."
+    },
+    "tilapia": {
+     "status": "prohibited",
+     "note": "Most tilapia genera."
+    },
+    "walking-catfish": {
+     "status": "prohibited",
+     "note": "All Clariidae."
+    },
+    "electric-eel": {
+     "status": "prohibited",
+     "note": ""
+    },
+    "axolotl": {
+     "status": "not-listed",
+     "note": "Not on TPWD's prohibited aquatic species list; confirm with TPWD."
+    },
+    "gar": {
+     "status": "not-listed",
+     "note": "Gars are native to Texas and not on the exotic list; fishing rules apply to wild gar."
+    },
+    "flowerhorn": {
+     "status": "not-listed",
+     "note": "Not named."
+    }
+   },
+   "groups": [
+    {
+     "group": "Piranhas",
+     "taxa": "Catoprion, Pristobrycon, Pygocentrus, Pygopristis, Serrasalmus",
+     "status": "prohibited",
+     "note": "Pacu are not named."
+    },
+    {
+     "group": "Snakeheads",
+     "taxa": "Family Channidae, all",
+     "status": "prohibited",
+     "note": ""
+    },
+    {
+     "group": "Freshwater stingrays",
+     "taxa": "Family Potamotrygonidae, all",
+     "status": "prohibited",
+     "note": ""
+    },
+    {
+     "group": "Arapaima",
+     "taxa": "Arapaima gigas",
+     "status": "prohibited",
+     "note": "Other arowanas are not named."
+    },
+    {
+     "group": "Electric eel",
+     "taxa": "Electrophorus electricus",
+     "status": "prohibited",
+     "note": ""
+    },
+    {
+     "group": "Electric catfishes",
+     "taxa": "Family Malapteruridae, all",
+     "status": "prohibited",
+     "note": ""
+    },
+    {
+     "group": "Walking, airsac, candiru and whale catfishes",
+     "taxa": "Clariidae, Heteropneustidae, Trichomycteridae, Cetopsidae (all)",
+     "status": "prohibited",
+     "note": ""
+    },
+    {
+     "group": "Wels catfish",
+     "taxa": "Silurus glanis",
+     "status": "prohibited",
+     "note": ""
+    },
+    {
+     "group": "Pike characins",
+     "taxa": "Ctenolucius, Boulengerella (Ctenoluciidae); Acestrorhynchus",
+     "status": "prohibited",
+     "note": "Includes the 'gar characins' sometimes sold for aquariums."
+    },
+    {
+     "group": "Dogtooth characins and dourados",
+     "taxa": "Hydrolycus, Rhaphiodon, Cynodon; Salminus",
+     "status": "prohibited",
+     "note": ""
+    },
+    {
+     "group": "African tigerfish and African pike",
+     "taxa": "Hydrocynus; family Hepsetidae",
+     "status": "prohibited",
+     "note": ""
+    },
+    {
+     "group": "Trahiras / wolf fish",
+     "taxa": "Family Erythrinidae, all",
+     "status": "prohibited",
+     "note": ""
+    },
+    {
+     "group": "Asian pikeheads",
+     "taxa": "Luciocephalus",
+     "status": "prohibited",
+     "note": ""
+    },
+    {
+     "group": "Pike killifish",
+     "taxa": "Belonesox belizanus",
+     "status": "prohibited",
+     "note": ""
+    },
+    {
+     "group": "Swamp and rice eels",
+     "taxa": "Family Synbranchidae, all",
+     "status": "prohibited",
+     "note": ""
+    },
+    {
+     "group": "Freshwater eels",
+     "taxa": "Family Anguillidae, all except the American eel",
+     "status": "prohibited",
+     "note": ""
+    },
+    {
+     "group": "Tilapia",
+     "taxa": "Coelotilapia, Coptodon, Heterotilapia, Oreochromis, Pelmatolapia, Sarotherodon, Tilapia",
+     "status": "prohibited",
+     "note": "Permits possible for aquaculture of a few species."
+    },
+    {
+     "group": "Asian carps and other Old World cyprinids",
+     "taxa": "Bighead, silver, largescale silver, black and grass carp, and other listed cyprinids",
+     "status": "prohibited",
+     "note": "Triploid grass carp by permit. Check the full list before buying unusual cyprinids."
+    },
+    {
+     "group": "Nile perch and temperate perches",
+     "taxa": "Lates; Percichthyidae; listed Percidae and Moronidae",
+     "status": "prohibited",
+     "note": ""
+    },
+    {
+     "group": "Round gobies",
+     "taxa": "Neogobius",
+     "status": "prohibited",
+     "note": ""
+    },
+    {
+     "group": "Apple snails",
+     "taxa": "Pomacea (except P. bridgesii) and Marisa (giant ramshorn)",
+     "status": "prohibited",
+     "note": "See the mystery snail note below."
+    },
+    {
+     "group": "Australian crayfish",
+     "taxa": "Family Parastacidae, all (includes redclaw, Cherax)",
+     "status": "prohibited",
+     "note": ""
+    },
+    {
+     "group": "Mitten crabs",
+     "taxa": "Eriocheir",
+     "status": "prohibited",
+     "note": ""
+    },
+    {
+     "group": "Mudsnails",
+     "taxa": "Family Hydrobiidae, all",
+     "status": "prohibited",
+     "note": ""
+    },
+    {
+     "group": "Zebra, quagga and golden mussels",
+     "taxa": "Dreissena; Limnoperna fortunei",
+     "status": "prohibited",
+     "note": ""
+    }
+   ]
+  },
+  "FL": {
+   "name": "Florida",
+   "url": "https://fishlegality.com/florida/",
+   "rule": "Florida Administrative Code Chapter 68-5 (Rule 68-5.006 Prohibited and 68-5.004 Conditional non-native species)",
+   "sources": [
+    [
+     "FWC: Prohibited nonnative species list",
+     "https://myfwc.com/wildlifehabitats/nonnatives/prohibited-species-list/"
+    ],
+    [
+     "FWC: Conditional nonnative species list",
+     "https://myfwc.com/wildlifehabitats/nonnatives/conditional-species/"
+    ],
+    [
+     "Fla. Admin. Code R. 68-5.006 (Cornell LII)",
+     "https://www.law.cornell.edu/regulations/florida/Fla-Admin-Code-Ann-R-68-5-006"
+    ],
+    [
+     "Fla. Admin. Code R. 68-5.004 (Cornell LII)",
+     "https://www.law.cornell.edu/regulations/florida/Fla-Admin-Code-Ann-R-68-5-004"
+    ]
+   ],
+   "species": {
+    "piranha": {
+     "status": "prohibited",
+     "note": "Serrasalminae piranhas and pirambebas."
+    },
+    "pacu": {
+     "status": "gray",
+     "note": "FWC lists 'Subfamily Serrasalminae, all species of piranha and pirambeba'. Pacu belong to the same broad group but are not piranhas or pirambebas; ask FWC before buying."
+    },
+    "snakehead": {
+     "status": "prohibited",
+     "note": "All Channidae."
+    },
+    "stingray": {
+     "status": "permit",
+     "note": "Conditional: FWC permit required."
+    },
+    "arowana": {
+     "status": "permit",
+     "note": "Conditional, except the silver arowana (excluded). The Asian arowana is also federally banned."
+    },
+    "arapaima": {
+     "status": "permit",
+     "note": "Conditional."
+    },
+    "crayfish": {
+     "status": "not-listed",
+     "note": "Dwarf and most Cambaridae crayfish are not named; red swamp and white river crayfish are Conditional."
+    },
+    "redclaw": {
+     "status": "permit",
+     "note": "Conditional; closed tank systems only."
+    },
+    "mystery-snail": {
+     "status": "not-listed",
+     "note": "No apple snail is on Florida's freshwater Prohibited or Conditional lists."
+    },
+    "tilapia": {
+     "status": "prohibited",
+     "note": "Most species; four are Conditional."
+    },
+    "walking-catfish": {
+     "status": "permit",
+     "note": "Clarias batrachus is Conditional; other Clariidae are Prohibited."
+    },
+    "electric-eel": {
+     "status": "prohibited",
+     "note": ""
+    },
+    "axolotl": {
+     "status": "not-listed",
+     "note": "Not named in the freshwater sections of FWC's Prohibited or Conditional lists; confirm with FWC."
+    },
+    "gar": {
+     "status": "not-listed",
+     "note": "Gars are native to Florida; not on the non-native lists."
+    },
+    "flowerhorn": {
+     "status": "not-listed",
+     "note": "Not named."
+    }
+   },
+   "groups": [
+    {
+     "group": "Piranhas and pirambebas",
+     "taxa": "Subfamily Serrasalminae (FWC: 'all species of piranha and pirambeba')",
+     "status": "prohibited",
+     "note": "See the pacu note below."
+    },
+    {
+     "group": "Snakeheads",
+     "taxa": "Family Channidae, all",
+     "status": "prohibited",
+     "note": ""
+    },
+    {
+     "group": "Walking catfishes",
+     "taxa": "Family Clariidae, all except Clarias batrachus",
+     "status": "prohibited",
+     "note": "Clarias batrachus is Conditional."
+    },
+    {
+     "group": "Airsac and candiru catfishes",
+     "taxa": "Heteropneustidae; Trichomycteridae",
+     "status": "prohibited",
+     "note": ""
+    },
+    {
+     "group": "Electric catfishes and electric eels",
+     "taxa": "Malapteruridae; Electrophoridae",
+     "status": "prohibited",
+     "note": ""
+    },
+    {
+     "group": "African tigerfishes",
+     "taxa": "Hydrocynus",
+     "status": "prohibited",
+     "note": ""
+    },
+    {
+     "group": "Trahiras / wolf fish",
+     "taxa": "Family Erythrinidae, all",
+     "status": "prohibited",
+     "note": ""
+    },
+    {
+     "group": "Tilapias",
+     "taxa": "Tilapia, Sarotherodon, Alcolapia, Oreochromis (except four Conditional species)",
+     "status": "prohibited",
+     "note": ""
+    },
+    {
+     "group": "Green sunfish",
+     "taxa": "Lepomis cyanellus",
+     "status": "prohibited",
+     "note": ""
+    },
+    {
+     "group": "Lampreys",
+     "taxa": "Family Petromyzontidae",
+     "status": "prohibited",
+     "note": ""
+    },
+    {
+     "group": "Australian crayfish",
+     "taxa": "Genus Cherax, all except C. quadricarinatus in a closed tank system",
+     "status": "prohibited",
+     "note": "Redclaw itself is Conditional."
+    },
+    {
+     "group": "Zebra and quagga mussels; mitten crabs",
+     "taxa": "Dreissena polymorpha, D. bugensis; Eriocheir",
+     "status": "prohibited",
+     "note": ""
+    },
+    {
+     "group": "Freshwater stingrays",
+     "taxa": "Family Potamotrygonidae, all",
+     "status": "permit",
+     "note": "Conditional."
+    },
+    {
+     "group": "Arowanas",
+     "taxa": "Family Osteoglossidae, except the silver arowana",
+     "status": "permit",
+     "note": "Conditional. Silver arowana is excluded."
+    },
+    {
+     "group": "Arapaima and heterotis",
+     "taxa": "Arapaima gigas; Heterotis niloticus",
+     "status": "permit",
+     "note": "Conditional."
+    },
+    {
+     "group": "Dorados",
+     "taxa": "Genus Salminus",
+     "status": "permit",
+     "note": "Conditional."
+    },
+    {
+     "group": "Asian carps and grass carp",
+     "taxa": "Bighead, silver, black and grass carp",
+     "status": "permit",
+     "note": "Conditional."
+    },
+    {
+     "group": "Nile perches",
+     "taxa": "Genus Lates",
+     "status": "permit",
+     "note": "Conditional."
+    },
+    {
+     "group": "Four tilapia species",
+     "taxa": "Oreochromis aureus, O. urolepis, O. mossambicus, O. niloticus",
+     "status": "permit",
+     "note": "Conditional, with regional exceptions for blue and Nile tilapia."
+    },
+    {
+     "group": "Walking catfish",
+     "taxa": "Clarias batrachus",
+     "status": "permit",
+     "note": "Conditional."
+    },
+    {
+     "group": "Redclaw crayfish",
+     "taxa": "Cherax quadricarinatus",
+     "status": "permit",
+     "note": "Conditional; closed tank culture only."
+    },
+    {
+     "group": "Red swamp and white river crayfish",
+     "taxa": "Procambarus clarkii, P. zonangulas",
+     "status": "permit",
+     "note": "Conditional, with regional exceptions."
+    }
+   ]
+  }
+ }
+}

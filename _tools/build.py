@@ -2,7 +2,8 @@
 import html, json, os, sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from data import SPECIES, CHECKED, CHECKED_HUMAN, CCR, CFR, CDFW, FGC6400  # noqa: E402
+from data import SPECIES, CHECKED, CHECKED_HUMAN, CCR, CFR, CDFW, FGC6400
+from states import STATES, CA_KEYS, FEDERAL_KEYS, KEY_INFO, TILES  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE = "https://fishlegality.com"
@@ -36,15 +37,15 @@ def page(path, title, desc, body, schema, crumbs=None):
     url = SITE + path
     ld = "".join(f'<script type="application/ld+json">{json.dumps(s, ensure_ascii=False)}</script>' for s in schema)
     nav = ('<header class="mast"><a class="brand" href="/">FISH<span>LEGALITY</span></a>'
-           '<nav><a href="/california/">California list</a><a href="/federal/">Federal</a><a href="/about/">About</a></nav></header>')
+           '<nav><a href="/states/">States</a><a href="/species/">Species</a><a href="/federal/">Federal</a><a href="/about/">About</a></nav></header>')
     crumb_html = ""
     if crumbs:
         crumb_html = '<p class="crumbs">' + " / ".join(
             f'<a href="{u}">{e(n)}</a>' if u else e(n) for n, u in crumbs) + "</p>"
     fam = " · ".join(f'<a href="{u}">{e(n)}</a>' for n, u in FAMILY)
     foot = (f'<footer><p class="disc"><strong>Not legal advice.</strong> Fish Legality summarizes published regulations for general information. '
-            f'Rules change and permits, local ordinances and exceptions vary. Confirm with the '
-            f'<a href="{CDFW}">California Department of Fish and Wildlife</a> before buying, selling or moving any animal.</p>'
+            f'Rules change and permits, local ordinances and exceptions vary. Confirm with your state fish and wildlife agency '
+            f'(in California, <a href="{CDFW}">CDFW</a>) before buying, selling or moving any animal.</p>'
             f'<p>Last checked against the regulation text: <time datetime="{CHECKED}">{CHECKED_HUMAN}</time>. '
             f'Run by <a href="/about/">Pet Zone Tropical Fish</a>, San Diego, since 2007. Found an error? <a href="/about/#corrections">Tell us</a>.</p>'
             f'<p class="fam">Pet Zone family: {fam}</p></footer>')
@@ -54,7 +55,7 @@ def page(path, title, desc, body, schema, crumbs=None):
 <meta property="og:type" content="website"><meta property="og:site_name" content="{NAME}"><meta property="og:title" content="{e(title)}">
 <meta property="og:description" content="{e(desc)}"><meta property="og:url" content="{url}">
 <meta property="og:image" content="{SITE}/og.png"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="{SITE}/og.png"><meta name="twitter:title" content="{e(title)}"><meta name="twitter:description" content="{e(desc)}">
-<link rel="icon" href="/favicon.svg" type="image/svg+xml">{FONTS}<link rel="stylesheet" href="/style.css">{ld}</head>
+<link rel="icon" href="/favicon.ico" sizes="32x32"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><link rel="manifest" href="/site.webmanifest"><meta name="theme-color" content="#f4efe4">{FONTS}<link rel="stylesheet" href="/style.css">{ld}</head>
 <body>{nav}<main>{crumb_html}{body}</main>{foot}</body></html>'''
     out = os.path.join(ROOT, path.strip("/"), "index.html") if path != "/" else os.path.join(ROOT, "index.html")
     os.makedirs(os.path.dirname(out), exist_ok=True)
@@ -141,34 +142,6 @@ table = (f'<label class="search" for="q">Search a fish, frog, crayfish or snail<
          f'<table class="list"><thead><tr><th>Animal</th><th class="tx">Taxon</th><th>Status</th></tr></thead><tbody>{table_rows(SPECIES)}</tbody></table>'
          f'<p id="nores" class="nores" hidden>Not on our list. That usually means it is not named in 14 CCR §671, but check the <a href="{CCR}">full regulation</a> or ask CDFW to be sure.</p>')
 
-# ---------- home ----------
-home_faqs = [
-    ("What fish are illegal to own in California?", "California's restricted list (14 CCR §671) covers piranhas, snakeheads, gars, bowfins, freshwater stingrays, walking catfish, parasitic and airsac catfish, Anguilla eels, four tilapia species, pike killifish, golden orfe (ide), Asian carps, and several game fish such as pike, yellow perch and walleye. Possessing them without a CDFW permit is unlawful."),
-    ("Are axolotls legal in California?", "No. Axolotls are in the genus Ambystoma, which California restricts under 14 CCR §671."),
-    ("Is any aquarium crayfish legal in California?", "Only two Cambaridae crayfish are excepted: the red swamp crayfish (Procambarus clarkii) and the virile crayfish (Orconectes/Faxonius virilis). Dwarf crayfish, blue crayfish and marbled crayfish are restricted."),
-    ("Are flowerhorns, oscars and African cichlids legal in California?", "Yes as far as §671 goes. The only cichlids it names are four tilapia species."),
-    ("Is the Asian arowana legal in California?", "California does not list it, but federal law does: Scleropages formosus is listed as endangered under the Endangered Species Act, so it cannot be imported or sold across state lines anywhere in the US."),
-]
-home_body = (
-    '<section class="hero"><p class="kicker">California edition · checked ' + e(CHECKED_HUMAN) + '</p>'
-    '<h1>Is that fish legal in California?</h1>'
-    '<p class="lede">A plain-English index of the aquarium fish, amphibians and invertebrates that California restricts, '
-    'with the exact regulation each answer comes from. Built by a San Diego fish store that gets asked this all the time.</p></section>'
-    + table +
-    '<section class="legend"><h2>How to read the stamps</h2><dl>'
-    '<dt><span class="stamp sm stamp-ca">CA restricted</span></dt><dd>Named in 14 CCR §671(c). Importing, transporting or possessing it in California without a CDFW Restricted Species Permit is unlawful.</dd>'
-    '<dt><span class="stamp sm stamp-fed">Federal</span></dt><dd>Barred by federal law (Lacey Act injurious list or Endangered Species Act), which applies in every state.</dd>'
-    '<dt><span class="stamp sm stamp-both">CA + federal</span></dt><dd>Both of the above.</dd></dl>'
-    '<p>Not on this list? Most aquarium species aren\'t named anywhere in §671. But "not named" isn\'t the same as "approved": '
-    'city rules, release laws and federal rules can still apply, and taxonomy changes can move a species in or out of a listed group.</p></section>'
-    '<section><h2>Common questions</h2>' + "".join(f"<details><summary>{e(q)}</summary><p>{e(a)}</p></details>" for q, a in home_faqs) + '</section>'
-    + SEARCH_JS)
-web = {"@context": "https://schema.org", "@type": "WebSite", "name": NAME, "url": SITE + "/", "publisher": ORG,
-       "description": "Which aquarium fish, amphibians and invertebrates are restricted in California, with regulation citations."}
-urls.insert(0, page("/", "Is that fish legal in California? | Fish Legality",
-                    "Which aquarium fish, axolotls, crayfish and snails are restricted in California under 14 CCR §671, with the regulation each answer comes from.",
-                    home_body, [web, faq_schema(home_faqs)]))
-
 # ---------- california hub ----------
 groups = {}
 for s in SPECIES:
@@ -178,7 +151,7 @@ notlisted = [s for s in SPECIES if s["status"] == "not-listed"]
 ca_body = ('<h1>California restricted aquarium species</h1>'
            '<p class="lede">Everything in 14 CCR §671(c) that an aquarium, pond or paludarium keeper is likely to run into, grouped by type. '
            'Section 671 also covers mammals, birds and reptiles, which this site doesn\'t cover.</p>'
-           f'<p>Regulation text: <a href="{CCR}">14 CCR §671</a>. Permits: <a href="{CDFW}">CDFW Restricted Species Permits</a>.</p>')
+           f'<p>Regulation text: <a href="{CCR}">14 CCR §671</a>. Permits: <a href="{CDFW}">CDFW Restricted Species Permits</a>.</p>' + table + SEARCH_JS)
 ca_body += ('<p class="note">Recent change: in October 2025 the Fish and Game Commission adopted an amendment adding the '
             '<a href="/california/zebra-mussel/">Limnoperna, Sinanodonta (pond mussel) and Xenostrobus mussel genera</a> and the European green crab. '
             'Some online copies of the regulation may not show it yet.</p>')
@@ -225,6 +198,168 @@ urls.append(page("/about/", "About Fish Legality | Run by Pet Zone Tropical Fish
                  about_body, [{"@context": "https://schema.org", "@type": "AboutPage", "name": "About Fish Legality", "publisher": ORG, "author": AUTHOR}],
                  crumbs=[("Home", "/"), ("About", None)]))
 
+# ---------- multi-jurisdiction ----------
+ST = {"prohibited": ("Prohibited", "st-no"), "permit": ("Permit only", "st-permit"),
+      "not-listed": ("Not named", "st-ok"), "gray": ("Check first", "st-gray")}
+COVERED = {"CA": ("California", "/california/")}
+for code, d in STATES.items():
+    COVERED[code] = (d["name"], f"/{d['slug']}/")
+ALLKEYS = {"CA": CA_KEYS}
+ALLKEYS.update({c: d["keys"] for c, d in STATES.items()})
+
+
+def badge(status):
+    lab, cls = ST[status]
+    return f'<span class="pill {cls}">{lab}</span>'
+
+
+def tile_map(highlight=None):
+    cells = []
+    for code, name, c, r in TILES:
+        if code in COVERED:
+            cls = "tile on" + (" here" if code == highlight else "")
+            cells.append(f'<a class="{cls}" style="grid-column:{c+1};grid-row:{r+1}" href="{COVERED[code][1]}" '
+                         f'aria-label="{e(name)}: fish rules"><b>{code}</b></a>')
+        else:
+            cells.append(f'<span class="tile" style="grid-column:{c+1};grid-row:{r+1}" title="{e(name)}: coming soon">{code}</span>')
+    return ('<figure class="map"><div class="tiles">' + "".join(cells) + '</div>'
+            f'<figcaption><span class="key on"></span> Researched and live ({len(COVERED)}) '
+            '<span class="key"></span> Coming soon. Each state is added only after its regulation has been read and cited.</figcaption></figure>')
+
+
+FISH_SVG = ('<svg class="fishmark" viewBox="0 0 120 60" aria-hidden="true"><path d="M8 30c14-18 44-24 66-8l20-14v44L74 38C52 54 22 48 8 30z" '
+            'fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/><circle cx="28" cy="27" r="3" fill="currentColor"/>'
+            '<path d="M44 18c4 8 4 16 0 24" fill="none" stroke="currentColor" stroke-width="2"/></svg>')
+
+# ----- species (cross-jurisdiction) pages -----
+species_urls = []
+for key, (label, single, ca_url) in KEY_INFO.items():
+    rows = []
+    counts = {"prohibited": 0, "permit": 0, "not-listed": 0, "gray": 0}
+    for code in sorted(ALLKEYS, key=lambda c: COVERED[c][0]):
+        st, note = ALLKEYS[code].get(key, (None, ""))
+        if not st:
+            continue
+        counts[st] += 1
+        nm, url = COVERED[code]
+        rows.append(f'<tr><td><a href="{url}">{e(nm)}</a></td><td>{badge(st)}</td><td>{e(note)}</td></tr>')
+    fed = FEDERAL_KEYS.get(key)
+    fedhtml = f'<p class="note"><strong>Federal law:</strong> {e(fed)} See <a href="/federal/">federal rules</a>.</p>' if fed else ""
+    q = f"Where are {label.lower()} legal in the US?" if not label.lower().startswith("dwarf") else "Where are dwarf crayfish legal in the US?"
+    restricted = [COVERED[c][0] for c in ALLKEYS if ALLKEYS[c].get(key, ("",))[0] in ("prohibited", "permit")]
+    ans = (f"Of the {len(rows)} jurisdictions researched so far, {label.lower()} are prohibited or permit-only in "
+           + (", ".join(restricted) if restricted else "none") + ". Check the table for each state's rule and source.")
+    faqs = [(q, ans)]
+    for code in ALLKEYS:
+        st, note = ALLKEYS[code].get(key, (None, ""))
+        if st:
+            nm = COVERED[code][0]
+            verdict = {"prohibited": "No.", "permit": "Only with a state permit.", "not-listed": "They are not named in the state's restricted list.", "gray": "It's unclear; check with the state agency."}[st]
+            faqs.append((f"Are {label.lower()} legal in {nm}?", f"{verdict} {note}".strip()))
+    body = (f'<p class="kicker">Species · {len(rows)} jurisdictions</p><h1>{e(q)}</h1>'
+            f'<p class="lede">Status of {e(label.lower())} in each state we have researched, with the rule behind it. '
+            'States not shown haven\'t been researched yet; we don\'t guess.</p>'
+            f'<div class="tally">{badge("prohibited")} {counts["prohibited"]} {badge("permit")} {counts["permit"]} {badge("not-listed")} {counts["not-listed"]} {badge("gray")} {counts["gray"]}</div>'
+            f'<table class="list"><thead><tr><th>Jurisdiction</th><th>Status</th><th>Detail</th></tr></thead><tbody>{"".join(rows)}</tbody></table>{fedhtml}'
+            + (f'<p>California detail: <a href="{ca_url}">full California page</a>.</p>' if ca_url else "")
+            + "<h2>Questions</h2>" + "".join(f"<details><summary>{e(a)}</summary><p>{e(b)}</p></details>" for a, b in faqs[1:]))
+    path = f"/species/{key}/"
+    species_urls.append(page(path, f"Are {label.lower()} legal? State-by-state | Fish Legality" if len(label) < 22 else f"{label}: legal status by state",
+                             f"State-by-state status of {label.lower()}: which US states prohibit them, require a permit, or don't list them, with citations.",
+                             body, [faq_schema(faqs), crumbs_schema([("Home", "/"), ("Species", "/species/"), (label, path)])],
+                             crumbs=[("Home", "/"), ("Species", "/species/"), (label, None)]))
+
+sp_cards = "".join(f'<a class="card" href="/species/{k}/">{FISH_SVG}<span>{e(v[0])}</span></a>' for k, v in KEY_INFO.items())
+species_urls.append(page("/species/", "Aquarium species legality by state | Fish Legality",
+                         "The most-asked aquarium animals, with their legal status in every state researched so far.",
+                         f'<h1>Species, state by state</h1><p class="lede">Pick an animal to see where it is prohibited, permit-only or not listed.</p><div class="cards">{sp_cards}</div>',
+                         [crumbs_schema([("Home", "/"), ("Species", "/species/")])], crumbs=[("Home", "/"), ("Species", None)]))
+
+# ----- state pages -----
+state_urls = []
+for code, d in STATES.items():
+    rows = "".join(f'<tr data-q="{e((g+" "+t).lower())}"><td><strong>{e(g)}</strong><br><span class="tx">{e(t)}</span></td><td>{badge(st)}</td><td>{e(n)}</td></tr>'
+                   for g, t, st, n in d["groups"])
+    keyrows = "".join(f'<tr><td><a href="/species/{k}/">{e(KEY_INFO[k][0])}</a></td><td>{badge(st)}</td><td>{e(n)}</td></tr>'
+                      for k, (st, n) in d["keys"].items())
+    src = "".join(f'<li><a href="{u}">{e(l)}</a></li>' for l, u in d["sources"])
+    nm = d["name"]
+    faqs = [(f"What fish are illegal to own in {nm}?", d["summary"])]
+    for k, (st, n) in d["keys"].items():
+        if k in ("axolotl", "piranha", "pacu", "stingray", "redclaw", "mystery-snail", "snakehead"):
+            v = {"prohibited": "No.", "permit": "Only with a permit.", "not-listed": "They aren't named in the state's list.", "gray": "It's unclear."}[st]
+            faqs.append((f"Are {KEY_INFO[k][0].lower()} legal in {nm}?", f"{v} {n}".strip()))
+    body = (f'<p class="kicker">State · {e(d["agency"])}</p><h1>Aquarium fish laws in {e(nm)}</h1>'
+            f'<p class="lede">{e(d["summary"])}</p>{tile_map(code)}'
+            f'<h2>Most-asked animals in {e(nm)}</h2><table class="list"><thead><tr><th>Animal</th><th>Status</th><th>Detail</th></tr></thead><tbody>{keyrows}</tbody></table>'
+            f'<h2>Everything on the {e(nm)} list that matters to aquarium keepers</h2><p>Rule: {e(d["rule"])}.</p>'
+            f'<label class="search" for="q">Filter this list</label><input id="q" type="search" placeholder="e.g. snail, catfish" autocomplete="off">'
+            f'<table class="list"><thead><tr><th>Group</th><th>Status</th><th>Note</th></tr></thead><tbody>{rows}</tbody></table>'
+            '<p id="nores" class="nores" hidden>Nothing in this summary matches. Check the full rule linked below.</p>'
+            '<aside class="note"><strong>Release is illegal everywhere.</strong> Every state bars releasing aquarium animals into the wild. Rehome through a store or club instead.</aside>'
+            "<h2>Questions</h2>" + "".join(f"<details><summary>{e(a)}</summary><p>{e(b)}</p></details>" for a, b in faqs)
+            + f'<h2>Sources</h2><ul class="src">{src}</ul>'
+            f'<p class="byline">Compiled by Roger Ma, founder of Pet Zone Tropical Fish. Checked against the official list on <time datetime="{CHECKED}">{CHECKED_HUMAN}</time>.</p>'
+            + SEARCH_JS)
+    path = f"/{d['slug']}/"
+    art = {"@context": "https://schema.org", "@type": "Article", "headline": f"Aquarium fish laws in {nm}", "dateModified": CHECKED,
+           "author": AUTHOR, "publisher": ORG, "mainEntityOfPage": SITE + path, "spatialCoverage": {"@type": "State", "name": nm}}
+    state_urls.append(page(path, f"Illegal aquarium fish in {nm}: prohibited species list | Fish Legality",
+                           f"Which aquarium fish, crayfish and snails are prohibited or permit-only in {nm}, from the {d['agency']} rules, with sources.",
+                           body, [art, faq_schema(faqs), crumbs_schema([("Home", "/"), ("States", "/states/"), (nm, path)])],
+                           crumbs=[("Home", "/"), ("States", "/states/"), (nm, None)]))
+
+lst = "".join(f'<li><a href="{u}">{e(n)}</a></li>' for c, (n, u) in sorted(COVERED.items(), key=lambda x: x[1][0]))
+state_urls.insert(0, page("/states/", "Aquarium fish laws by state | Fish Legality",
+                          "A map of US states and territories with their aquarium fish, crayfish and snail restrictions, researched one state at a time.",
+                          f'<h1>Aquarium fish laws by state</h1><p class="lede">Tap a highlighted state. We add states only after reading and citing their rules.</p>{tile_map()}<h2>Live now</h2><ul class="cols">{lst}</ul>',
+                          [crumbs_schema([("Home", "/"), ("States", "/states/")])], crumbs=[("Home", "/"), ("States", None)]))
+
+# ----- home -----
+home_faqs = [
+    ("Are axolotls legal in my state?", "It depends on the state. California restricts the whole genus Ambystoma, so axolotls are illegal there without a permit; Texas and Florida don't list them. See the axolotl page for every state researched."),
+    ("Are piranhas legal in the US?", "Not in California, Texas or Florida, which all prohibit them. Rules elsewhere vary; see the piranha page for each state researched."),
+    ("Which aquarium fish are banned nationwide?", "Federal law bars importing or moving snakeheads and walking catfish across state lines (Lacey Act), and bans import and interstate sale of the Asian arowana (Endangered Species Act)."),
+    ("Is this legal advice?", "No. It's a cited summary of published rules. Confirm with your state's fish and wildlife agency before buying or moving an animal."),
+]
+web = {"@context": "https://schema.org", "@type": "WebSite", "name": NAME, "url": SITE + "/", "publisher": ORG,
+       "description": "Which aquarium fish, amphibians and invertebrates are legal or restricted in each US state, with regulation citations."}
+dataset = {"@context": "https://schema.org", "@type": "Dataset", "name": "Fish Legality: restricted aquarium species by US jurisdiction",
+           "description": "Cited status (prohibited, permit-only, not named) of aquarium fish, amphibians and invertebrates under state and federal rules, starting with California, Texas and Florida.",
+           "url": SITE + "/", "creator": ORG, "license": "https://creativecommons.org/licenses/by/4.0/", "dateModified": CHECKED,
+           "spatialCoverage": "United States", "isAccessibleForFree": True,
+           "distribution": [{"@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": SITE + "/data/california.json"},
+                            {"@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": SITE + "/data/states.json"}]}
+home_body = (
+    '<section class="hero"><div><p class="kicker">Checked ' + e(CHECKED_HUMAN) + ' · every answer cited</p>'
+    '<h1>Is that fish legal <em>where you live?</em></h1>'
+    '<p class="lede">Piranhas, axolotls, stingrays, crayfish, snails. Plain-English answers for aquarium keepers, '
+    'pulled straight from state and federal rules, with a link to the source every time.</p>'
+    '<p class="cta"><a class="btn" href="/states/">Pick your state</a> <a class="btn ghost" href="/species/">Look up an animal</a></p></div>'
+    f'<div class="heroart">{FISH_SVG}<span class="stamp">Check first</span></div></section>'
+    + tile_map() +
+    f'<h2>Most-asked animals</h2><div class="cards">{sp_cards}</div>'
+    '<section class="legend"><h2>How to read the labels</h2><dl>'
+    f'<dt>{badge("prohibited")}</dt><dd>The state bars keeping it without a special permit (usually only for research, zoos or licensed businesses).</dd>'
+    f'<dt>{badge("permit")}</dt><dd>Legal only with a state permit, which is often not available for home aquariums.</dd>'
+    f'<dt>{badge("not-listed")}</dt><dd>Not named on the state\'s restricted list as of the check date. Release is still illegal.</dd>'
+    f'<dt>{badge("gray")}</dt><dd>The rule\'s wording leaves room for doubt. Ask the agency before buying.</dd></dl></section>'
+    '<section><h2>Common questions</h2>' + "".join(f"<details><summary>{e(q)}</summary><p>{e(a)}</p></details>" for q, a in home_faqs) + '</section>')
+urls.insert(0, page("/", "Is that fish legal in your state? Aquarium species laws | Fish Legality",
+                    "State-by-state answers on which aquarium fish, axolotls, crayfish and snails are legal, prohibited or permit-only, with the regulation behind each.",
+                    home_body, [web, dataset, faq_schema(home_faqs)]))
+urls[1:1] = state_urls + species_urls
+
+os.makedirs(os.path.join(ROOT, "data"), exist_ok=True)
+json.dump({"name": NAME, "checked": CHECKED, "license": "CC BY 4.0, attribute fishlegality.com", "federal": FEDERAL_KEYS,
+           "jurisdictions": {**{"CA": {"name": "California", "url": SITE + "/california/", "species": {k: {"status": v[0], "note": v[1]} for k, v in CA_KEYS.items()}}},
+                             **{c: {"name": d["name"], "url": SITE + f"/{d['slug']}/", "rule": d["rule"], "sources": d["sources"],
+                                    "species": {k: {"status": v[0], "note": v[1]} for k, v in d["keys"].items()},
+                                    "groups": [dict(group=g, taxa=t, status=st, note=n) for g, t, st, n in d["groups"]]} for c, d in STATES.items()}}},
+          open(os.path.join(ROOT, "data", "states.json"), "w"),
+          ensure_ascii=False, indent=1)
+
+
 # ---------- 404, sitemap, robots, llms, CNAME ----------
 open(os.path.join(ROOT, "404.html"), "w").write(
     open(os.path.join(ROOT, "index.html")).read().split("<main>")[0] +
@@ -232,11 +367,11 @@ open(os.path.join(ROOT, "404.html"), "w").write(
 sm = "".join(f"<url><loc>{u}</loc><lastmod>{CHECKED}</lastmod></url>" for u in urls)
 open(os.path.join(ROOT, "sitemap.xml"), "w").write(
     f'<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{sm}</urlset>\n')
-open(os.path.join(ROOT, "robots.txt"), "w").write(f"User-agent: *\nAllow: /\n\nSitemap: {SITE}/sitemap.xml\n")
+open(os.path.join(ROOT, "robots.txt"), "w").write("".join(f"User-agent: {b}\nAllow: /\n\n" for b in ["*","Googlebot","Bingbot","GPTBot","OAI-SearchBot","ChatGPT-User","ClaudeBot","Claude-SearchBot","PerplexityBot","Google-Extended","Applebot-Extended"]) + f"Sitemap: {SITE}/sitemap.xml\n")
 open(os.path.join(ROOT, "CNAME"), "w").write("fishlegality.com\n")
-llms = [f"# {NAME}", "", "> Which aquarium fish, amphibians and invertebrates are restricted in California (14 CCR §671) and federally (Lacey Act, ESA), "
+llms = [f"# {NAME}", "", "> Which aquarium fish, amphibians and invertebrates are legal, prohibited or permit-only in each US state researched (California, Texas, Florida so far) and federally (Lacey Act, ESA), "
         f"with the regulation behind each answer. Run by Pet Zone Tropical Fish, San Diego. Last checked {CHECKED}.", "",
-        "## Lists", f"- [California restricted aquarium species]({SITE}/california/)", f"- [Machine-readable data (JSON)]({SITE}/data/california.json)", f"- [Federal rules]({SITE}/federal/)", "", "## Species"]
+        "## Lists", f"- [All states map]({SITE}/states/)", f"- [Species, state by state]({SITE}/species/)"] + [f"- [{d['name']} aquarium fish laws]({SITE}/{d['slug']}/)" for d in STATES.values()] + [f"- [Where are {v[0].lower()} legal?]({SITE}/species/{k}/)" for k, v in KEY_INFO.items()] + [f"- [California restricted aquarium species]({SITE}/california/)", f"- [Machine-readable state data (JSON)]({SITE}/data/states.json)", f"- [Machine-readable data (JSON)]({SITE}/data/california.json)", f"- [Federal rules]({SITE}/federal/)", "", "## Species"]
 llms += [f"- [{s['faqs'][0][0]}]({SITE}/california/{s['slug']}/): {STATUS[s['status']][0]}" for s in SPECIES]
 llms += ["", "## About", f"- [About and corrections]({SITE}/about/)"]
 open(os.path.join(ROOT, "llms.txt"), "w").write("\n".join(llms) + "\n")
