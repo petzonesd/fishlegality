@@ -1988,6 +1988,135 @@
     }
    ]
   },
+  "NJ": {
+   "name": "New Jersey",
+   "url": "https://fishlegality.com/new-jersey/",
+   "rule": "N.J.A.C. 7:25-6, 2026-2030 Fish Code (last amended February 17, 2026), sections 6.1(g), 6.2 and 6.26; and N.J.A.C. 7:25-4.2 and 4.6 (exotic and nongame wildlife permits)",
+   "sources": [
+    [
+     "NJDEP: New Jersey Fish Code",
+     "https://dep.nj.gov/njfw/fishing/freshwater/new-jersey-fish-code/"
+    ],
+    [
+     "N.J.A.C. 7:25-6, 2026-2030 Fish Code, courtesy copy (NJDEP, PDF)",
+     "https://dep.nj.gov/wp-content/uploads/njfw/fish-code-2026-2030.pdf"
+    ],
+    [
+     "N.J.A.C. 7:25-4.2, Permit required (Cornell LII)",
+     "https://www.law.cornell.edu/regulations/new-jersey/N-J-A-C-7-25-4-2"
+    ],
+    [
+     "N.J.A.C. 7:25-4.6, Permit types and fees (Cornell LII)",
+     "https://www.law.cornell.edu/regulations/new-jersey/N-J-A-C-7-25-4-6"
+    ]
+   ],
+   "species": {
+    "piranha": {
+     "status": "not-listed",
+     "note": "Not named in the Fish Code."
+    },
+    "pacu": {
+     "status": "not-listed",
+     "note": "Not named."
+    },
+    "snakehead": {
+     "status": "prohibited",
+     "note": "Channa spp. are potentially dangerous fish: no live possession."
+    },
+    "stingray": {
+     "status": "not-listed",
+     "note": "Not named."
+    },
+    "arowana": {
+     "status": "not-listed",
+     "note": "Not named; the Asian arowana is still banned federally."
+    },
+    "arapaima": {
+     "status": "not-listed",
+     "note": "Not named."
+    },
+    "crayfish": {
+     "status": "not-listed",
+     "note": "Not named in the Fish Code or the exotic wildlife permit rules we read."
+    },
+    "redclaw": {
+     "status": "not-listed",
+     "note": "Not named."
+    },
+    "mystery-snail": {
+     "status": "not-listed",
+     "note": "Not named."
+    },
+    "tilapia": {
+     "status": "not-listed",
+     "note": "Not named."
+    },
+    "walking-catfish": {
+     "status": "not-listed",
+     "note": "Not named in New Jersey's rules; Clariidae are still federally injurious (no import or interstate transport)."
+    },
+    "electric-eel": {
+     "status": "not-listed",
+     "note": "Not named."
+    },
+    "axolotl": {
+     "status": "permit",
+     "note": "Exotic amphibians need a Division of Fish and Wildlife permit under N.J.A.C. 7:25-4.2; a hobby permit is available to individuals."
+    },
+    "gar": {
+     "status": "not-listed",
+     "note": "Not on the potentially dangerous fish list; the longnose gar is native, and wild-caught native fish follow Fish Code limits."
+    },
+    "flowerhorn": {
+     "status": "not-listed",
+     "note": "Not named."
+    }
+   },
+   "groups": [
+    {
+     "group": "Snakeheads",
+     "taxa": "Channa spp.",
+     "status": "prohibited",
+     "note": "Potentially dangerous fish: live possession and release prohibited."
+    },
+    {
+     "group": "Asian swamp eel",
+     "taxa": "Monopterus albus",
+     "status": "prohibited",
+     "note": ""
+    },
+    {
+     "group": "Pond loach",
+     "taxa": "Misgurnus anguillicaudatus",
+     "status": "prohibited",
+     "note": "Sold in the aquarium trade as the dojo or weather loach."
+    },
+    {
+     "group": "Carps",
+     "taxa": "Bighead carp, silver carp, diploid grass carp",
+     "status": "prohibited",
+     "note": "Stocking goldfish or koi in any water is also prohibited."
+    },
+    {
+     "group": "Catfishes, gobies, drum and sunfishes",
+     "taxa": "Blue catfish (Ictalurus furcatus); flathead catfish; round goby; freshwater drum; green sunfish; warmouth; brook stickleback; black bass other than largemouth and smallmouth (Micropterus spp.)",
+     "status": "prohibited",
+     "note": ""
+    },
+    {
+     "group": "Releasing any fish",
+     "taxa": "All fish species, subspecies and hybrids, native or exotic",
+     "status": "permit",
+     "note": "No release into the aquatic environment without a fish stocking permit."
+    },
+    {
+     "group": "Exotic amphibians",
+     "taxa": "Any amphibian not native to New Jersey",
+     "status": "permit",
+     "note": "Possession requires a Division permit (N.J.A.C. 7:25-4.2); the individual hobby permit is $10 a year."
+    }
+   ]
+  },
   "NY": {
    "name": "New York",
    "url": "https://fishlegality.com/new-york/",
