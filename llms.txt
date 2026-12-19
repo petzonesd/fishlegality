@@ -1,6 +1,6 @@
 # Fish Legality
 
-> Which aquarium fish, amphibians and invertebrates are legal, prohibited or permit-only in each US state researched (California, Texas, Florida, Oregon, Nevada, Hawaii, Washington, Pennsylvania, Illinois, Michigan, Ohio, Arizona, New Jersey, New York so far) and federally (Lacey Act, ESA), with the regulation behind each answer. Run by Pet Zone Tropical Fish, San Diego. Last checked 2026-12-16.
+> Which aquarium fish, amphibians and invertebrates are legal, prohibited or permit-only in each US state researched (California, Texas, Florida, Oregon, Nevada, Hawaii, Washington, Pennsylvania, Illinois, Michigan, Ohio, Arizona, New Jersey, New York, Georgia, North Carolina, Virginia, Massachusetts, Colorado so far) and federally (Lacey Act, ESA), with the regulation behind each answer. Run by Pet Zone Tropical Fish, San Diego. Last checked 2026-12-16.
 
 ## Lists
 - [All states map](https://fishlegality.com/states/)
@@ -18,6 +18,11 @@
 - [Arizona aquarium fish laws](https://fishlegality.com/arizona/)
 - [New Jersey aquarium fish laws](https://fishlegality.com/new-jersey/)
 - [New York aquarium fish laws](https://fishlegality.com/new-york/)
+- [Georgia aquarium fish laws](https://fishlegality.com/georgia/)
+- [North Carolina aquarium fish laws](https://fishlegality.com/north-carolina/)
+- [Virginia aquarium fish laws](https://fishlegality.com/virginia/)
+- [Massachusetts aquarium fish laws](https://fishlegality.com/massachusetts/)
+- [Colorado aquarium fish laws](https://fishlegality.com/colorado/)
 - [Where are piranhas legal?](https://fishlegality.com/species/piranha/)
 - [Where are pacu legal?](https://fishlegality.com/species/pacu/)
 - [Where are snakeheads legal?](https://fishlegality.com/species/snakehead/)
