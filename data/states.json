@@ -1814,6 +1814,310 @@
      "note": "Legal to keep unless listed, but illegal to possess or sell for release, or to release."
     }
    ]
+  },
+  "AZ": {
+   "name": "Arizona",
+   "url": "https://fishlegality.com/arizona/",
+   "rule": "Arizona Administrative Code R12-4-406 (Restricted Live Wildlife), as amended effective February 1, 2026 (32 A.A.R. 7), with R12-4-405 and R12-4-407",
+   "sources": [
+    [
+     "12 A.A.C. 4, Game and Fish Commission, Supp. 26-2 (Arizona Secretary of State, PDF)",
+     "https://apps.azsos.gov/public_services/Title_12/12-04.pdf"
+    ],
+    [
+     "AZGFD: Amended Article 4 rules now in effect (Feb. 26, 2026)",
+     "https://www.azgfd.com/2026/02/26/amended-article-4-rules-now-in-effect/"
+    ]
+   ],
+   "species": {
+    "piranha": {
+     "status": "prohibited",
+     "note": "Pygocentrus, Pygopristis and Serrasalmus: special license only."
+    },
+    "pacu": {
+     "status": "not-listed",
+     "note": "Not named; only three piranha genera are listed."
+    },
+    "snakehead": {
+     "status": "prohibited",
+     "note": "All Channidae."
+    },
+    "stingray": {
+     "status": "prohibited",
+     "note": "All Potamotrygonidae."
+    },
+    "arowana": {
+     "status": "not-listed",
+     "note": "Only the genus Arapaima is listed; the Asian arowana is still banned federally."
+    },
+    "arapaima": {
+     "status": "prohibited",
+     "note": "Genus Arapaima, all species."
+    },
+    "crayfish": {
+     "status": "prohibited",
+     "note": "All freshwater Cambaridae (and four other crayfish families)."
+    },
+    "redclaw": {
+     "status": "prohibited",
+     "note": "All freshwater Parastacidae."
+    },
+    "mystery-snail": {
+     "status": "prohibited",
+     "note": "All Ampullariidae, the family that includes Pomacea."
+    },
+    "tilapia": {
+     "status": "prohibited",
+     "note": "Five named species and their hybrids; other tilapia are not named."
+    },
+    "walking-catfish": {
+     "status": "prohibited",
+     "note": "All Clariidae."
+    },
+    "electric-eel": {
+     "status": "prohibited",
+     "note": "Electrophorus electricus."
+    },
+    "axolotl": {
+     "status": "not-listed",
+     "note": "No salamanders are on the restricted list."
+    },
+    "gar": {
+     "status": "prohibited",
+     "note": "All Lepisosteidae."
+    },
+    "flowerhorn": {
+     "status": "not-listed",
+     "note": "Cichlids are not listed; hybrids are restricted only if a parent is a restricted species, such as a listed tilapia."
+    }
+   },
+   "groups": [
+    {
+     "group": "Piranhas",
+     "taxa": "All species of Pygocentrus, Pygopristis and Serrasalmus",
+     "status": "prohibited",
+     "note": "Restricted: special license only. Pacu genera are not named."
+    },
+    {
+     "group": "Snakeheads",
+     "taxa": "Family Channidae, all",
+     "status": "prohibited",
+     "note": ""
+    },
+    {
+     "group": "Freshwater stingrays",
+     "taxa": "Family Potamotrygonidae, all",
+     "status": "prohibited",
+     "note": ""
+    },
+    {
+     "group": "Arapaima",
+     "taxa": "Genus Arapaima, all",
+     "status": "prohibited",
+     "note": "Other arowanas are not named."
+    },
+    {
+     "group": "Electric eel and big predatory catfishes",
+     "taxa": "Electrophorus electricus; Clariidae (all); Brachyplatystoma; Silurus and Wallago; Cetopsidae and Trichomycteridae",
+     "status": "prohibited",
+     "note": ""
+    },
+    {
+     "group": "Gars and tiger/wolf fish",
+     "taxa": "Family Lepisosteidae, all; Hoplias and Hydrocynus",
+     "status": "prohibited",
+     "note": ""
+    },
+    {
+     "group": "Astyanax tetras",
+     "taxa": "Genus Astyanax, all",
+     "status": "prohibited",
+     "note": "Includes the Mexican tetra sold as the blind cave tetra."
+    },
+    {
+     "group": "Tilapia",
+     "taxa": "Oreochromis aureus, O. mossambicus, O. niloticus, O. urolepis hornorum, Tilapia zillii, and hybrids",
+     "status": "prohibited",
+     "note": "Restaurants and markets may sell them dead."
+    },
+    {
+     "group": "Game and pond fish families",
+     "taxa": "Centrarchidae (sunfish), Ictaluridae (catfish), Serranidae, Salmonidae, Acipenseridae (sturgeon); grass carp",
+     "status": "prohibited",
+     "note": "Live possession is restricted."
+    },
+    {
+     "group": "Crayfish and other crustaceans",
+     "taxa": "All freshwater Astacidae, Cambaridae, Cambaroididae, Cricoidoscelosidae and Parastacidae; Eriocheir sinensis; family Mysidae",
+     "status": "prohibited",
+     "note": "Covers dwarf crayfish, marbled crayfish and redclaw."
+    },
+    {
+     "group": "Apple and mystery snails",
+     "taxa": "Family Ampullariidae, all; genus Cipangopaludina, all",
+     "status": "prohibited",
+     "note": "Ampullariidae includes Pomacea, the aquarium mystery snail."
+    },
+    {
+     "group": "Other mollusks",
+     "taxa": "Corbicula fluminea; Dreissenidae; Potamopyrgus antipodarum; Euglandina rosea; Mytilopsis leucophaeata",
+     "status": "prohibited",
+     "note": ""
+    },
+    {
+     "group": "Frogs and toads",
+     "taxa": "Genus Rana, all (bullfrogs excepted under A.R.S. § 17-102); genus Xenopus, all; Bufo marinus, B. horribilis, B. schneideri",
+     "status": "prohibited",
+     "note": "No salamanders are listed."
+    },
+    {
+     "group": "Other aquarium-trade aquatic animals",
+     "taxa": "Anything used in the aquarium trade that is not listed in R12-4-406",
+     "status": "not-listed",
+     "note": "May be imported without a license for use as a pet or educational display, kept in an aquarium or enclosed pond that prevents escape."
+    }
+   ]
+  },
+  "NY": {
+   "name": "New York",
+   "url": "https://fishlegality.com/new-york/",
+   "rule": "6 NYCRR Part 575 (Prohibited and Regulated Invasive Species), effective March 10, 2015",
+   "sources": [
+    [
+     "DEC: 6 NYCRR Part 575 prohibited and regulated invasive species list (PDF)",
+     "https://extapps.dec.ny.gov/docs/lands_forests_pdf/islist.pdf"
+    ],
+    [
+     "DEC: Part 575 regulation brochure (PDF)",
+     "https://extapps.dec.ny.gov/docs/lands_forests_pdf/is575regbrochure.pdf"
+    ],
+    [
+     "DEC: Invasive species regulations",
+     "https://dec.ny.gov/nature/animals-fish-plants/invasive-species/regulations"
+    ],
+    [
+     "6 NYCRR 575.4, Regulated invasive species (Justia)",
+     "https://regulations.justia.com/states/new-york/title-6/chapter-v/subchapter-c/part-575/section-575-4"
+    ]
+   ],
+   "species": {
+    "piranha": {
+     "status": "not-listed",
+     "note": "Not named in Part 575."
+    },
+    "pacu": {
+     "status": "not-listed",
+     "note": "Not named."
+    },
+    "snakehead": {
+     "status": "prohibited",
+     "note": "Three Channa species are named; all Channa are federally injurious anyway."
+    },
+    "stingray": {
+     "status": "not-listed",
+     "note": "Not named."
+    },
+    "arowana": {
+     "status": "not-listed",
+     "note": "Not named; the Asian arowana is still banned federally."
+    },
+    "arapaima": {
+     "status": "not-listed",
+     "note": "Not named."
+    },
+    "crayfish": {
+     "status": "not-listed",
+     "note": "Only the rusty crayfish is prohibited; dwarf and other Cambaridae are not named."
+    },
+    "redclaw": {
+     "status": "not-listed",
+     "note": "Not named."
+    },
+    "mystery-snail": {
+     "status": "gray",
+     "note": "New York prohibits the Chinese and Japanese mystery snails (Bellamya, also called Cipangopaludina). The aquarium mystery snail is an apple snail (Pomacea), which is not named. Because the common names overlap, ask DEC."
+    },
+    "tilapia": {
+     "status": "not-listed",
+     "note": "Blue and Nile tilapia are regulated: legal to own and sell, illegal to release. Other tilapia are not named."
+    },
+    "walking-catfish": {
+     "status": "prohibited",
+     "note": "Clarias batrachus."
+    },
+    "electric-eel": {
+     "status": "not-listed",
+     "note": "Not named."
+    },
+    "axolotl": {
+     "status": "not-listed",
+     "note": "Not named."
+    },
+    "gar": {
+     "status": "not-listed",
+     "note": "Not named; gars are native to New York."
+    },
+    "flowerhorn": {
+     "status": "not-listed",
+     "note": "Not named."
+    }
+   },
+   "groups": [
+    {
+     "group": "Snakeheads",
+     "taxa": "Channa argus, C. marulius, C. micropeltes",
+     "status": "prohibited",
+     "note": "All Channa are also federally injurious."
+    },
+    {
+     "group": "Walking catfish",
+     "taxa": "Clarias batrachus",
+     "status": "prohibited",
+     "note": ""
+    },
+    {
+     "group": "Oriental weatherfish",
+     "taxa": "Misgurnus anguillicaudatus",
+     "status": "prohibited",
+     "note": "The dojo loach of the aquarium trade."
+    },
+    {
+     "group": "Mosquitofish",
+     "taxa": "Gambusia affinis, G. holbrooki",
+     "status": "prohibited",
+     "note": ""
+    },
+    {
+     "group": "Carps, gobies and others",
+     "taxa": "Bighead, silver, largescale silver and black carp; tench (Tinca tinca); round and tubenose gobies; sea lamprey",
+     "status": "prohibited",
+     "note": ""
+    },
+    {
+     "group": "Crayfish, crabs and shrimp",
+     "taxa": "Rusty crayfish (Orconectes rusticus); Chinese mitten crab; Asian shore crab; bloody red shrimp (Hemimysis anomala)",
+     "status": "prohibited",
+     "note": "Other crayfish are not named."
+    },
+    {
+     "group": "Snails, clams and mussels",
+     "taxa": "Chinese mystery snail (Bellamya or Cipangopaludina chinensis); Japanese mystery snail (Bellamya japonica); faucet snail; New Zealand mud snail; Asian clam; zebra and quagga mussels; giant African land snails",
+     "status": "prohibited",
+     "note": "Apple snails (Pomacea) are not named."
+    },
+    {
+     "group": "Regulated fish",
+     "taxa": "Goldfish; common carp and koi; red shiner; Asian swamp eel (Monopterus albus); blue and Nile tilapia; red and common lionfish; ruffe; zander; rudd",
+     "status": "not-listed",
+     "note": "Regulated: legal to own, sell and breed, but may not be released. Sold with an invasive species label."
+    },
+    {
+     "group": "Regulated amphibians and reptiles",
+     "taxa": "African clawed frog (Xenopus laevis); red-eared slider",
+     "status": "not-listed",
+     "note": "Regulated: legal to own; may not be released."
+    }
+   ]
   }
  }
 }
