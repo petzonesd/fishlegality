@@ -27,7 +27,7 @@ table{width:100%;border-collapse:collapse;margin:1rem 0}
 .facts th,.facts td{text-align:left;vertical-align:top;padding:.7rem .6rem;border-bottom:1px solid var(--rule)}
 .facts th{width:30%;font:600 .78rem/1.5 "IBM Plex Mono",monospace;text-transform:uppercase;letter-spacing:.05em;color:var(--muted)}
 .list th{text-align:left;font:600 .72rem/1 "IBM Plex Mono",monospace;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);padding:.6rem .5rem;border-bottom:2px solid var(--ink)}
-.list td{padding:.65rem .5rem;border-bottom:1px solid var(--rule);vertical-align:top}
+.list td{padding:.65rem .5rem;border-bottom:1px solid var(--rule);vertical-align:top;overflow-wrap:anywhere}
 .list td:first-child a{font-weight:600}
 .list .tx{font-style:italic;color:var(--muted);font-size:.92rem}
 .list tr:hover td{background:var(--hl)}
