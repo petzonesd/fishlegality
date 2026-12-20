@@ -3070,6 +3070,763 @@
      "note": "Tiger salamanders need a herp collection and possession license; bullfrogs are invasive."
     }
    ]
+  },
+  "UT": {
+   "name": "Utah",
+   "url": "https://fishlegality.com/utah/",
+   "rule": "Utah Admin. Code R657-3c (Certification of registration: fish, mollusks and crustaceans), Table 3c-1, DWR text last changed July 8, 2026; and R657-53 (amphibians and reptiles), last changed October 1, 2023",
+   "sources": [
+    [
+     "DWR: R657-3c, Certification of registration, fish, mollusks and crustaceans",
+     "https://wildlife.utah.gov/rules/r657-03c"
+    ],
+    [
+     "DWR: Fish, mollusk and crustacean species tables",
+     "https://wildlife.utah.gov/cip/species-tables.html"
+    ],
+    [
+     "Utah Admin. Code R657-3c-5 (Cornell LII)",
+     "https://www.law.cornell.edu/regulations/utah/Utah-Admin-Code-R657-3c-5"
+    ],
+    [
+     "DWR: R657-53, Amphibian and reptile collection, importation, transportation and possession",
+     "https://wildlife.utah.gov/r657-53.html"
+    ],
+    [
+     "DWR: Reptile and amphibian species tables",
+     "https://wildlife.utah.gov/reptiles-amphibians-species-tables.html"
+    ]
+   ],
+   "species": {
+    "piranha": {
+     "status": "prohibited",
+     "note": "All piranha species in five genera."
+    },
+    "pacu": {
+     "status": "gray",
+     "note": "The red-bellied pacu is prohibited; other pacu, such as Colossoma, are not named. Ask DWR."
+    },
+    "snakehead": {
+     "status": "prohibited",
+     "note": "The northern snakehead is named. All Channa are federally injurious, and Utah's ornamental catch-all excludes federally prohibited species."
+    },
+    "stingray": {
+     "status": "not-listed",
+     "note": "Not named; ornamental species sold for display are noncontrolled unless listed."
+    },
+    "arowana": {
+     "status": "not-listed",
+     "note": "Not named; the Asian arowana is still banned federally."
+    },
+    "arapaima": {
+     "status": "not-listed",
+     "note": "Not named."
+    },
+    "crayfish": {
+     "status": "gray",
+     "note": "Dwarf crayfish (Cambarellus) are not named. They may fall under the ornamental catch-all, but the table also presumes unlisted species prohibited. Ask DWR."
+    },
+    "redclaw": {
+     "status": "prohibited",
+     "note": "Cherax quadricarinatus is named."
+    },
+    "mystery-snail": {
+     "status": "gray",
+     "note": "Only the channeled apple snail (Pomacea canaliculata) and the Chinese mystery snail are prohibited. The aquarium mystery snail (usually P. diffusa) is not named; ask DWR."
+    },
+    "tilapia": {
+     "status": "prohibited",
+     "note": "Oreochromis, Sarotherodon, Coptodon and two other genera."
+    },
+    "walking-catfish": {
+     "status": "prohibited",
+     "note": "Clarias batrachus is named; all Clariidae are federally injurious."
+    },
+    "electric-eel": {
+     "status": "not-listed",
+     "note": "Not named."
+    },
+    "axolotl": {
+     "status": "gray",
+     "note": "Not listed in R657-53's tables, so it defaults to controlled. The rule doesn't clearly say whether a pet axolotl needs a certificate of registration; ask DWR."
+    },
+    "gar": {
+     "status": "prohibited",
+     "note": "All Lepisosteidae."
+    },
+    "flowerhorn": {
+     "status": "not-listed",
+     "note": "Not named; DWR's 2026 draft would add the convict cichlid, not flowerhorns."
+    }
+   },
+   "groups": [
+    {
+     "group": "Ornamental and marine species",
+     "taxa": "Any ornamental fish, mollusk or crustacean sold for display; any marine species",
+     "status": "not-listed",
+     "note": "Noncontrolled: no certificate needed, unless the species is listed as prohibited or controlled."
+    },
+    {
+     "group": "Piranhas",
+     "taxa": "Catoprion, Pristobrycon, Pygocentrus, Pygopristis, Serrasalmus, all species",
+     "status": "prohibited",
+     "note": ""
+    },
+    {
+     "group": "Red-bellied pacu",
+     "taxa": "Piaractus brachypomus",
+     "status": "prohibited",
+     "note": "Other pacu are not named."
+    },
+    {
+     "group": "Gars",
+     "taxa": "Family Lepisosteidae, all",
+     "status": "prohibited",
+     "note": ""
+    },
+    {
+     "group": "Tilapia",
+     "taxa": "Coelotilapia, Coptodon, Heterotilapia, Oreochromis, Sarotherodon, all species",
+     "status": "prohibited",
+     "note": "The genus Tilapia itself is not listed."
+    },
+    {
+     "group": "Snakehead, walking catfish, swamp eel",
+     "taxa": "Channa argus; Clarias batrachus; Monopterus albus",
+     "status": "prohibited",
+     "note": "Only these species are named."
+    },
+    {
+     "group": "Parasitic catfishes",
+     "taxa": "Families Cetopsidae and Trichomycteridae, all",
+     "status": "prohibited",
+     "note": "Includes candiru and whale catfishes."
+    },
+    {
+     "group": "Carps and other fish",
+     "taxa": "Bighead, black, silver and diploid grass carp; tiger fish (Hydrocynus vittatus); Nile perch; zander; tench; round goby; rudd; ide; bowfin and others",
+     "status": "prohibited",
+     "note": "Triploid grass carp are controlled."
+    },
+    {
+     "group": "Convict cichlid",
+     "taxa": "Amatitlania nigrofasciata",
+     "status": "gray",
+     "note": "Added as prohibited in DWR's 2026 rule draft but not in the current species tables. Ask DWR."
+    },
+    {
+     "group": "Sport, bait and pond fish",
+     "taxa": "Common carp and koi; bluegill; basses; channel catfish; trouts; northern pike; mosquitofish; fathead minnow and others",
+     "status": "permit",
+     "note": "Controlled: certificate of registration needed."
+    },
+    {
+     "group": "Australian crayfish",
+     "taxa": "Redclaw (Cherax quadricarinatus), marron (C. tenuimanus), yabby (C. destructor)",
+     "status": "prohibited",
+     "note": "Other Cherax are not named."
+    },
+    {
+     "group": "Other crayfish and crabs",
+     "taxa": "Rusty, signal and marbled crayfish; Chinese mitten, Asian shore and European green crabs; killer shrimp",
+     "status": "prohibited",
+     "note": "Virile and pilose crayfish are controlled."
+    },
+    {
+     "group": "Snails and mussels",
+     "taxa": "Channeled apple snail (Pomacea canaliculata); Chinese mystery snail; faucet snail; red-rimmed melania (Melanoides tuberculata); New Zealand mudsnail; zebra, quagga and golden mussels; Asian clam",
+     "status": "prohibited",
+     "note": "Red-rimmed melania is the Malaysian trumpet snail."
+    },
+    {
+     "group": "Native snails and clams",
+     "taxa": "Physa, ramshorn (Helisoma, Planorbella and others), pondsnail and other native genera",
+     "status": "permit",
+     "note": "Controlled."
+    },
+    {
+     "group": "Amphibians",
+     "taxa": "Classified under R657-53; an unlisted species defaults to controlled",
+     "status": "gray",
+     "note": "Bullfrogs are noncontrolled. The rule doesn't clearly say whether a captive-bred controlled amphibian needs a certificate."
+    }
+   ]
+  },
+  "TN": {
+   "name": "Tennessee",
+   "url": "https://fishlegality.com/tennessee/",
+   "rule": "Tenn. Comp. R. & Regs. 1660-01-18-.03 (Classes of wildlife), last amended effective January 30, 2022, and 1660-01-18-.02 (Permits); under Tenn. Code Ann. § 70-4-403",
+   "sources": [
+    [
+     "Tenn. Comp. R. & Regs. 1660-01-18-.03, Classes of wildlife (Cornell LII)",
+     "https://www.law.cornell.edu/regulations/tennessee/Tenn-Comp-R-Regs-1660-01-18-.03"
+    ],
+    [
+     "Tenn. Comp. R. & Regs. 1660-01-18-.02, Permits (Cornell LII)",
+     "https://www.law.cornell.edu/regulations/tennessee/Tenn-Comp-R-Regs-1660-01-18-.02"
+    ],
+    [
+     "Tenn. Code Ann. § 70-4-403 (Justia, 2021)",
+     "https://law.justia.com/codes/tennessee/2021/title-70/chapter-4/part-4/section-70-4-403/"
+    ],
+    [
+     "TWRA: Rules and regulations of live wildlife",
+     "https://tn.gov/twra/law-enforcement/permits/rules-and-regulations-of-live-wildlife.html"
+    ],
+    [
+     "TWRA: Live bait regulations",
+     "https://www.tn.gov/twra/fishing-regs/live-bait-regs.html"
+    ]
+   ],
+   "species": {
+    "piranha": {
+     "status": "not-listed",
+     "note": "Not named; non-native fish in aquaria are excepted from Class V. Bringing them into the state needs a TWRA import permit."
+    },
+    "pacu": {
+     "status": "not-listed",
+     "note": "Not named; same aquarium exception and import permit rule."
+    },
+    "snakehead": {
+     "status": "prohibited",
+     "note": "All Channidae are Class V, with no aquarium exception."
+    },
+    "stingray": {
+     "status": "not-listed",
+     "note": "Not named; same aquarium exception and import permit rule."
+    },
+    "arowana": {
+     "status": "not-listed",
+     "note": "Not named; the Asian arowana is still banned federally."
+    },
+    "arapaima": {
+     "status": "not-listed",
+     "note": "Not named; same aquarium exception and import permit rule."
+    },
+    "crayfish": {
+     "status": "gray",
+     "note": "Only the marbled crayfish is named. Non-native crayfish in aquaria are excepted from Class V, but native crayfish are Class II wildlife and can't be bought or sold as bait. Ask TWRA about dwarf crayfish."
+    },
+    "redclaw": {
+     "status": "not-listed",
+     "note": "Not named; non-native crustaceans in aquaria are excepted."
+    },
+    "mystery-snail": {
+     "status": "not-listed",
+     "note": "Not named; non-native mollusks in aquaria are excepted."
+    },
+    "tilapia": {
+     "status": "not-listed",
+     "note": "Not named; importing it needs a permit unless it is on TWRA's fish-farming list."
+    },
+    "walking-catfish": {
+     "status": "not-listed",
+     "note": "Not named; all Clariidae are federally injurious."
+    },
+    "electric-eel": {
+     "status": "not-listed",
+     "note": "Not named; it is not a swamp eel (Synbranchidae)."
+    },
+    "axolotl": {
+     "status": "gray",
+     "note": "Not named. The law makes non-poisonous amphibians Class III, but the rule's aquarium exception covers only fish, crustaceans and mollusks, so the Class V catch-all for non-native freshwater aquatic life may reach it. Ask TWRA."
+    },
+    "gar": {
+     "status": "not-listed",
+     "note": "Not named; gars are native to Tennessee, and native aquatic species legally held in aquaria need no possession permit."
+    },
+    "flowerhorn": {
+     "status": "not-listed",
+     "note": "Not named; non-native fish in aquaria are excepted."
+    }
+   },
+   "groups": [
+    {
+     "group": "Aquarium fish, crustaceans and mollusks",
+     "taxa": "Non-native freshwater fish, crustaceans and mollusks held in aquaria, other than the species below",
+     "status": "not-listed",
+     "note": "Excepted from Class V; the law puts aquarium fish in Class III (no wildlife permit)."
+    },
+    {
+     "group": "Importing fish",
+     "taxa": "Any fish species brought into Tennessee, except natives, certified triploid grass carp, approved fish-farming species and golden orfe",
+     "status": "permit",
+     "note": "TWRA importation permit (1660-01-18-.02)."
+    },
+    {
+     "group": "Snakeheads and swamp eels",
+     "taxa": "Family Channidae, all; family Synbranchidae, all",
+     "status": "prohibited",
+     "note": "Class V: zoos only."
+    },
+    {
+     "group": "Carps and other fish",
+     "taxa": "Black, bighead and silver carp; rudd; round goby; ruffe; blueback herring",
+     "status": "prohibited",
+     "note": "Class V: zoos only."
+    },
+    {
+     "group": "Marbled crayfish",
+     "taxa": "Procambarus fallax f. virginalis",
+     "status": "prohibited",
+     "note": "Class V: zoos only."
+    },
+    {
+     "group": "Mussels and snails",
+     "taxa": "Zebra mussel; New Zealand mudsnail; gold Asian clam (Corbicula fluminalis)",
+     "status": "prohibited",
+     "note": "Class V: zoos only."
+    },
+    {
+     "group": "African clawed frog",
+     "taxa": "Xenopus laevis (printed 'lacvis' in the rule)",
+     "status": "prohibited",
+     "note": "Class V: zoos only."
+    },
+    {
+     "group": "Other non-native freshwater aquatic life",
+     "taxa": "Non-native freshwater animals not held in aquaria",
+     "status": "prohibited",
+     "note": "Class V by the rule's catch-all."
+    },
+    {
+     "group": "Native fish, crayfish and amphibians",
+     "taxa": "Species native to Tennessee",
+     "status": "not-listed",
+     "note": "Class II, but no possession permit is needed for legally obtained native aquatic species in aquaria or native non-poisonous amphibians. Buying or selling crayfish and amphibians as bait is banned."
+    }
+   ]
+  },
+  "LA": {
+   "name": "Louisiana",
+   "url": "https://fishlegality.com/louisiana/",
+   "rule": "La. R.S. 56:319 (last amended by Acts 2003, No. 91), with R.S. 56:319.1 and LAC 76:VII.915 (Aquarium livestock)",
+   "sources": [
+    [
+     "La. R.S. 56:319 (Louisiana Legislature)",
+     "https://www.legis.la.gov/Legis/LawPrint.aspx?d=105196"
+    ],
+    [
+     "La. R.S. 56:319.1 (Louisiana Legislature)",
+     "https://www.legis.la.gov/Legis/Law.aspx?d=105197"
+    ],
+    [
+     "LAC 76:VII.915, Aquarium livestock (Justia)",
+     "https://regulations.justia.com/states/louisiana/title-76/part-vii/chapter-9/section-vii-915"
+    ],
+    [
+     "LDWF: Northern snakehead found in Concordia Parish",
+     "https://wlf.louisiana.gov/news/northern-snakehead-fish-found-in-concordia-parish"
+    ]
+   ],
+   "species": {
+    "piranha": {
+     "status": "prohibited",
+     "note": "Possession and sale banned outright."
+    },
+    "pacu": {
+     "status": "not-listed",
+     "note": "Not named; only 'piranha' is listed."
+    },
+    "snakehead": {
+     "status": "permit",
+     "note": "All Channidae: secretary's written permission needed, and LDWF says live snakeheads are illegal to possess."
+    },
+    "stingray": {
+     "status": "not-listed",
+     "note": "Not named."
+    },
+    "arowana": {
+     "status": "not-listed",
+     "note": "Not named; the Asian arowana is still banned federally."
+    },
+    "arapaima": {
+     "status": "not-listed",
+     "note": "Not named."
+    },
+    "crayfish": {
+     "status": "not-listed",
+     "note": "Not named; R.S. 56:319 covers fish only."
+    },
+    "redclaw": {
+     "status": "not-listed",
+     "note": "Not named."
+    },
+    "mystery-snail": {
+     "status": "not-listed",
+     "note": "Not named."
+    },
+    "tilapia": {
+     "status": "permit",
+     "note": "All tilapia: secretary's written permission needed."
+    },
+    "walking-catfish": {
+     "status": "permit",
+     "note": "All Clariidae: secretary's written permission needed. Clariidae are also federally injurious."
+    },
+    "electric-eel": {
+     "status": "permit",
+     "note": "Electrophorus: secretary's written permission needed."
+    },
+    "axolotl": {
+     "status": "not-listed",
+     "note": "Not named; no amphibians are listed."
+    },
+    "gar": {
+     "status": "not-listed",
+     "note": "Not named; gars are native to Louisiana, and fishing rules apply to wild gar."
+    },
+    "flowerhorn": {
+     "status": "gray",
+     "note": "Not named, but the Rio Grande cichlid is banned, and the law doesn't address hybrids. Flowerhorn parentage varies; ask LDWF."
+    }
+   },
+   "groups": [
+    {
+     "group": "Piranhas",
+     "taxa": "Piranha (no genus given)",
+     "status": "prohibited",
+     "note": "No possession or sale; display at the Aquarium of the Americas only."
+    },
+    {
+     "group": "Rio Grande cichlid",
+     "taxa": "Herichthys cyanoguttatus",
+     "status": "prohibited",
+     "note": "No possession or sale."
+    },
+    {
+     "group": "Electric eel",
+     "taxa": "Electrophorus sp.",
+     "status": "permit",
+     "note": "Secretary's written permission needed."
+    },
+    {
+     "group": "Snakeheads",
+     "taxa": "Family Channidae, all",
+     "status": "permit",
+     "note": "LDWF says live snakeheads are illegal to possess, sell or transport."
+    },
+    {
+     "group": "Walking and pencil catfishes",
+     "taxa": "Families Clariidae and Trichomycteridae, all",
+     "status": "permit",
+     "note": ""
+    },
+    {
+     "group": "Swamp eels",
+     "taxa": "Family Synbranchidae, all",
+     "status": "permit",
+     "note": ""
+    },
+    {
+     "group": "Tilapia",
+     "taxa": "All species of tilapia",
+     "status": "permit",
+     "note": ""
+    },
+    {
+     "group": "Carps and rudd",
+     "taxa": "All carp except koi, common carp and goldfish; rudd (Scardinius erythrophthalmus)",
+     "status": "permit",
+     "note": "Triploid grass carp permits for weed control."
+    },
+    {
+     "group": "Aquarium livestock breeders",
+     "taxa": "Commercial culture of bristlenose plecos, African Rift Lake cichlids and fancy guppies",
+     "status": "permit",
+     "note": "LAC 76:VII.915; retailers, wholesalers that don't breed and home aquarists that don't sell are exempt. No release."
+    }
+   ]
+  },
+  "AL": {
+   "name": "Alabama",
+   "url": "https://fishlegality.com/alabama/",
+   "rule": "Ala. Admin. Code r. 220-2-.26 (Restrictions on possession, sale, importation and/or release of certain animals and fish), last amended effective October 14, 2024",
+   "sources": [
+    [
+     "Ala. Admin. Code r. 220-2-.26 (Alabama Administrative Code)",
+     "https://admincode.legislature.state.al.us/api/rule/220-2-.26"
+    ],
+    [
+     "ADCNR: Prohibited animal regulation",
+     "https://outdooralabama.com/prohibited-animal-regulation"
+    ],
+    [
+     "Ala. Admin. Code r. 220-2-.26 (Justia)",
+     "https://regulations.justia.com/states/alabama/title-220/chapter-220-2/section-220-2-26"
+    ],
+    [
+     "ADCNR: Restricted possession permit",
+     "https://www.outdooralabama.com/restricted-possession-permit"
+    ]
+   ],
+   "species": {
+    "piranha": {
+     "status": "prohibited",
+     "note": "Five piranha genera."
+    },
+    "pacu": {
+     "status": "not-listed",
+     "note": "Not named; only piranha genera are listed."
+    },
+    "snakehead": {
+     "status": "prohibited",
+     "note": "All Channidae."
+    },
+    "stingray": {
+     "status": "not-listed",
+     "note": "Not named."
+    },
+    "arowana": {
+     "status": "not-listed",
+     "note": "Not named; the Asian arowana is still banned federally."
+    },
+    "arapaima": {
+     "status": "not-listed",
+     "note": "Not named."
+    },
+    "crayfish": {
+     "status": "not-listed",
+     "note": "Not named; only federally injurious crustaceans are covered."
+    },
+    "redclaw": {
+     "status": "not-listed",
+     "note": "Not named; only the yabby (Cherax destructor) is federally injurious."
+    },
+    "mystery-snail": {
+     "status": "not-listed",
+     "note": "Not named; the only snail listed is the giant African land snail."
+    },
+    "tilapia": {
+     "status": "not-listed",
+     "note": "Not named."
+    },
+    "walking-catfish": {
+     "status": "prohibited",
+     "note": "All Clarias, and all Clariidae through the federal injurious list."
+    },
+    "electric-eel": {
+     "status": "not-listed",
+     "note": "Not named; the eel clause covers Anguillidae only."
+    },
+    "axolotl": {
+     "status": "not-listed",
+     "note": "Not named for possession; releasing any non-Alabama amphibian is illegal."
+    },
+    "gar": {
+     "status": "not-listed",
+     "note": "Not named; gars are native to Alabama, and fishing rules apply to wild gar."
+    },
+    "flowerhorn": {
+     "status": "not-listed",
+     "note": "Not named."
+    }
+   },
+   "groups": [
+    {
+     "group": "Piranhas",
+     "taxa": "Serrasalmus, Pristobrycon, Pygocentrus, Catoprion, Pygopristis",
+     "status": "prohibited",
+     "note": "Pacu are not named."
+    },
+    {
+     "group": "Snakeheads",
+     "taxa": "Family Channidae, all",
+     "status": "prohibited",
+     "note": "Printed as 'Chamui spp.' in the rule."
+    },
+    {
+     "group": "Walking catfishes",
+     "taxa": "Genus Clarias, all",
+     "status": "prohibited",
+     "note": ""
+    },
+    {
+     "group": "Nile perch, barramundi and relatives",
+     "taxa": "Genera Lates and Macquaria; Chinese perch (Siniperca)",
+     "status": "prohibited",
+     "note": ""
+    },
+    {
+     "group": "Carps and other Eurasian fish",
+     "taxa": "Black carp; mud carp (Cirrhinus); Prussian and crucian carp; rudd, roach and hybrids; Eurasian minnow; zander; European perch; wels catfish; Amur sleeper; non-native sturgeons and Anguillidae eels",
+     "status": "prohibited",
+     "note": ""
+    },
+    {
+     "group": "Giant African land snail",
+     "taxa": "Lissachatina (Achatina) fulica",
+     "status": "prohibited",
+     "note": "The only snail named."
+    },
+    {
+     "group": "Federally injurious wildlife",
+     "taxa": "Any fish, crustacean, mollusk or amphibian on the Lacey Act injurious list",
+     "status": "prohibited",
+     "note": "Includes all walking catfishes (Clariidae), bighead and silver carp, zebra mussels, the yabby and the listed salamander genera."
+    },
+    {
+     "group": "Release of amphibians",
+     "taxa": "Any amphibian not originating in Alabama, or captive-raised without a license",
+     "status": "prohibited",
+     "note": "Release ban only; possession is not restricted by this clause."
+    }
+   ]
+  },
+  "MS": {
+   "name": "Mississippi",
+   "url": "https://fishlegality.com/mississippi/",
+   "rule": "40 Miss. Admin. Code Pt. 3, R. 1.1 (Prohibited or invasive species), copy current through December 10, 2024; and 2 Miss. Admin. Code Pt. 1, Subpt. 4, Ch. 11, R. 104 (Prohibited species, aquaculture guidelines), amended October 20, 2024",
+   "sources": [
+    [
+     "40 Miss. Admin. Code Pt. 3, R. 1.1 (Mississippi Administrative Code)",
+     "https://d1tvxue8o4w0fl.cloudfront.net/regulation/mississippi-administrative-code/title-40-wildlife-fisheries-and-parks/part-3-fisheries/chapter-1-general-fisheries-rules/rule-40-3-11-regulations-regarding-prohibited-or-invasive-species"
+    ],
+    [
+     "2 Miss. Code R. 1-4-11-104, Prohibited species (Cornell LII)",
+     "https://www.law.cornell.edu/regulations/mississippi/2-Miss-Code-R-SS-1-4-11-104"
+    ],
+    [
+     "MDWFP: Aquatic nuisance species",
+     "https://www.mdwfp.com/fishing-boating/aquatic-nuisance-species"
+    ]
+   ],
+   "species": {
+    "piranha": {
+     "status": "prohibited",
+     "note": "All piranhas, under both rules."
+    },
+    "pacu": {
+     "status": "gray",
+     "note": "Not named, but the agriculture rule lists the whole subfamily Serrasalminae, which taxonomically includes pacu. Ask MDAC."
+    },
+    "snakehead": {
+     "status": "prohibited",
+     "note": "All Channidae."
+    },
+    "stingray": {
+     "status": "prohibited",
+     "note": "All Potamotrygonidae."
+    },
+    "arowana": {
+     "status": "prohibited",
+     "note": "Family Osteoglossidae, all."
+    },
+    "arapaima": {
+     "status": "gray",
+     "note": "Not named. It is in Osteoglossidae under older classifications but often placed in its own family, Arapaimidae. Ask MDAC."
+    },
+    "crayfish": {
+     "status": "not-listed",
+     "note": "Not named; only the yabby and Tasmanian giant crayfish are listed."
+    },
+    "redclaw": {
+     "status": "not-listed",
+     "note": "Not named; only Cherax destructor is listed."
+    },
+    "mystery-snail": {
+     "status": "not-listed",
+     "note": "Not named."
+    },
+    "tilapia": {
+     "status": "not-listed",
+     "note": "Not named."
+    },
+    "walking-catfish": {
+     "status": "prohibited",
+     "note": "All Clariidae."
+    },
+    "electric-eel": {
+     "status": "prohibited",
+     "note": "Freshwater electric eels are listed."
+    },
+    "axolotl": {
+     "status": "not-listed",
+     "note": "Not named; no amphibians are listed."
+    },
+    "gar": {
+     "status": "not-listed",
+     "note": "Not named; gars are native to Mississippi, and fishing rules apply to wild gar."
+    },
+    "flowerhorn": {
+     "status": "not-listed",
+     "note": "Not named; only peacock bass and pike cichlids are listed, and the hybrid clause covers hybrids of listed species."
+    }
+   },
+   "groups": [
+    {
+     "group": "Piranhas and pacu relatives",
+     "taxa": "Subfamily Serrasalminae ('includes all the piranhas'); Pygocentrus, Pristobrycon, Pygopristis, Serrasalmus",
+     "status": "prohibited",
+     "note": "See the pacu note below."
+    },
+    {
+     "group": "Snakeheads",
+     "taxa": "Family Channidae, all",
+     "status": "prohibited",
+     "note": "Both rules."
+    },
+    {
+     "group": "Walking and airsac catfishes",
+     "taxa": "Family Clariidae, all; family Heteropneustidae, all",
+     "status": "prohibited",
+     "note": ""
+    },
+    {
+     "group": "Swamp eels",
+     "taxa": "Family Synbranchidae, all",
+     "status": "prohibited",
+     "note": "MDWFP rule."
+    },
+    {
+     "group": "Freshwater stingrays",
+     "taxa": "Family Potamotrygonidae, all",
+     "status": "prohibited",
+     "note": ""
+    },
+    {
+     "group": "Bony-tongues",
+     "taxa": "Family Osteoglossidae, all",
+     "status": "prohibited",
+     "note": "The arowana family."
+    },
+    {
+     "group": "Electric fishes",
+     "taxa": "Freshwater electric eels (Electrophoridae); African electric catfishes (Malapteruridae)",
+     "status": "prohibited",
+     "note": ""
+    },
+    {
+     "group": "Predatory cichlids",
+     "taxa": "Peacock bass (Cichla ocellaris); pike cichlids (Crenicichla, Batrachops)",
+     "status": "prohibited",
+     "note": "Other cichlids are not named."
+    },
+    {
+     "group": "Characins and tetras",
+     "taxa": "Banded and Mexican tetras (Astyanax fasciatus, A. mexicanus); pike characins (Acestrorhynchus, Ctenolucius, Boulengerella); trahiras (Erythrinidae, Hoplias malabaricus); dorados (Salminus); dogtooth characins (Hydrolycus, Cynodon); African tigerfish and pikes",
+     "status": "prohibited",
+     "note": "The blind cave tetra is a form of A. mexicanus."
+    },
+    {
+     "group": "Other aquarium-trade fish",
+     "taxa": "Banded knifefish (Gymnotus carapo); pencil and whale catfishes (Trichomycteridae, Cetopsidae); pike killifish (Belonesox belizanus); Asian pikehead; marine stonefishes (Synanceiidae)",
+     "status": "prohibited",
+     "note": ""
+    },
+    {
+     "group": "Carps, perches and others",
+     "taxa": "Mud carp; rudd and roach; Old World breams, chubs, ide and asps; mahseers; catla; ruffe; zanders; Nile perches; lampreys",
+     "status": "prohibited",
+     "note": ""
+    },
+    {
+     "group": "Crayfish and mussels",
+     "taxa": "Yabby (Cherax destructor); Tasmanian giant crayfish (Astacopsis); zebra mussel",
+     "status": "prohibited",
+     "note": "Redclaw is not named."
+    }
+   ]
   }
  }
 }
