@@ -3827,6 +3827,683 @@
      "note": "Redclaw is not named."
     }
    ]
+  },
+  "KY": {
+   "name": "Kentucky",
+   "url": "https://fishlegality.com/kentucky/",
+   "rule": "301 KAR 1:122 (Importation, possession, and prohibited aquatic species), effective November 16, 2023; and 301 KAR 2:082 (Transportation and holding of exotic wildlife), effective November 6, 2025",
+   "sources": [
+    [
+     "301 KAR 1:122 (Kentucky Legislature)",
+     "https://apps.legislature.ky.gov/law/kar/titles/301/001/122/"
+    ],
+    [
+     "301 KAR 1:122 (Cornell LII)",
+     "https://www.law.cornell.edu/regulations/kentucky/301-KAR-1-122"
+    ],
+    [
+     "301 KAR 2:082 (Kentucky Legislature)",
+     "https://apps.legislature.ky.gov/law/kar/titles/301/002/082/"
+    ],
+    [
+     "KDFWR: Live wildlife possession",
+     "https://fw.ky.gov/Wildlife/Pages/Live-Wildlife-Possession.aspx"
+    ]
+   ],
+   "species": {
+    "piranha": {
+     "status": "prohibited",
+     "note": "Subfamily Serrasalminae is banned, including for aquarium use."
+    },
+    "pacu": {
+     "status": "gray",
+     "note": "Not named, but the rule bans the whole subfamily Serrasalminae, which taxonomically includes pacu. Ask KDFWR."
+    },
+    "snakehead": {
+     "status": "prohibited",
+     "note": "Genus Channa; Parachanna is not named but is federally injurious."
+    },
+    "stingray": {
+     "status": "not-listed",
+     "note": "Not named; covered by the aquarium exception (no release)."
+    },
+    "arowana": {
+     "status": "not-listed",
+     "note": "Not named; the Asian arowana is still banned federally."
+    },
+    "arapaima": {
+     "status": "not-listed",
+     "note": "Not named."
+    },
+    "crayfish": {
+     "status": "not-listed",
+     "note": "No crayfish are named."
+    },
+    "redclaw": {
+     "status": "not-listed",
+     "note": "No crayfish are named."
+    },
+    "mystery-snail": {
+     "status": "not-listed",
+     "note": "No snails are named; zebra mussel is the only mollusk listed."
+    },
+    "tilapia": {
+     "status": "not-listed",
+     "note": "Not banned; Tilapia and Oreochromis may be sold live for aquarium use."
+    },
+    "walking-catfish": {
+     "status": "prohibited",
+     "note": "Genus Clarias; the whole family is also federally injurious."
+    },
+    "electric-eel": {
+     "status": "not-listed",
+     "note": "Not named."
+    },
+    "axolotl": {
+     "status": "gray",
+     "note": "Not named. Kentucky's exotic-wildlife rule requires a transportation permit to bring exotic wildlife into the state, and it is not clear whether an aquatic amphibian falls under that rule or the aquarium exception. Ask KDFWR."
+    },
+    "gar": {
+     "status": "not-listed",
+     "note": "Not named; gars are native to Kentucky, and native wildlife rules apply to wild-caught fish."
+    },
+    "flowerhorn": {
+     "status": "not-listed",
+     "note": "Not named; hybrid cichlids fall under the aquarium exception."
+    }
+   },
+   "groups": [
+    {
+     "group": "Piranhas and relatives",
+     "taxa": "Subfamily Serrasalminae ('piranha, piraya, pirae, or tiger characins')",
+     "status": "prohibited",
+     "note": "Read by the taxon, this also covers pacu and silver dollars (Metynnis, Myleus)."
+    },
+    {
+     "group": "Mexican tetra",
+     "taxa": "Astyanax mexicanus",
+     "status": "prohibited",
+     "note": "The blind cave tetra is a form of this species."
+    },
+    {
+     "group": "Snakeheads",
+     "taxa": "Genus Channa",
+     "status": "prohibited",
+     "note": "Parachanna is not named."
+    },
+    {
+     "group": "Walking catfish",
+     "taxa": "Genus Clarias",
+     "status": "prohibited",
+     "note": "Other Clariidae genera are not named."
+    },
+    {
+     "group": "Other fish",
+     "taxa": "Round goby (Neogobius melanostomus); sea lamprey (Petromyzon marinus)",
+     "status": "prohibited",
+     "note": ""
+    },
+    {
+     "group": "Invasive carps",
+     "taxa": "Silver, bighead, black and grass carp",
+     "status": "prohibited",
+     "note": "Triploid grass carp are allowed under a separate rule."
+    },
+    {
+     "group": "Zebra mussel",
+     "taxa": "Dreissena polymorpha",
+     "status": "prohibited",
+     "note": ""
+    },
+    {
+     "group": "Amphibians",
+     "taxa": "African clawed frog (Xenopus laevis); cane toad (Rhinella marina)",
+     "status": "prohibited",
+     "note": "301 KAR 2:082; animals held legally before July 13, 2005 are grandfathered. African dwarf frogs are not named."
+    },
+    {
+     "group": "Tilapia",
+     "taxa": "Tilapia spp. and Oreochromis spp.",
+     "status": "not-listed",
+     "note": "Expressly allowed to be sold and transported live for aquarium use, among other uses."
+    },
+    {
+     "group": "All other aquarium animals",
+     "taxa": "Aquatic animals kept for aquarium use",
+     "status": "not-listed",
+     "note": "Allowed by the aquarium exception; may not be released into Kentucky waters."
+    }
+   ]
+  },
+  "IN": {
+   "name": "Indiana",
+   "url": "https://fishlegality.com/indiana/",
+   "rule": "312 IAC 9-6-7 (Exotic fish), readopted 2019, with definitions in 312 IAC 9-6-1; 312 IAC 9-9 (Invertebrates); 312 IAC 9-10-15 (Fish importation permit)",
+   "sources": [
+    [
+     "312 IAC 9-6-7, Exotic fish (Cornell LII)",
+     "https://www.law.cornell.edu/regulations/indiana/312-IAC-9-6-7"
+    ],
+    [
+     "312 IAC 9-6-1, Definitions (Cornell LII)",
+     "https://www.law.cornell.edu/regulations/indiana/312-IAC-9-6-1"
+    ],
+    [
+     "312 IAC 9-9-5, Exempted invertebrates (Cornell LII)",
+     "https://www.law.cornell.edu/regulations/indiana/312-IAC-9-9-5"
+    ],
+    [
+     "312 IAC 9-10-15, Fish importation permit (Justia)",
+     "https://regulations.justia.com/states/indiana/title-312/article-9/rule-10/section-15/"
+    ],
+    [
+     "Indiana DNR: Aquatic invasive species, fish",
+     "https://in.gov/dnr/rules-and-regulations/invasive-species/aquatic-invasive-species-fish"
+    ]
+   ],
+   "species": {
+    "piranha": {
+     "status": "not-listed",
+     "note": "Not named in 312 IAC 9-6-7."
+    },
+    "pacu": {
+     "status": "not-listed",
+     "note": "Not named."
+    },
+    "snakehead": {
+     "status": "prohibited",
+     "note": "All Channidae."
+    },
+    "stingray": {
+     "status": "not-listed",
+     "note": "Not named."
+    },
+    "arowana": {
+     "status": "not-listed",
+     "note": "Not named; the Asian arowana is still banned federally."
+    },
+    "arapaima": {
+     "status": "not-listed",
+     "note": "Not named."
+    },
+    "crayfish": {
+     "status": "not-listed",
+     "note": "No crayfish are banned; the crayfish rule covers taking, transport limits and bait sales."
+    },
+    "redclaw": {
+     "status": "not-listed",
+     "note": "Not named; invertebrates the rules don't name are exempt."
+    },
+    "mystery-snail": {
+     "status": "not-listed",
+     "note": "No snails are named."
+    },
+    "tilapia": {
+     "status": "not-listed",
+     "note": "Not on the banned list."
+    },
+    "walking-catfish": {
+     "status": "prohibited",
+     "note": "All Clariidae."
+    },
+    "electric-eel": {
+     "status": "not-listed",
+     "note": "Not named."
+    },
+    "axolotl": {
+     "status": "not-listed",
+     "note": "No non-native amphibians are named; Indiana's reptile and amphibian rules deal with native species, dangerous reptiles and turtles."
+    },
+    "gar": {
+     "status": "not-listed",
+     "note": "Not named; gars are native to Indiana, and fishing rules apply to wild gar."
+    },
+    "flowerhorn": {
+     "status": "not-listed",
+     "note": "Not named; the hybrid clause covers only hybrids of listed species, and none are cichlids."
+    }
+   },
+   "groups": [
+    {
+     "group": "Snakeheads",
+     "taxa": "Family Channidae, all, including Channa and Parachanna",
+     "status": "prohibited",
+     "note": ""
+    },
+    {
+     "group": "Walking catfishes",
+     "taxa": "Family Clariidae, all ('exotic catfish')",
+     "status": "prohibited",
+     "note": ""
+    },
+    {
+     "group": "Carps and other Eurasian fish",
+     "taxa": "Bighead, silver and black carp; rudd; ruffe; tubenose and round gobies; stone moroko (Pseudorasbora parva); zander; wels catfish (Silurus glanis)",
+     "status": "prohibited",
+     "note": ""
+    },
+    {
+     "group": "White perch",
+     "taxa": "Morone americana",
+     "status": "prohibited",
+     "note": ""
+    },
+    {
+     "group": "Hybrids",
+     "taxa": "Hybrids or genetically altered fish of any listed species",
+     "status": "prohibited",
+     "note": ""
+    }
+   ]
+  },
+  "WI": {
+   "name": "Wisconsin",
+   "url": "https://fishlegality.com/wisconsin/",
+   "rule": "Wis. Admin. Code ch. NR 40 (Invasive Species Identification, Classification and Control), Register April 2022 No. 796, especially NR 40.02, 40.04 and 40.05",
+   "sources": [
+    [
+     "Wis. Admin. Code ch. NR 40 (Wisconsin Legislature, PDF)",
+     "https://docs.legis.wisconsin.gov/code/admin_code/nr/001/40.pdf"
+    ],
+    [
+     "NR 40.01–40.02, Definitions (Wisconsin Legislature)",
+     "https://docs.legis.wisconsin.gov/code/admin_code/nr/001/40/01"
+    ],
+    [
+     "ATCP 10.62, Fish import permits (Wisconsin Legislature)",
+     "https://docs.legis.wisconsin.gov/code/admin_code/atcp/010/10/viii/62"
+    ]
+   ],
+   "species": {
+    "piranha": {
+     "status": "gray",
+     "note": "Not named. Allowed in an aquarium only if it counts as 'nonviable' (cannot survive water below 38°F); the rule doesn't name species. Ask DNR."
+    },
+    "pacu": {
+     "status": "gray",
+     "note": "Not named; depends on the 38°F nonviable test. Ask DNR."
+    },
+    "snakehead": {
+     "status": "prohibited",
+     "note": "All Channidae, with no aquarium exception."
+    },
+    "stingray": {
+     "status": "gray",
+     "note": "Not named; depends on the 38°F nonviable test. Ask DNR."
+    },
+    "arowana": {
+     "status": "gray",
+     "note": "Not named; depends on the 38°F nonviable test. The Asian arowana is also banned federally."
+    },
+    "arapaima": {
+     "status": "gray",
+     "note": "Not named; depends on the 38°F nonviable test. Ask DNR."
+    },
+    "crayfish": {
+     "status": "prohibited",
+     "note": "Every nonnative crayfish, including dwarf (Cambarellus), marbled and red swamp crayfish, is prohibited; only rusty crayfish is restricted."
+    },
+    "redclaw": {
+     "status": "prohibited",
+     "note": "Parastacidae count as crayfish, and all nonnative crayfish are prohibited."
+    },
+    "mystery-snail": {
+     "status": "not-listed",
+     "note": "Apple snails (Pomacea) are not named. Chinese and Japanese mystery snails are restricted: no sale or transport."
+    },
+    "tilapia": {
+     "status": "gray",
+     "note": "'Tilapia (Tilapia spp)' is a restricted aquaculture fish that may be kept in a safe facility; Oreochromis is not named by genus and would depend on the nonviable test. Ask DNR."
+    },
+    "walking-catfish": {
+     "status": "gray",
+     "note": "Not named in NR 40; depends on the 38°F nonviable test. Clariidae are also federally injurious (no import or interstate transport)."
+    },
+    "electric-eel": {
+     "status": "gray",
+     "note": "Not named; depends on the 38°F nonviable test. Ask DNR."
+    },
+    "axolotl": {
+     "status": "not-listed",
+     "note": "No amphibians are on Wisconsin's lists, and the nonnative catch-all covers only fish and crayfish."
+    },
+    "gar": {
+     "status": "gray",
+     "note": "Gars native to Wisconsin are outside the rule; nonnative gars such as alligator or Florida gar fall under the fish catch-all and are likely prohibited unless shown to be nonviable. Ask DNR."
+    },
+    "flowerhorn": {
+     "status": "gray",
+     "note": "Not named; a hybrid of tropical cichlids, so it depends on the 38°F nonviable test. Ask DNR."
+    }
+   },
+   "groups": [
+    {
+     "group": "All nonnative fish (default)",
+     "taxa": "Every nonnative fish not exempted",
+     "status": "prohibited",
+     "note": "Exempted and moved to the restricted list: established nonnative fish, named aquarium-trade fish, aquaculture fish, nonviable fish (cannot survive below 38°F) and genetically modified fish."
+    },
+    {
+     "group": "Tropical aquarium fish",
+     "taxa": "'Nonviable' fish species",
+     "status": "gray",
+     "note": "Restricted, not prohibited: may be kept and sold without a permit in a safe facility. The rule doesn't say which species pass the 38°F test."
+    },
+    {
+     "group": "Named cold-water aquarium fish",
+     "taxa": "Goldfish, koi, sterlet (Acipenser ruthenus), Chinese hi-fin banded shark (Myxocyprinus asiaticus), bitterling (Rhodeus spp.), ide (Leuciscus idus), weather loach (Misgurnus anguillicaudatus)",
+     "status": "not-listed",
+     "note": "Restricted aquarium-trade fish: may be kept and sold in a safe facility; may not be released."
+    },
+    {
+     "group": "Snakeheads",
+     "taxa": "Family Channidae, all",
+     "status": "prohibited",
+     "note": "No aquarium or nonviable exception."
+    },
+    {
+     "group": "Red shiner and carps",
+     "taxa": "Red shiner (Cyprinella lutrensis); grass, silver, bighead and black carp; zander; rudd; tench",
+     "status": "prohibited",
+     "note": ""
+    },
+    {
+     "group": "All nonnative crayfish",
+     "taxa": "Astacidae, Cambaridae and Parastacidae not native to Wisconsin",
+     "status": "prohibited",
+     "note": "Only the established rusty crayfish (Faxonius rusticus) is restricted instead."
+    },
+    {
+     "group": "Snails and other invertebrates",
+     "taxa": "Malaysian trumpet snail (Melanoides tuberculata); faucet snail; New Zealand mud snail; quagga and golden mussels; Asian clam; Chinese mitten crab; killer and bloody shrimp; spiny and fishhook water fleas",
+     "status": "prohibited",
+     "note": ""
+    },
+    {
+     "group": "Mystery snails",
+     "taxa": "Chinese and Japanese mystery snails (Cipangopaludina chinensis, C. japonica); banded mystery snail (Viviparus georgianus); also zebra mussel and European valve snail",
+     "status": "not-listed",
+     "note": "Restricted: possession is allowed, but they may not be transported, sold, given away or released."
+    }
+   ]
+  },
+  "MN": {
+   "name": "Minnesota",
+   "url": "https://fishlegality.com/minnesota/",
+   "rule": "Minn. Stat. ch. 84D; Minn. R. 6216.0250 (Prohibited invasive species, amended July 1, 2024), 6216.0260 (Regulated invasive species) and 6216.0270 (Unregulated nonnative species); Minn. R. 6259.1000 subp. 4 (crayfish importation)",
+   "sources": [
+    [
+     "Minn. R. 6216.0250, Prohibited invasive species (Revisor)",
+     "https://www.revisor.mn.gov/rules/6216.0250/"
+    ],
+    [
+     "Minn. R. 6216.0260, Regulated invasive species (Revisor)",
+     "https://www.revisor.mn.gov/rules/6216.0260/"
+    ],
+    [
+     "Minn. R. 6216.0270, Unregulated nonnative species (Revisor)",
+     "https://www.revisor.mn.gov/rules/6216.0270/"
+    ],
+    [
+     "Minn. R. 6259.1000, Crayfish (Revisor)",
+     "https://www.revisor.mn.gov/rules/6259.1000/"
+    ],
+    [
+     "Minn. Stat. ch. 84D (Revisor)",
+     "https://www.revisor.mn.gov/statutes/cite/84D/full"
+    ],
+    [
+     "Minnesota DNR: Pet and aquarium businesses",
+     "https://dnr.state.mn.us/invasives/pet-and-aquarium-businesses.html"
+    ]
+   ],
+   "species": {
+    "piranha": {
+     "status": "not-listed",
+     "note": "Not named; tropical fish are unregulated under 6216.0270."
+    },
+    "pacu": {
+     "status": "not-listed",
+     "note": "Not named; tropical fish are unregulated."
+    },
+    "snakehead": {
+     "status": "prohibited",
+     "note": "All Channidae, including dwarf aquarium species."
+    },
+    "stingray": {
+     "status": "not-listed",
+     "note": "Not named; tropical fish are unregulated."
+    },
+    "arowana": {
+     "status": "not-listed",
+     "note": "Not named; the Asian arowana is still banned federally."
+    },
+    "arapaima": {
+     "status": "not-listed",
+     "note": "Not named; tropical fish are unregulated."
+    },
+    "crayfish": {
+     "status": "permit",
+     "note": "Red swamp and marbled crayfish are prohibited. Any other live crayfish needs a DNR import permit, and may be sold for aquariums only if it could not survive in Minnesota."
+    },
+    "redclaw": {
+     "status": "permit",
+     "note": "Not named, but importing any live crayfish needs a DNR permit; the yabby (C. destructor) is prohibited."
+    },
+    "mystery-snail": {
+     "status": "not-listed",
+     "note": "Apple snails (Pomacea) are not named. Chinese, Japanese and banded mystery snails are regulated: legal to keep, illegal to release."
+    },
+    "tilapia": {
+     "status": "not-listed",
+     "note": "Tilapia, Oreochromis and Sarotherodon are regulated: legal to keep and sell, illegal to release."
+    },
+    "walking-catfish": {
+     "status": "prohibited",
+     "note": "All Clariidae, through the adopted federal list."
+    },
+    "electric-eel": {
+     "status": "not-listed",
+     "note": "Not named; tropical fish are unregulated."
+    },
+    "axolotl": {
+     "status": "not-listed",
+     "note": "No amphibians are on Minnesota's lists; unlisted nonnative species may not be released without DNR review."
+    },
+    "gar": {
+     "status": "not-listed",
+     "note": "Not named; longnose and shortnose gar are native to Minnesota."
+    },
+    "flowerhorn": {
+     "status": "not-listed",
+     "note": "Not named; a hybrid of tropical cichlids, which are unregulated."
+    }
+   },
+   "groups": [
+    {
+     "group": "Snakeheads",
+     "taxa": "Northern snakehead (Channa argus), plus all Channa and Parachanna through the adopted federal list",
+     "status": "prohibited",
+     "note": ""
+    },
+    {
+     "group": "Walking catfishes",
+     "taxa": "Family Clariidae, all (through the adopted federal list)",
+     "status": "prohibited",
+     "note": ""
+    },
+    {
+     "group": "Loaches, minnows and mosquitofish",
+     "taxa": "Oriental weatherfish or dojo loach (Misgurnus anguillicaudatus); Eurasian minnow (Phoxinus phoxinus); crucian carp; stone moroko; eastern and western mosquitofish (Gambusia holbrooki, G. affinis)",
+     "status": "prohibited",
+     "note": "Hybrids, cultivars and varieties of listed species are included."
+    },
+    {
+     "group": "Carps, gobies and other fish",
+     "taxa": "Bighead, silver, black and grass carp; Prussian carp; roach; rudd; tench; ruffe; round and tubenose gobies; Amur sleeper; European perch; wels catfish; zander; white perch; Nile perch; sea lamprey",
+     "status": "prohibited",
+     "note": ""
+    },
+    {
+     "group": "Crayfish",
+     "taxa": "Red swamp crayfish (Procambarus clarkii); marbled crayfish (Procambarus virginalis); yabby (Cherax destructor)",
+     "status": "prohibited",
+     "note": ""
+    },
+    {
+     "group": "Snails, mussels and crabs",
+     "taxa": "Faucet snail; New Zealand mud snail; zebra and quagga mussels; golden mussel; Asian clam; mitten crabs (Eriocheir)",
+     "status": "prohibited",
+     "note": ""
+    },
+    {
+     "group": "Other crayfish",
+     "taxa": "Any live crayfish imported into Minnesota",
+     "status": "permit",
+     "note": "Import needs a written DNR permit; aquarium sale is allowed only for species that cannot survive in Minnesota if released."
+    },
+    {
+     "group": "Regulated fish and snails",
+     "taxa": "Goldfish; common carp and koi; tilapia (Tilapia, Oreochromis, Sarotherodon); alewife; rainbow smelt; Chinese and Japanese mystery snails (Cipangopaludina, Bellamya chinensis); banded mystery snail; rusty crayfish",
+     "status": "not-listed",
+     "note": "Regulated: legal to keep and sell, but may not be released."
+    },
+    {
+     "group": "Tropical aquarium animals",
+     "taxa": "Subtropical, tropical and saltwater fish (except anadromous) and invertebrates",
+     "status": "not-listed",
+     "note": "Unregulated under ch. 84D; crayfish still fall under the import permit rule."
+    }
+   ]
+  },
+  "MO": {
+   "name": "Missouri",
+   "url": "https://fishlegality.com/missouri/",
+   "rule": "Wildlife Code of Missouri: 3 CSR 10-4.117 (Prohibited Species), amended effective August 30, 2024; and 3 CSR 10-9.110 (General Prohibition; Applications), amended effective August 30, 2021. Amendments to both were proposed in the Missouri Register on December 1, 2026 and were not yet in effect when checked.",
+   "sources": [
+    [
+     "3 CSR 10-4 (Missouri Secretary of State, PDF)",
+     "https://www.sos.mo.gov/cmsimages/adrules/csr/current/3csr/3c10-4.pdf"
+    ],
+    [
+     "3 CSR 10-9 (Missouri Secretary of State, PDF)",
+     "https://www.sos.mo.gov/cmsimages/adrules/csr/current/3csr/3c10-9.pdf"
+    ],
+    [
+     "3 CSR 10-4.117, Prohibited species (Justia)",
+     "https://regulations.justia.com/states/missouri/title-3/division-10/chapter-4/section-3-csr-10-4-117"
+    ],
+    [
+     "MDC: Proposed regulation changes",
+     "https://mdc.mo.gov/index%2Ephp/about-regulations/wildlife-code-missouri/proposed-regulation-changes"
+    ]
+   ],
+   "species": {
+    "piranha": {
+     "status": "not-listed",
+     "note": "Not named in 3 CSR 10-4.117."
+    },
+    "pacu": {
+     "status": "not-listed",
+     "note": "Not named."
+    },
+    "snakehead": {
+     "status": "prohibited",
+     "note": "Channa and Parachanna."
+    },
+    "stingray": {
+     "status": "not-listed",
+     "note": "Not named."
+    },
+    "arowana": {
+     "status": "not-listed",
+     "note": "Not named; the Asian arowana is still banned federally."
+    },
+    "arapaima": {
+     "status": "not-listed",
+     "note": "Not named."
+    },
+    "crayfish": {
+     "status": "gray",
+     "note": "Electric blue, marbled and rusty crayfish are banned. Other live crayfish may be imported, bought or sold only for food, research or feeding zoo animals, which leaves aquarium sale of dwarf crayfish unclear. Ask MDC."
+    },
+    "redclaw": {
+     "status": "prohibited",
+     "note": "The whole genus Cherax is banned."
+    },
+    "mystery-snail": {
+     "status": "not-listed",
+     "note": "Apple snails (Pomacea) are not named; Chinese and Japanese mystery snails (Cipangopaludina) are banned."
+    },
+    "tilapia": {
+     "status": "not-listed",
+     "note": "Not named."
+    },
+    "walking-catfish": {
+     "status": "prohibited",
+     "note": "All Clariidae."
+    },
+    "electric-eel": {
+     "status": "not-listed",
+     "note": "Not named."
+    },
+    "axolotl": {
+     "status": "not-listed",
+     "note": "Not named; amphibians not native to Missouri may be kept without a permit unless listed."
+    },
+    "gar": {
+     "status": "not-listed",
+     "note": "Not named; several gars are native to Missouri, and fishing rules apply to wild gar."
+    },
+    "flowerhorn": {
+     "status": "not-listed",
+     "note": "Not named; no cichlids are listed."
+    }
+   },
+   "groups": [
+    {
+     "group": "Snakeheads",
+     "taxa": "Genera Channa and Parachanna (and their old synonyms)",
+     "status": "prohibited",
+     "note": ""
+    },
+    {
+     "group": "Walking catfishes",
+     "taxa": "Family Clariidae, all",
+     "status": "prohibited",
+     "note": ""
+    },
+    {
+     "group": "Other fish",
+     "taxa": "Black carp; round goby; tubenose goby; and other listed carps",
+     "status": "prohibited",
+     "note": ""
+    },
+    {
+     "group": "Crayfish",
+     "taxa": "All Cherax (redclaw, yabby and others); electric blue crayfish (Procambarus alleni); marbled crayfish (Procambarus virginalis); rusty crayfish (Faxonius rusticus)",
+     "status": "prohibited",
+     "note": ""
+    },
+    {
+     "group": "Snails, mussels and crabs",
+     "taxa": "Mystery snails of the genus Cipangopaludina; New Zealand mud snail; zebra and quagga mussels; mitten crabs (Eriocheir)",
+     "status": "prohibited",
+     "note": "A pending amendment would add Sinanodonta and Limnoperna mussels. Apple snails (Pomacea) are not named."
+    },
+    {
+     "group": "Other crayfish",
+     "taxa": "Live crayfish not on the banned list",
+     "status": "gray",
+     "note": "May be imported, bought or sold only for human consumption, research, or food for zoo or institution animals; aquarium sale is not a listed purpose."
+    },
+    {
+     "group": "Aquarium fish and invertebrates",
+     "taxa": "Fish and other aquatic animals not on the banned list",
+     "status": "not-listed",
+     "note": "No permit, if held in containers draining only to septic or municipal sewer, or fully recirculating; non-fish species also need a cover with mesh no larger than 1/16 inch."
+    }
+   ]
   }
  }
 }
