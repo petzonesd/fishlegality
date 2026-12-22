@@ -1,6 +1,6 @@
 # Fish Legality
 
-> Which aquarium fish, amphibians and invertebrates are legal, prohibited or permit-only in each US state researched (California, Texas, Florida, Oregon, Nevada, Hawaii, Washington, Pennsylvania, Illinois, Michigan, Ohio, Arizona, New Jersey, New York, Georgia, North Carolina, Virginia, Massachusetts, Colorado, Utah, Tennessee, Louisiana, Alabama, Mississippi, Kentucky, Indiana, Wisconsin, Minnesota, Missouri so far) and federally (Lacey Act, ESA), with the regulation behind each answer. Run by Pet Zone Tropical Fish, San Diego. Last checked 2026-12-16.
+> Which aquarium fish, amphibians and invertebrates are legal, prohibited or permit-only in each US state researched (California, Texas, Florida, Oregon, Nevada, Hawaii, Washington, Pennsylvania, Illinois, Michigan, Ohio, Arizona, New Jersey, New York, Georgia, North Carolina, Virginia, Massachusetts, Colorado, Utah, Tennessee, Louisiana, Alabama, Mississippi, Kentucky, Indiana, Wisconsin, Minnesota, Missouri, Arkansas, Kansas, Nebraska, Iowa, South Carolina so far) and federally (Lacey Act, ESA), with the regulation behind each answer. Run by Pet Zone Tropical Fish, San Diego. Last checked 2026-12-16.
 
 ## Lists
 - [All states map](https://fishlegality.com/states/)
@@ -33,6 +33,11 @@
 - [Wisconsin aquarium fish laws](https://fishlegality.com/wisconsin/)
 - [Minnesota aquarium fish laws](https://fishlegality.com/minnesota/)
 - [Missouri aquarium fish laws](https://fishlegality.com/missouri/)
+- [Arkansas aquarium fish laws](https://fishlegality.com/arkansas/)
+- [Kansas aquarium fish laws](https://fishlegality.com/kansas/)
+- [Nebraska aquarium fish laws](https://fishlegality.com/nebraska/)
+- [Iowa aquarium fish laws](https://fishlegality.com/iowa/)
+- [South Carolina aquarium fish laws](https://fishlegality.com/south-carolina/)
 - [Where are piranhas legal?](https://fishlegality.com/species/piranha/)
 - [Where are pacu legal?](https://fishlegality.com/species/pacu/)
 - [Where are snakeheads legal?](https://fishlegality.com/species/snakehead/)
