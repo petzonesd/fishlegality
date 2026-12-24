@@ -1,6 +1,6 @@
 # Fish Legality
 
-> Which aquarium fish, amphibians and invertebrates are legal, prohibited or permit-only in each US state researched (California, Texas, Florida, Oregon, Nevada, Hawaii, Washington, Pennsylvania, Illinois, Michigan, Ohio, Arizona, New Jersey, New York, Georgia, North Carolina, Virginia, Massachusetts, Colorado, Utah, Tennessee, Louisiana, Alabama, Mississippi, Kentucky, Indiana, Wisconsin, Minnesota, Missouri, Arkansas, Kansas, Nebraska, Iowa, South Carolina, Maryland, Delaware, Connecticut, Vermont, New Hampshire so far) and federally (Lacey Act, ESA), with the regulation behind each answer. Run by Pet Zone Tropical Fish, San Diego. Last checked 2026-12-16.
+> Which aquarium fish, amphibians and invertebrates are legal, prohibited or permit-only in each US state researched (California, Texas, Florida, Oregon, Nevada, Hawaii, Washington, Pennsylvania, Illinois, Michigan, Ohio, Arizona, New Jersey, New York, Georgia, North Carolina, Virginia, Massachusetts, Colorado, Utah, Tennessee, Louisiana, Alabama, Mississippi, Kentucky, Indiana, Wisconsin, Minnesota, Missouri, Arkansas, Kansas, Nebraska, Iowa, South Carolina, Maryland, Delaware, Connecticut, Vermont, New Hampshire, Rhode Island, Maine, West Virginia, Idaho, Montana so far) and federally (Lacey Act, ESA), with the regulation behind each answer. Run by Pet Zone Tropical Fish, San Diego. Last checked 2026-12-16.
 
 ## Lists
 - [All states map](https://fishlegality.com/states/)
@@ -43,6 +43,11 @@
 - [Connecticut aquarium fish laws](https://fishlegality.com/connecticut/)
 - [Vermont aquarium fish laws](https://fishlegality.com/vermont/)
 - [New Hampshire aquarium fish laws](https://fishlegality.com/new-hampshire/)
+- [Rhode Island aquarium fish laws](https://fishlegality.com/rhode-island/)
+- [Maine aquarium fish laws](https://fishlegality.com/maine/)
+- [West Virginia aquarium fish laws](https://fishlegality.com/west-virginia/)
+- [Idaho aquarium fish laws](https://fishlegality.com/idaho/)
+- [Montana aquarium fish laws](https://fishlegality.com/montana/)
 - [Where are piranhas legal?](https://fishlegality.com/species/piranha/)
 - [Where are pacu legal?](https://fishlegality.com/species/pacu/)
 - [Where are snakeheads legal?](https://fishlegality.com/species/snakehead/)
