@@ -1,6 +1,6 @@
 # Fish Legality
 
-> Which aquarium fish, amphibians and invertebrates are legal, prohibited or permit-only in each US state researched (California, Texas, Florida, Oregon, Nevada, Hawaii, Washington, Pennsylvania, Illinois, Michigan, Ohio, Arizona, New Jersey, New York, Georgia, North Carolina, Virginia, Massachusetts, Colorado, Utah, Tennessee, Louisiana, Alabama, Mississippi, Kentucky, Indiana, Wisconsin, Minnesota, Missouri, Arkansas, Kansas, Nebraska, Iowa, South Carolina, Maryland, Delaware, Connecticut, Vermont, New Hampshire, Rhode Island, Maine, West Virginia, Idaho, Montana, Oklahoma, North Dakota, South Dakota, Alaska so far) and federally (Lacey Act, ESA), with the regulation behind each answer. Run by Pet Zone Tropical Fish, San Diego. Last checked 2026-12-16.
+> Which aquarium fish, amphibians and invertebrates are legal, prohibited or permit-only in each US state researched (California, Texas, Florida, Oregon, Nevada, Hawaii, Washington, Pennsylvania, Illinois, Michigan, Ohio, Arizona, New Jersey, New York, Georgia, North Carolina, Virginia, Massachusetts, Colorado, Utah, Tennessee, Louisiana, Alabama, Mississippi, Kentucky, Indiana, Wisconsin, Minnesota, Missouri, Arkansas, Kansas, Nebraska, Iowa, South Carolina, Maryland, Delaware, Connecticut, Vermont, New Hampshire, Rhode Island, Maine, West Virginia, Idaho, Montana, Oklahoma, North Dakota, South Dakota, Alaska, Wyoming so far) and federally (Lacey Act, ESA), with the regulation behind each answer. Run by Pet Zone Tropical Fish, San Diego. Last checked 2026-12-16.
 
 ## Lists
 - [All states map](https://fishlegality.com/states/)
@@ -52,6 +52,7 @@
 - [North Dakota aquarium fish laws](https://fishlegality.com/north-dakota/)
 - [South Dakota aquarium fish laws](https://fishlegality.com/south-dakota/)
 - [Alaska aquarium fish laws](https://fishlegality.com/alaska/)
+- [Wyoming aquarium fish laws](https://fishlegality.com/wyoming/)
 - [Where are piranhas legal?](https://fishlegality.com/species/piranha/)
 - [Where are pacu legal?](https://fishlegality.com/species/pacu/)
 - [Where are snakeheads legal?](https://fishlegality.com/species/snakehead/)

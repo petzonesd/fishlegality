@@ -7155,6 +7155,153 @@
      "note": ""
     }
    ]
+  },
+  "WY": {
+   "name": "Wyoming",
+   "url": "https://fishlegality.com/wyoming/",
+   "rule": "Wyoming Game and Fish Commission Regulation Chapter 69 (live cold-blooded wildlife, effective Jan. 1, 2023) and Chapter 62 (aquatic invasive species, effective Nov. 1, 2026)",
+   "sources": [
+    [
+     "WGFD Chapter 69: Importation and possession of live cold-blooded wildlife",
+     "https://wgfd.wyo.gov/media/22913/download"
+    ],
+    [
+     "WGFD Chapter 69 quick reference",
+     "https://wgfd.wyo.gov/media/23565/download"
+    ],
+    [
+     "WGFD Chapter 62: Aquatic invasive species (effective Nov. 1, 2026)",
+     "https://wgfd.wyo.gov/media/34014/download?inline"
+    ],
+    [
+     "WGFD: Commission regulations",
+     "https://wgfd.wyo.gov/regulations"
+    ]
+   ],
+   "species": {
+    "piranha": {
+     "status": "not-listed",
+     "note": "Not named; tropical fish need no permit in an aquarium."
+    },
+    "pacu": {
+     "status": "not-listed",
+     "note": "Not named; tropical fish need no permit in an aquarium."
+    },
+    "snakehead": {
+     "status": "prohibited",
+     "note": "Channa and Parachanna are aquatic invasive species."
+    },
+    "stingray": {
+     "status": "not-listed",
+     "note": "Not named; tropical fish need no permit in an aquarium."
+    },
+    "arowana": {
+     "status": "not-listed",
+     "note": "Not named; the Asian arowana is still banned federally."
+    },
+    "arapaima": {
+     "status": "not-listed",
+     "note": "Not named; tropical fish need no permit in an aquarium."
+    },
+    "crayfish": {
+     "status": "gray",
+     "note": "Rusty crayfish is banned. Others need no permit in an aquarium, unless any state lists the species as prohibited, invasive or nuisance. Ask WGFD."
+    },
+    "redclaw": {
+     "status": "permit",
+     "note": "Needs a permit: redclaw is listed as prohibited in other states (e.g. Texas and Oklahoma)."
+    },
+    "mystery-snail": {
+     "status": "gray",
+     "note": "Not named. A permit is needed if any state lists the species as prohibited or invasive, and some states restrict apple snails. Ask WGFD."
+    },
+    "tilapia": {
+     "status": "not-listed",
+     "note": "The tilapia genera count as tropical fish: no permit in an aquarium."
+    },
+    "walking-catfish": {
+     "status": "prohibited",
+     "note": "Federally injurious; no permit is issued."
+    },
+    "electric-eel": {
+     "status": "not-listed",
+     "note": "Not named; tropical fish need no permit in an aquarium."
+    },
+    "axolotl": {
+     "status": "gray",
+     "note": "Amphibians not named in the rule need no permit, but WGFD's quick reference says non-native salamanders and newts may not be possessed. Ask WGFD."
+    },
+    "gar": {
+     "status": "permit",
+     "note": "Gars aren't tropical fish, so keeping one in an aquarium needs a permit."
+    },
+    "flowerhorn": {
+     "status": "not-listed",
+     "note": "Not named; tropical fish need no permit in an aquarium."
+    }
+   },
+   "groups": [
+    {
+     "group": "Tropical and marine fish",
+     "taxa": "Fish not documented to survive below 50°F, including Tilapia, Coelotilapia, Coptodon, Heterotilapia and Pelmatolapia; all marine fish",
+     "status": "not-listed",
+     "note": "No permit if kept in aquariums, ornamental ponds or aquaponics not connected to state waters."
+    },
+    {
+     "group": "Goldfish and koi",
+     "taxa": "Carassius auratus; koi",
+     "status": "not-listed",
+     "note": "No permit if kept in aquariums or ornamental ponds."
+    },
+    {
+     "group": "Coldwater, coolwater and warmwater fish",
+     "taxa": "Fish that can survive below 50°F (e.g. gars, sunfish, trout)",
+     "status": "permit",
+     "note": "A permit is needed to display them in aquariums or ornamental ponds."
+    },
+    {
+     "group": "Snakeheads",
+     "taxa": "Channa and Parachanna",
+     "status": "prohibited",
+     "note": "Aquatic invasive species; also federally injurious."
+    },
+    {
+     "group": "Carps",
+     "taxa": "Hypophthalmichthys (bighead, silver, largescale river carp); black carp; diploid grass carp",
+     "status": "prohibited",
+     "note": ""
+    },
+    {
+     "group": "Western mosquitofish and brook stickleback",
+     "taxa": "Gambusia affinis; Culaea inconstans",
+     "status": "prohibited",
+     "note": "Brook stickleback is a 'regulated' invasive species; no possession permit is issued."
+    },
+    {
+     "group": "Federally injurious species",
+     "taxa": "Species listed in 50 CFR 16 (e.g. walking catfishes)",
+     "status": "prohibited",
+     "note": "No permit is issued."
+    },
+    {
+     "group": "Crayfish",
+     "taxa": "Rusty crayfish (Faxonius/Orconectes rusticus)",
+     "status": "prohibited",
+     "note": "Other crustaceans need no permit in an aquarium unless a state lists them as prohibited, invasive or nuisance."
+    },
+    {
+     "group": "Snails, clams and mussels",
+     "taxa": "Zebra, quagga and other Dreissena; golden mussel (Limnoperna); New Zealand mudsnail; Asian clam (Corbicula fluminea)",
+     "status": "prohibited",
+     "note": "Other aquarium snails follow the any-state permit rule."
+    },
+    {
+     "group": "Frogs and toads",
+     "taxa": "All Xenopus (African clawed frogs); American bullfrog; Canadian toad; green frog",
+     "status": "prohibited",
+     "note": "Venomous or poisonous amphibians need a permit; other amphibians need none."
+    }
+   ]
   }
  }
 }
