@@ -6585,6 +6585,576 @@
      "note": "No permit."
     }
    ]
+  },
+  "OK": {
+   "name": "Oklahoma",
+   "url": "https://fishlegality.com/oklahoma/",
+   "rule": "Okla. Admin. Code 800:20-1-2 (restricted exotic fish and crayfish, last amended eff. June 1, 2013) and 800:20-4-3 (aquatic nuisance species)",
+   "sources": [
+    [
+     "OAC 800:20-1-2 Restricted species (Justia)",
+     "https://regulations.justia.com/states/oklahoma/title-800/chapter-20/subchapter-1/section-800-20-1-2"
+    ],
+    [
+     "OAC 800:20-4-3 Aquatic nuisance species (Justia)",
+     "https://regulations.justia.com/states/oklahoma/title-800/chapter-20/subchapter-4/section-800-20-4-3"
+    ],
+    [
+     "OAC 800:20-2-3 Release of aquatic organisms (Justia)",
+     "https://regulations.justia.com/states/oklahoma/title-800/chapter-20/subchapter-2/section-800-20-2-3"
+    ],
+    [
+     "OAC Title 800, Chapter 20 (Cornell LII)",
+     "https://www.law.cornell.edu/regulations/oklahoma/title-800/chapter-20"
+    ]
+   ],
+   "species": {
+    "piranha": {
+     "status": "prohibited",
+     "note": "Serrasalmus, Pygocentrus, Rooseveltiella and Catoprion."
+    },
+    "pacu": {
+     "status": "not-listed",
+     "note": "Not named; only the piranha genera are listed."
+    },
+    "snakehead": {
+     "status": "prohibited",
+     "note": "Channa spp."
+    },
+    "stingray": {
+     "status": "prohibited",
+     "note": "Paratrygon, Potamotrygon and Disceus."
+    },
+    "arowana": {
+     "status": "prohibited",
+     "note": "Osteoglossum (silver and black arowana) is prohibited; the Asian arowana is banned federally."
+    },
+    "arapaima": {
+     "status": "prohibited",
+     "note": "Arapaima spp."
+    },
+    "crayfish": {
+     "status": "not-listed",
+     "note": "Only redclaw, rusty and marbled crayfish are named."
+    },
+    "redclaw": {
+     "status": "prohibited",
+     "note": "Cherax quadricarinatus."
+    },
+    "mystery-snail": {
+     "status": "not-listed",
+     "note": "No snails are named in Chapter 20."
+    },
+    "tilapia": {
+     "status": "not-listed",
+     "note": "Possession isn't banned; sale or use as bait is prohibited."
+    },
+    "walking-catfish": {
+     "status": "prohibited",
+     "note": "All Clariidae."
+    },
+    "electric-eel": {
+     "status": "prohibited",
+     "note": "Electrophorus electricus."
+    },
+    "axolotl": {
+     "status": "not-listed",
+     "note": "No amphibians are named in Chapter 20; confirm with ODWC."
+    },
+    "gar": {
+     "status": "not-listed",
+     "note": "Gars are not named (the 'gar-pike topminnow' is a livebearer). Fishing rules apply to wild gar."
+    },
+    "flowerhorn": {
+     "status": "not-listed",
+     "note": "Not named; only peacock bass and tilapia among cichlids."
+    }
+   },
+   "groups": [
+    {
+     "group": "Piranha group",
+     "taxa": "Serrasalmus, Pygocentrus, Rooseveltiella, Catoprion; also Hydrocynus (tigerfish) and Salminus (dourado)",
+     "status": "prohibited",
+     "note": "Pacu (Colossoma, Piaractus) are not named."
+    },
+    {
+     "group": "Bonytongues",
+     "taxa": "Osteoglossum spp. (silver and black arowana); Arapaima spp.",
+     "status": "prohibited",
+     "note": "The Asian arowana (Scleropages) is not named but is banned federally."
+    },
+    {
+     "group": "Freshwater stingrays",
+     "taxa": "Paratrygon, Potamotrygon, Disceus",
+     "status": "prohibited",
+     "note": ""
+    },
+    {
+     "group": "Snakeheads",
+     "taxa": "Channa spp. (and the old genus name Ophiocephalus)",
+     "status": "prohibited",
+     "note": ""
+    },
+    {
+     "group": "Walking catfishes",
+     "taxa": "Family Clariidae, including Clarias, Heterobranchus, Channallabes; also Heteropneustes",
+     "status": "prohibited",
+     "note": "Live fish are contraband and subject to seizure."
+    },
+    {
+     "group": "Electric fishes",
+     "taxa": "Electric eel (Electrophorus electricus); electric catfish (Malapterurus electricus)",
+     "status": "prohibited",
+     "note": ""
+    },
+    {
+     "group": "Candiru group",
+     "taxa": "Vandellia, Tridens, Pygidium (Trichomycteridae)",
+     "status": "prohibited",
+     "note": ""
+    },
+    {
+     "group": "Wolf fish (houri)",
+     "taxa": "Hoplias spp.; Macrodon spp.",
+     "status": "prohibited",
+     "note": ""
+    },
+    {
+     "group": "Pike killifish",
+     "taxa": "Belonesox belizanus",
+     "status": "prohibited",
+     "note": "Listed as the 'gar-pike topminnow'; it is a livebearer, not a gar."
+    },
+    {
+     "group": "Peacock bass",
+     "taxa": "Cichla temensis, Cichla ocellaris",
+     "status": "prohibited",
+     "note": "Other cichlids are not named."
+    },
+    {
+     "group": "Carps, rudd and herrings",
+     "taxa": "Bighead, silver and black carp; grass carp (only certified triploids may be imported); rudd (Scardinius); alewife; blueback herring; rainbow smelt",
+     "status": "prohibited",
+     "note": ""
+    },
+    {
+     "group": "Tilapia",
+     "taxa": "Tilapia (genus as named in the rule)",
+     "status": "not-listed",
+     "note": "Possession isn't banned, but tilapia may not be sold or used as bait or stocked in certain heated reservoirs."
+    },
+    {
+     "group": "Crayfish",
+     "taxa": "Australian redclaw (Cherax quadricarinatus); rusty crayfish (Faxonius/Orconectes rusticus); marbled crayfish (Procambarus virginalis)",
+     "status": "prohibited",
+     "note": "Other crayfish are not named."
+    },
+    {
+     "group": "Mussels",
+     "taxa": "Zebra mussel (Dreissena polymorpha); quagga mussel (D. bugensis)",
+     "status": "prohibited",
+     "note": "No snails are named."
+    }
+   ]
+  },
+  "ND": {
+   "name": "North Dakota",
+   "url": "https://fishlegality.com/north-dakota/",
+   "rule": "N.D. Admin. Code ch. 30-03-06 (aquatic nuisance species, amended through April 1, 2026) and the NDGF aquatic nuisance species list; N.D.C.C. ch. 20.1-17",
+   "sources": [
+    [
+     "NDGF: ANS species list",
+     "https://gf.nd.gov/ans/species"
+    ],
+    [
+     "NDGF: ANS classification and permitting",
+     "https://gf.nd.gov/node/317"
+    ],
+    [
+     "N.D. Admin. Code ch. 30-03-06 (ND Legislature)",
+     "https://ndlegis.gov/api/acdata/pdf/30-03-06.pdf"
+    ],
+    [
+     "N.D. Admin. Code ch. 30-03-01.1 Bait vendors (ND Legislature)",
+     "https://ndlegis.gov/api/acdata/pdf/30-03-01.1.pdf"
+    ]
+   ],
+   "species": {
+    "piranha": {
+     "status": "not-listed",
+     "note": "Not on the ANS list."
+    },
+    "pacu": {
+     "status": "not-listed",
+     "note": "Not on the ANS list."
+    },
+    "snakehead": {
+     "status": "prohibited",
+     "note": "Class I; Channa and Parachanna."
+    },
+    "stingray": {
+     "status": "not-listed",
+     "note": "Not on the ANS list."
+    },
+    "arowana": {
+     "status": "not-listed",
+     "note": "Not on the ANS list; the Asian arowana is still banned federally."
+    },
+    "arapaima": {
+     "status": "not-listed",
+     "note": "Not on the ANS list."
+    },
+    "crayfish": {
+     "status": "gray",
+     "note": "Red swamp and rusty crayfish are Class I; other crayfish are not named. Ask NDGF before buying any crayfish."
+    },
+    "redclaw": {
+     "status": "not-listed",
+     "note": "Not on the ANS list."
+    },
+    "mystery-snail": {
+     "status": "not-listed",
+     "note": "Pomacea is not listed, but the Chinese and banded mystery snails are Class I. Make sure of the species."
+    },
+    "tilapia": {
+     "status": "not-listed",
+     "note": "Not on the ANS list."
+    },
+    "walking-catfish": {
+     "status": "not-listed",
+     "note": "Not on the ANS list; Clariidae are banned federally."
+    },
+    "electric-eel": {
+     "status": "not-listed",
+     "note": "Not on the ANS list."
+    },
+    "axolotl": {
+     "status": "not-listed",
+     "note": "No amphibians are on the ANS list; stocking any amphibian into state waters needs a permit."
+    },
+    "gar": {
+     "status": "not-listed",
+     "note": "Not on the ANS list."
+    },
+    "flowerhorn": {
+     "status": "not-listed",
+     "note": "Not on the ANS list."
+    }
+   },
+   "groups": [
+    {
+     "group": "Snakeheads",
+     "taxa": "Channa and Parachanna, including northern, blotched, bullseye and giant snakehead",
+     "status": "prohibited",
+     "note": "Class I."
+    },
+    {
+     "group": "Carps, gobies and others (Class I)",
+     "taxa": "Black carp; Prussian carp (Carassius gibelio); European rudd; round goby; tubenose goby; Eurasian ruffe",
+     "status": "prohibited",
+     "note": "Class I."
+    },
+    {
+     "group": "Carps (Class III)",
+     "taxa": "Silver, bighead, grass and common carp",
+     "status": "permit",
+     "note": "Class III 'listed': trade and movement fall under existing permits or rules, and release is barred."
+    },
+    {
+     "group": "Crayfish",
+     "taxa": "Red swamp crayfish (Procambarus clarkii); rusty crayfish (Faxonius/Orconectes rusticus)",
+     "status": "prohibited",
+     "note": "Class I. Other crayfish are not named."
+    },
+    {
+     "group": "Snails",
+     "taxa": "Chinese mystery snail (Cipangopaludina chinensis); banded mystery snail (Viviparus georgianus); faucet snail; New Zealand mudsnail",
+     "status": "prohibited",
+     "note": "Class I. Apple snails (Pomacea) are not named."
+    },
+    {
+     "group": "Clams and mussels",
+     "taxa": "Zebra and quagga mussels; golden mussel (Limnoperna fortunei); Asian clam (Corbicula fluminea)",
+     "status": "prohibited",
+     "note": "Class I."
+    },
+    {
+     "group": "Water fleas and scuds",
+     "taxa": "Spiny and fishhook waterfleas; Echinogammarus ischnus",
+     "status": "prohibited",
+     "note": "Class I."
+    },
+    {
+     "group": "Aquarium plants",
+     "taxa": "Brazilian elodea (Egeria densa); brittle naiad; starry stonewort",
+     "status": "prohibited",
+     "note": "Class I. Bringing any aquatic vegetation into the state is also banned."
+    }
+   ]
+  },
+  "SD": {
+   "name": "South Dakota",
+   "url": "https://fishlegality.com/south-dakota/",
+   "rule": "ARSD 41:10:04 (aquatic invasive species; list amended effective Dec. 3, 2026) and ARSD 41:09:08 (fish importation); SDCL ch. 41-13A",
+   "sources": [
+    [
+     "ARSD ch. 41:10:04 Aquatic invasive species (SD Legislature)",
+     "https://sdlegislature.gov/api/Rules/Rule/41:10:04.html?all=true"
+    ],
+    [
+     "GFP: Fish importation regulations",
+     "https://gfp.sd.gov/userdocs/docs/fish_importation_regs_update_01-2021.pdf"
+    ],
+    [
+     "GFP: SD Least Wanted, laws and regulations",
+     "https://sdleastwanted.sd.gov/laws/default.aspx"
+    ]
+   ],
+   "species": {
+    "piranha": {
+     "status": "not-listed",
+     "note": "Not on the invasive species list; aquarium fish are exempt from the import permit."
+    },
+    "pacu": {
+     "status": "not-listed",
+     "note": "Not on the invasive species list."
+    },
+    "snakehead": {
+     "status": "prohibited",
+     "note": "Channa spp."
+    },
+    "stingray": {
+     "status": "not-listed",
+     "note": "Not on the invasive species list."
+    },
+    "arowana": {
+     "status": "not-listed",
+     "note": "Not listed; the Asian arowana is still banned federally."
+    },
+    "arapaima": {
+     "status": "not-listed",
+     "note": "Not on the invasive species list."
+    },
+    "crayfish": {
+     "status": "gray",
+     "note": "Red swamp and rusty crayfish are banned; other crayfish are not named. Ask GFP before buying any crayfish."
+    },
+    "redclaw": {
+     "status": "not-listed",
+     "note": "Not on the invasive species list."
+    },
+    "mystery-snail": {
+     "status": "not-listed",
+     "note": "Pomacea is not listed. The Malaysian trumpet snail (red-rimmed melania) is banned."
+    },
+    "tilapia": {
+     "status": "not-listed",
+     "note": "Not on the invasive species list."
+    },
+    "walking-catfish": {
+     "status": "not-listed",
+     "note": "Not on the state list; Clariidae are banned federally."
+    },
+    "electric-eel": {
+     "status": "not-listed",
+     "note": "Not on the invasive species list."
+    },
+    "axolotl": {
+     "status": "not-listed",
+     "note": "No amphibians are named in the invasive species or fish importation rules we read; confirm with GFP."
+    },
+    "gar": {
+     "status": "not-listed",
+     "note": "Not on the invasive species list."
+    },
+    "flowerhorn": {
+     "status": "not-listed",
+     "note": "Not on the invasive species list."
+    }
+   },
+   "groups": [
+    {
+     "group": "Aquarium fish",
+     "taxa": "Fish designated for aquaria use",
+     "status": "not-listed",
+     "note": "Exempt from the fish importation permit, unless the species is on the invasive list."
+    },
+    {
+     "group": "Snakeheads",
+     "taxa": "Channa spp.",
+     "status": "prohibited",
+     "note": ""
+    },
+    {
+     "group": "Carps and other fish",
+     "taxa": "Bighead, black, common, grass, Prussian and silver carp; rudd; round goby; white perch",
+     "status": "prohibited",
+     "note": "Dead invasive fish may be possessed; triploid grass carp may be stocked with authorization."
+    },
+    {
+     "group": "Western mosquitofish",
+     "taxa": "Gambusia affinis",
+     "status": "prohibited",
+     "note": ""
+    },
+    {
+     "group": "Crayfish",
+     "taxa": "Red swamp crayfish (Procambarus clarkii); rusty crayfish (Faxonius/Orconectes rusticus)",
+     "status": "prohibited",
+     "note": "Live red swamp crayfish may be imported only for eating. Other crayfish are not named."
+    },
+    {
+     "group": "Snails",
+     "taxa": "Red-rimmed melania (Melanoides tuberculata); New Zealand mudsnail",
+     "status": "prohibited",
+     "note": "The red-rimmed melania is the Malaysian trumpet snail sold for aquariums."
+    },
+    {
+     "group": "Clams and mussels",
+     "taxa": "Asian clam (Corbicula fluminea); zebra, quagga and golden mussels",
+     "status": "prohibited",
+     "note": ""
+    },
+    {
+     "group": "Plants",
+     "taxa": "Brittle naiad; curly pondweed; Eurasian water-milfoil; flowering rush; purple loosestrife; starry stonewort; common reed; didymo",
+     "status": "prohibited",
+     "note": ""
+    }
+   ]
+  },
+  "AK": {
+   "name": "Alaska",
+   "url": "https://fishlegality.com/alaska/",
+   "rule": "5 AAC 41.070 (importation of live fish, amended eff. Sept. 25, 2022), 5 AAC 41.075 (banned invasive species), 5 AAC 41.899 (definitions) and 5 AAC 92.029 (live game)",
+   "sources": [
+    [
+     "5 AAC 41.070 Importation and release of live fish (Cornell LII)",
+     "https://www.law.cornell.edu/regulations/alaska/5-AAC-41.070"
+    ],
+    [
+     "5 AAC 41.075 Banned invasive species (Justia)",
+     "https://regulations.justia.com/states/alaska/title-5/part-1/chapter-41/article-3/section-5-aac-41-075"
+    ],
+    [
+     "5 AAC 41.899 Definitions (Cornell LII)",
+     "https://www.law.cornell.edu/regulations/alaska/5-AAC-41.899"
+    ],
+    [
+     "5 AAC 92.029 Possessing live game (Justia)",
+     "https://regulations.justia.com/states/alaska/title-5/part-3/chapter-92/article-3/section-5-aac-92-029"
+    ],
+    [
+     "Alaska DEC: Bringing exotic animals to Alaska",
+     "https://dec.alaska.gov/eh/vet/import/exotics/"
+    ]
+   ],
+   "species": {
+    "piranha": {
+     "status": "not-listed",
+     "note": "Not named; ornamental fish may be imported if they can't survive in Alaska's wild."
+    },
+    "pacu": {
+     "status": "not-listed",
+     "note": "Not named; ornamental fish may be imported if they can't survive in Alaska's wild."
+    },
+    "snakehead": {
+     "status": "prohibited",
+     "note": "Federally injurious species are banned by 5 AAC 41.070(e)."
+    },
+    "stingray": {
+     "status": "not-listed",
+     "note": "Not named; ornamental fish may be imported."
+    },
+    "arowana": {
+     "status": "not-listed",
+     "note": "Not named; the Asian arowana is still banned federally."
+    },
+    "arapaima": {
+     "status": "not-listed",
+     "note": "Not named; ornamental fish may be imported."
+    },
+    "crayfish": {
+     "status": "gray",
+     "note": "Rusty, virile, signal and red swamp crayfish are banned; others are not named. Ask ADF&G."
+    },
+    "redclaw": {
+     "status": "not-listed",
+     "note": "Not named; aquarium invertebrates count as ornamental."
+    },
+    "mystery-snail": {
+     "status": "not-listed",
+     "note": "Not named; aquarium invertebrates count as ornamental."
+    },
+    "tilapia": {
+     "status": "not-listed",
+     "note": "Not named; fish raised for food don't count as ornamental."
+    },
+    "walking-catfish": {
+     "status": "prohibited",
+     "note": "Clariidae are federally injurious, which 5 AAC 41.070(e) bans."
+    },
+    "electric-eel": {
+     "status": "not-listed",
+     "note": "Not named; ornamental fish may be imported."
+    },
+    "axolotl": {
+     "status": "gray",
+     "note": "Amphibians count as ornamental under 5 AAC 41.899, but they are not on the no-permit list for live game in 5 AAC 92.029. Ask ADF&G."
+    },
+    "gar": {
+     "status": "not-listed",
+     "note": "Not named; ornamental fish may be imported if they can't survive in Alaska's wild."
+    },
+    "flowerhorn": {
+     "status": "not-listed",
+     "note": "Not named; ornamental fish may be imported."
+    }
+   },
+   "groups": [
+    {
+     "group": "Ornamental (aquarium) fish",
+     "taxa": "Tropical and aquarium fish, goldfish, aquarium plants, invertebrates and amphibians that can't survive in the wild in Alaska",
+     "status": "not-listed",
+     "note": "No import permit; may not be reared in or released into state waters."
+    },
+    {
+     "group": "Federally injurious species",
+     "taxa": "Fish, mollusks, crustaceans and amphibians listed in 50 CFR 16.13 and 16.14 (e.g. snakeheads, walking catfishes)",
+     "status": "prohibited",
+     "note": "No import, possession, sale or transport."
+    },
+    {
+     "group": "Carp and minnow family",
+     "taxa": "All Cyprinidae, including invasive carps, redside and golden shiners, fathead minnows",
+     "status": "gray",
+     "note": "Class A banned invasive: no possession. Goldfish and koi are cyprinids but are not named, and goldfish are named as ornamental fish. Ask ADF&G."
+    },
+    {
+     "group": "Other banned fish",
+     "taxa": "Yellow perch; American shad; eastern mosquitofish; round goby (Class A). Muskellunge, walleye, bluegill, black basses, crappies, North American catfishes (Ictaluridae), brook and brown trout, white perch, pumpkinseed (Class B)",
+     "status": "prohibited",
+     "note": "Class B bans live possession."
+    },
+    {
+     "group": "Crayfish and crabs",
+     "taxa": "Rusty and virile crayfish; European green crab (Class A). Signal and red swamp crayfish (Class B)",
+     "status": "prohibited",
+     "note": "Other crayfish are not named."
+    },
+    {
+     "group": "Snails and mussels",
+     "taxa": "New Zealand mudsnail; zebra, quagga and other dreissenid mussels; Conrad's false mussel; Asian clam",
+     "status": "prohibited",
+     "note": "Class A. Apple and mystery snails are not named."
+    },
+    {
+     "group": "Frogs",
+     "taxa": "American bullfrog (Class B); Pacific chorus frog and red-legged frog (Class A)",
+     "status": "prohibited",
+     "note": ""
+    }
+   ]
   }
  }
 }
