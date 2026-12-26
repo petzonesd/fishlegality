@@ -7302,6 +7302,369 @@
      "note": "Venomous or poisonous amphibians need a permit; other amphibians need none."
     }
    ]
+  },
+  "VI": {
+   "name": "U.S. Virgin Islands",
+   "url": "https://fishlegality.com/us-virgin-islands/",
+   "rule": "12 V.I.C. § 105(d) (import or introduction of species that do not naturally occur in the Territory), as quoted by DPNR; V.I. Department of Agriculture Exotic Animal Import Permit (2026 form)",
+   "sources": [
+    [
+     "DPNR Division of Fish and Wildlife: Invasive species laws",
+     "https://invasives.vi.gov/?p=46"
+    ],
+    [
+     "DPNR: Fish and Wildlife permit applications",
+     "https://dpnr.vi.gov/fish-and-wildlife/permit-application/"
+    ],
+    [
+     "V.I. Department of Agriculture: Exotic Animal Import Permit (PDF, 2026)",
+     "https://dpnr.vi.gov/wp-content/uploads/2026/08/Exotic-Animal-Import-Permit.pdf"
+    ],
+    [
+     "V.I. Department of Agriculture: Non-Indigenous Species Importation Permit (PDF)",
+     "https://dpnr.vi.gov/wp-content/uploads/2022/10/Non-Indigenous-Species-Importation-Permit.pdf"
+    ],
+    [
+     "V.I. Code Title 12 (Justia)",
+     "https://law.justia.com/codes/virgin-islands/title-12/"
+    ]
+   ],
+   "species": {
+    "piranha": {
+     "status": "permit",
+     "note": "Not named; as a non-native species it needs written permission to import."
+    },
+    "pacu": {
+     "status": "permit",
+     "note": "Not named; non-native species need written permission to import."
+    },
+    "snakehead": {
+     "status": "prohibited",
+     "note": "Federally injurious: import into U.S. territories is barred."
+    },
+    "stingray": {
+     "status": "permit",
+     "note": "Not named; non-native species need written permission to import."
+    },
+    "arowana": {
+     "status": "permit",
+     "note": "Not named locally; non-native species need permission to import. The Asian arowana is also banned federally."
+    },
+    "arapaima": {
+     "status": "permit",
+     "note": "Not named; non-native species need written permission to import."
+    },
+    "crayfish": {
+     "status": "permit",
+     "note": "Not named; non-native species need written permission to import."
+    },
+    "redclaw": {
+     "status": "permit",
+     "note": "Not named; non-native species need written permission to import."
+    },
+    "mystery-snail": {
+     "status": "permit",
+     "note": "Not named; non-native species need written permission to import."
+    },
+    "tilapia": {
+     "status": "permit",
+     "note": "Not named; non-native species need written permission to import."
+    },
+    "walking-catfish": {
+     "status": "prohibited",
+     "note": "Federally injurious: import into U.S. territories is barred."
+    },
+    "electric-eel": {
+     "status": "permit",
+     "note": "Not named; non-native species need written permission to import."
+    },
+    "axolotl": {
+     "status": "permit",
+     "note": "Not named; non-native species need written permission to import."
+    },
+    "gar": {
+     "status": "permit",
+     "note": "Gars don't occur naturally in the Territory, so importing one needs written permission."
+    },
+    "flowerhorn": {
+     "status": "permit",
+     "note": "Not named; non-native species need written permission to import."
+    }
+   },
+   "groups": [
+    {
+     "group": "All non-native animals",
+     "taxa": "Any species of animal that does not naturally occur in the Territory",
+     "status": "permit",
+     "note": "Express written permission is required before import (12 V.I.C. § 105(d)). Covers aquarium fish, invertebrates and amphibians from outside the islands."
+    },
+    {
+     "group": "Import permit conditions",
+     "taxa": "Exotic Animal Import Permit (V.I. Department of Agriculture)",
+     "status": "permit",
+     "note": "One permit per species, $50 application fee per species, official health certificate, and a DPNR Fish and Wildlife retention permit. Animals are inspected on arrival."
+    },
+    {
+     "group": "Live food",
+     "taxa": "Live feeder insects and rodents",
+     "status": "prohibited",
+     "note": "The Department of Agriculture's Non-Indigenous Species Importation Permit says no live food (e.g. insects or rodents) will be allowed entry."
+    },
+    {
+     "group": "Snakes",
+     "taxa": "Any snake",
+     "status": "permit",
+     "note": "Needs prior written permission of the Department of Agriculture (14 V.I.C. § 192)."
+    },
+    {
+     "group": "Federally injurious and endangered fish",
+     "taxa": "Snakeheads (Channa, Parachanna); walking catfishes (Clariidae); Asian arowana",
+     "status": "prohibited",
+     "note": "Federal law bars importing injurious wildlife into U.S. territories; a local permit cannot override it."
+    }
+   ]
+  },
+  "GU": {
+   "name": "Guam",
+   "url": "https://fishlegality.com/guam/",
+   "rule": "9 Guam Administrative Rules, Division 1, Chapter 1 (Importing Animals), §§ 1100, 1101, 1103 and 1111, updated through May 22, 2014; 5 GCA Chapter 63 (Game and Fish)",
+   "sources": [
+    [
+     "9 GAR Div. 1 Ch. 1, Importing Animals (Guam Compiler of Laws, PDF)",
+     "https://guamcourts.gov/compileroflaws/GAR/09GAR/09GAR001.pdf"
+    ],
+    [
+     "5 GCA Ch. 63, Fish, Game, Forestry and Conservation (Guam Compiler of Laws, PDF)",
+     "https://guamcourts.gov/compileroflaws/GCA/05gca/5gc063.pdf"
+    ],
+    [
+     "DAWR: Import permit request for live aquatic species (PDF)",
+     "https://doag.guam.gov/wp-doag-content/uploads/2025/09/DAWR-Import-Request-application.pdf"
+    ],
+    [
+     "DOAG: Proposed amendments to the animal import rules (draft, 2026)",
+     "https://doag.guam.gov/wp-doag-content/uploads/2026/05/UPDATED-20260408-DRAFT-Proposed-Amendments-to-Animal-Import-Regulations.pdf"
+    ],
+    [
+     "DOAG: Division of Aquatic and Wildlife Resources",
+     "https://doag.guam.gov/dawr/"
+    ]
+   ],
+   "species": {
+    "piranha": {
+     "status": "gray",
+     "note": "Not named. Wild or feral fishes need an import permit, but the rule exempts animals from the U.S.; ask DAWR."
+    },
+    "pacu": {
+     "status": "gray",
+     "note": "Not named. Ask DAWR whether an import permit is needed."
+    },
+    "snakehead": {
+     "status": "prohibited",
+     "note": "Federally injurious: import into U.S. territories is barred."
+    },
+    "stingray": {
+     "status": "gray",
+     "note": "Not named. Ask DAWR whether an import permit is needed."
+    },
+    "arowana": {
+     "status": "gray",
+     "note": "Not named locally; the Asian arowana is banned federally. Ask DAWR about others."
+    },
+    "arapaima": {
+     "status": "gray",
+     "note": "Not named. Ask DAWR whether an import permit is needed."
+    },
+    "crayfish": {
+     "status": "gray",
+     "note": "Not named; the import rule doesn't mention crustaceans. Ask DAWR."
+    },
+    "redclaw": {
+     "status": "gray",
+     "note": "Not named; the import rule doesn't mention crustaceans. Ask DAWR."
+    },
+    "mystery-snail": {
+     "status": "gray",
+     "note": "Not named; the import rule doesn't mention snails. Ask DAWR."
+    },
+    "tilapia": {
+     "status": "gray",
+     "note": "Not named. Ask DAWR whether an import permit is needed."
+    },
+    "walking-catfish": {
+     "status": "prohibited",
+     "note": "Federally injurious: import into U.S. territories is barred."
+    },
+    "electric-eel": {
+     "status": "gray",
+     "note": "Not named. Ask DAWR whether an import permit is needed."
+    },
+    "axolotl": {
+     "status": "gray",
+     "note": "Not named; the import rule doesn't mention amphibians. Ask DAWR."
+    },
+    "gar": {
+     "status": "gray",
+     "note": "Not named. Ask DAWR whether an import permit is needed."
+    },
+    "flowerhorn": {
+     "status": "gray",
+     "note": "Not named. Ask DAWR whether an import permit is needed."
+    }
+   },
+   "groups": [
+    {
+     "group": "Wild or feral animals, including fishes",
+     "taxa": "Animals defined as 'wild or feral', whether mammals, birds, reptiles or fishes",
+     "status": "permit",
+     "note": "Must be imported only on a Department permit applied for in advance (9 GAR § 1101(c)). The rule also says animals from the United States need no permit, so ask DAWR which applies."
+    },
+    {
+     "group": "Animals kept in captivity",
+     "taxa": "Menagerie and zoological animals: any wild or feral animal maintained in captivity",
+     "status": "permit",
+     "note": "Permit from the Director before shipment, plus inspection on arrival (9 GAR § 1111)."
+    },
+    {
+     "group": "Live aquatic species",
+     "taxa": "Fish, invertebrates and other live aquatic animals",
+     "status": "gray",
+     "note": "DAWR uses an import permit request for live aquatic species (personal or commercial). The rule itself doesn't name invertebrates. One shipment per permit, valid 30 days; no after-the-fact permits."
+    },
+    {
+     "group": "Amphibians, crayfish, shrimp and snails",
+     "taxa": "Not named in the import rule",
+     "status": "gray",
+     "note": "The definitions list mammals, birds, reptiles and fishes only. Ask DAWR before importing."
+    },
+    {
+     "group": "Federally injurious and endangered fish",
+     "taxa": "Snakeheads (Channa, Parachanna); walking catfishes (Clariidae); Asian arowana",
+     "status": "prohibited",
+     "note": "Federal law bars importing injurious wildlife into U.S. territories."
+    }
+   ]
+  },
+  "MP": {
+   "name": "Northern Mariana Islands",
+   "url": "https://fishlegality.com/northern-mariana-islands/",
+   "rule": "NMIAC § 85-30.1-501 (Importation of Animals) and § 85-30.1-505 (Introduction of Species), Non-Commercial Fish and Wildlife Regulations (adopted 22 Com. Reg. 17360, Aug. 18, 2000)",
+   "sources": [
+    [
+     "DLNR: NMIAC Title 85, Subchapter 30.1 (PDF)",
+     "https://dlnr.cnmi.gov/assets/docs/dfw/title-85.pdf"
+    ],
+    [
+     "DLNR: Division of Fish and Wildlife laws and regulations",
+     "https://dlnr.cnmi.gov/dfw-laws-and-regulations.html"
+    ]
+   ],
+   "species": {
+    "piranha": {
+     "status": "permit",
+     "note": "Not named; any animal import needs a DFW permit first."
+    },
+    "pacu": {
+     "status": "permit",
+     "note": "Not named; any animal import needs a DFW permit first."
+    },
+    "snakehead": {
+     "status": "prohibited",
+     "note": "Federally injurious: import into U.S. territories is barred."
+    },
+    "stingray": {
+     "status": "permit",
+     "note": "Not named; any animal import needs a DFW permit first."
+    },
+    "arowana": {
+     "status": "permit",
+     "note": "Not named locally; needs a DFW import permit. The Asian arowana is banned federally."
+    },
+    "arapaima": {
+     "status": "permit",
+     "note": "Not named; any animal import needs a DFW permit first."
+    },
+    "crayfish": {
+     "status": "gray",
+     "note": "Harmful invertebrates may not be imported; the Director decides which are allowed. Ask DFW."
+    },
+    "redclaw": {
+     "status": "gray",
+     "note": "Harmful invertebrates may not be imported; the Director decides which are allowed. Ask DFW."
+    },
+    "mystery-snail": {
+     "status": "gray",
+     "note": "Harmful invertebrates may not be imported; the Director decides which are allowed. Ask DFW."
+    },
+    "tilapia": {
+     "status": "permit",
+     "note": "Not named; any animal import needs a DFW permit first."
+    },
+    "walking-catfish": {
+     "status": "prohibited",
+     "note": "Federally injurious: import into U.S. territories is barred."
+    },
+    "electric-eel": {
+     "status": "permit",
+     "note": "Not named; any animal import needs a DFW permit first."
+    },
+    "axolotl": {
+     "status": "gray",
+     "note": "Not on any list. The rule's amphibian entry is unclear and DFW says no amphibians may be imported. Ask DFW."
+    },
+    "gar": {
+     "status": "permit",
+     "note": "Not named; any animal import needs a DFW permit first."
+    },
+    "flowerhorn": {
+     "status": "permit",
+     "note": "Not named; any animal import needs a DFW permit first."
+    }
+   },
+   "groups": [
+    {
+     "group": "All imported animals",
+     "taxa": "Any animal brought into the CNMI",
+     "status": "permit",
+     "note": "Permit from the Director before arrival; $10 per species or shipment; CITES documents where they apply (§ 85-30.1-501(b))."
+    },
+    {
+     "group": "Fish",
+     "taxa": "No fish species is named",
+     "status": "permit",
+     "note": "Not on any list; DFW says a permit is required before any animal is imported."
+    },
+    {
+     "group": "Reptiles",
+     "taxa": "No species, dead or alive",
+     "status": "prohibited",
+     "note": "Refused entry. Licensed businesses may ask to import unlisted animals for public display only."
+    },
+    {
+     "group": "Amphibians",
+     "taxa": "Listed in the rule as 'species, dead or alive'",
+     "status": "gray",
+     "note": "The rule's amphibian entry is unclear and unlisted amphibians are refused; DFW's summary says no amphibians may be imported. Ask DFW."
+    },
+    {
+     "group": "Invertebrates",
+     "taxa": "No species of harmful invertebrates",
+     "status": "gray",
+     "note": "The Director decides case by case which invertebrates may be imported."
+    },
+    {
+     "group": "Release of non-native species",
+     "taxa": "Any fish, game or wildlife species not native to the CNMI",
+     "status": "prohibited",
+     "note": "Release is unlawful; whoever is responsible pays eradication costs (§ 85-30.1-505)."
+    },
+    {
+     "group": "Federally injurious and endangered fish",
+     "taxa": "Snakeheads (Channa, Parachanna); walking catfishes (Clariidae); Asian arowana",
+     "status": "prohibited",
+     "note": "Federal law bars importing injurious wildlife into U.S. territories."
+    }
+   ]
   }
  }
 }
