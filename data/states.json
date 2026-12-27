@@ -7665,6 +7665,155 @@
      "note": "Federal law bars importing injurious wildlife into U.S. territories."
     }
    ]
+  },
+  "NM": {
+   "name": "New Mexico",
+   "url": "https://fishlegality.com/new-mexico/",
+   "rule": "19.35.7 NMAC (Importation of Live Non-Domestic Animals, Birds and Fish), last amended Feb. 9, 2021, and the Director's Species Importation List (updated 2023)",
+   "sources": [
+    [
+     "NMDGF: Director's Species Importation List (PDF, 2023)",
+     "https://wildlife.dgf.nm.gov/download/directors-species-importation-list/"
+    ],
+    [
+     "NMDGF: Special use permits, importation",
+     "https://wildlife.dgf.nm.gov/enforcement/special-use-permits/"
+    ],
+    [
+     "19.35.7 NMAC (NM State Records Center and Archives)",
+     "https://srca.nm.gov/parts/title19/19.035.0007.html"
+    ]
+   ],
+   "species": {
+    "piranha": {
+     "status": "prohibited",
+     "note": "Group IV (listed under Characidae as 'piranha and pacu')."
+    },
+    "pacu": {
+     "status": "prohibited",
+     "note": "Group IV, on the same row as piranhas. Silver dollars are Group I."
+    },
+    "snakehead": {
+     "status": "prohibited",
+     "note": "All Channidae, Group IV."
+    },
+    "stingray": {
+     "status": "prohibited",
+     "note": "Not on the list, so Group IV by default."
+    },
+    "arowana": {
+     "status": "not-listed",
+     "note": "Group I: Osteoglossidae other than the Asian arowana, which is Group IV and federally endangered."
+    },
+    "arapaima": {
+     "status": "gray",
+     "note": "Not named. It falls under the Group I arowana row only if counted in Osteoglossidae; as an unlisted family it would be Group IV. Ask NMDGF."
+    },
+    "crayfish": {
+     "status": "prohibited",
+     "note": "Non-native Cambaridae are Group IV."
+    },
+    "redclaw": {
+     "status": "prohibited",
+     "note": "All Parastacidae are Group IV."
+    },
+    "mystery-snail": {
+     "status": "prohibited",
+     "note": "All Ampullariidae are Group IV."
+    },
+    "tilapia": {
+     "status": "prohibited",
+     "note": "Tilapia and Sarotherodon are Group IV."
+    },
+    "walking-catfish": {
+     "status": "prohibited",
+     "note": "Clarias batrachus, Group IV."
+    },
+    "electric-eel": {
+     "status": "prohibited",
+     "note": "Not on the list, so Group IV by default."
+    },
+    "axolotl": {
+     "status": "prohibited",
+     "note": "Ambystoma mexicanum isn't among the listed salamanders, so it is Group IV by default."
+    },
+    "gar": {
+     "status": "gray",
+     "note": "No gar family row (only the needlenose 'gar' Xenentodon, Group I). Unlisted species default to Group IV, but longnose gar is native to New Mexico. Ask NMDGF."
+    },
+    "flowerhorn": {
+     "status": "not-listed",
+     "note": "Not named; covered by the Group I row for all cichlids except tilapia."
+    }
+   },
+   "groups": [
+    {
+     "group": "Common aquarium fish",
+     "taxa": "Characins other than piranha and pacu; Cichlidae except Tilapia and Sarotherodon; Cyprinidae incl. goldfish and koi; Osteoglossidae except Scleropages formosus; Metynnis (silver dollars); bichirs (Polypterus); Datnioididae; Xenentodon cancila; Neritina snails",
+     "status": "not-listed",
+     "note": "Group I: no importation permit. Cyprinids and cichlids may not be used as bait."
+    },
+    {
+     "group": "Piranhas and pacus",
+     "taxa": "Listed under Characidae as 'piranha and pacu', all species",
+     "status": "prohibited",
+     "note": "Group IV. Silver dollars (Metynnis) are Group I."
+    },
+    {
+     "group": "Snakeheads",
+     "taxa": "Family Channidae, all",
+     "status": "prohibited",
+     "note": "Group IV."
+    },
+    {
+     "group": "Tilapia",
+     "taxa": "Tilapia and Sarotherodon, any variety",
+     "status": "prohibited",
+     "note": "Group IV. The rule separately lets permitted aquaculture import Oreochromis."
+    },
+    {
+     "group": "Walking catfish",
+     "taxa": "Clarias batrachus",
+     "status": "prohibited",
+     "note": "Group IV."
+    },
+    {
+     "group": "Asian carps and crucian carp",
+     "taxa": "Grass, black, silver and bighead carp; Carassius carassius",
+     "status": "prohibited",
+     "note": "Group IV."
+    },
+    {
+     "group": "Asian arowana",
+     "taxa": "Scleropages formosus",
+     "status": "prohibited",
+     "note": "Group IV; also federally endangered."
+    },
+    {
+     "group": "Crayfish",
+     "taxa": "Astacidae and Parastacidae (all); non-native Cambaridae",
+     "status": "prohibited",
+     "note": "Group IV aquatic invasive species. Native New Mexico Cambaridae are Group III (permit)."
+    },
+    {
+     "group": "Snails and mussels",
+     "taxa": "Ampullariidae (all apple snails); New Zealand mudsnail; red-rim melania (Melanoides tuberculata); zebra and quagga mussels",
+     "status": "prohibited",
+     "note": "Group IV aquatic invasive species."
+    },
+    {
+     "group": "Listed amphibians",
+     "taxa": "e.g. fire-bellied toads (Bombina), caecilians, glass frogs, tiger salamanders",
+     "status": "permit",
+     "note": "Group II: importation permit needed. Federally endangered amphibians are Group IV."
+    },
+    {
+     "group": "Anything not on the list",
+     "taxa": "Any live non-domesticated animal not named",
+     "status": "prohibited",
+     "note": "Treated as Group IV until the director decides otherwise."
+    }
+   ]
   }
  }
 }
