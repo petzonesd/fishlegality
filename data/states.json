@@ -7814,6 +7814,339 @@
      "note": "Treated as Group IV until the director decides otherwise."
     }
    ]
+  },
+  "DC": {
+   "name": "District of Columbia",
+   "url": "https://fishlegality.com/district-of-columbia/",
+   "rule": "D.C. Code § 8-1731.04 (invasive plants and nonindigenous nuisance species); 19 DCMR § 1503.1(a) (introducing non-indigenous aquatic organisms), effective May 12, 2000",
+   "sources": [
+    [
+     "D.C. Code § 8-1731.04 (D.C. Council)",
+     "https://code.dccouncil.gov/us/dc/council/code/sections/8-1731.04"
+    ],
+    [
+     "DOEE: Regulated fishing activities",
+     "https://doee.dc.gov/node/14812"
+    ],
+    [
+     "19 DCMR Chapter 15, Fish and Wildlife (D.C. Register)",
+     "https://www.dcregs.dc.gov/Common/DCMR/RuleList.aspx?ChapterNum=19-15"
+    ]
+   ],
+   "species": {
+    "piranha": {
+     "status": "not-listed",
+     "note": "Not named; D.C. has issued no nuisance species list."
+    },
+    "pacu": {
+     "status": "not-listed",
+     "note": "Not named; D.C. has issued no nuisance species list."
+    },
+    "snakehead": {
+     "status": "prohibited",
+     "note": "Federally injurious: no import or interstate transport into D.C."
+    },
+    "stingray": {
+     "status": "not-listed",
+     "note": "Not named; D.C. has issued no nuisance species list."
+    },
+    "arowana": {
+     "status": "not-listed",
+     "note": "Not named locally; the Asian arowana is banned federally."
+    },
+    "arapaima": {
+     "status": "not-listed",
+     "note": "Not named; D.C. has issued no nuisance species list."
+    },
+    "crayfish": {
+     "status": "not-listed",
+     "note": "Not named; never release one into D.C. waters."
+    },
+    "redclaw": {
+     "status": "not-listed",
+     "note": "Not named; never release one into D.C. waters."
+    },
+    "mystery-snail": {
+     "status": "not-listed",
+     "note": "Not named; never release one into D.C. waters."
+    },
+    "tilapia": {
+     "status": "not-listed",
+     "note": "Not named; D.C. has issued no nuisance species list."
+    },
+    "walking-catfish": {
+     "status": "prohibited",
+     "note": "Federally injurious: no import or interstate transport into D.C."
+    },
+    "electric-eel": {
+     "status": "not-listed",
+     "note": "Not named; D.C. has issued no nuisance species list."
+    },
+    "axolotl": {
+     "status": "not-listed",
+     "note": "Not named; D.C. has issued no nuisance species list."
+    },
+    "gar": {
+     "status": "not-listed",
+     "note": "Not named; D.C. has issued no nuisance species list."
+    },
+    "flowerhorn": {
+     "status": "not-listed",
+     "note": "Not named; D.C. has issued no nuisance species list."
+    }
+   },
+   "groups": [
+    {
+     "group": "Nonindigenous nuisance species",
+     "taxa": "None listed yet",
+     "status": "not-listed",
+     "note": "D.C. Code § 8-1731.04 bans possessing, importing or selling listed species, but the Mayor has not issued the list. Dead, sterile and domesticated animals are carved out."
+    },
+    {
+     "group": "Release of non-native aquatic life",
+     "taxa": "Any fish or other aquatic organism not indigenous to D.C.",
+     "status": "prohibited",
+     "note": "May not be introduced into D.C. waters (19 DCMR § 1503.1(a))."
+    },
+    {
+     "group": "Northern snakehead (caught locally)",
+     "taxa": "Channa argus",
+     "status": "prohibited",
+     "note": "DOEE: do not return one to the water; kill it. Federal law also bars transporting live snakeheads into D.C."
+    },
+    {
+     "group": "Federally injurious and endangered fish",
+     "taxa": "Snakeheads (Channa, Parachanna); walking catfishes (Clariidae); Asian arowana",
+     "status": "prohibited",
+     "note": "Federal law bars importing injurious wildlife into D.C. or moving it there from a state."
+    }
+   ]
+  },
+  "PR": {
+   "name": "Puerto Rico",
+   "url": "https://fishlegality.com/puerto-rico/",
+   "rule": "Law 241-1999 (New Wildlife Law), Arts. 4 and 6(c), and Law 93-2025 (Introduced Species Management Act), Arts. 5 to 8",
+   "sources": [
+    [
+     "Law 93-2025, Ley para el Manejo de Especies Introducidas (OGP legal library, PDF)",
+     "https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/93-2025.pdf"
+    ],
+    [
+     "Law 241-1999, Nueva Ley de Vida Silvestre (OGP legal library, PDF)",
+     "https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/Recursos%20Naturales/241-1999/241-1999.pdf"
+    ]
+   ],
+   "species": {
+    "piranha": {
+     "status": "gray",
+     "note": "Not named in either law. Exotic species need a DRNA permit unless a regulation authorizes them, and we couldn't read DRNA's list. Ask DRNA."
+    },
+    "pacu": {
+     "status": "gray",
+     "note": "Not named in either law. Exotic species need a DRNA permit unless a regulation authorizes them, and we couldn't read DRNA's list. Ask DRNA."
+    },
+    "stingray": {
+     "status": "gray",
+     "note": "Not named in either law. Exotic species need a DRNA permit unless a regulation authorizes them, and we couldn't read DRNA's list. Ask DRNA."
+    },
+    "arapaima": {
+     "status": "gray",
+     "note": "Not named in either law. Exotic species need a DRNA permit unless a regulation authorizes them, and we couldn't read DRNA's list. Ask DRNA."
+    },
+    "crayfish": {
+     "status": "gray",
+     "note": "Not named in either law. Exotic species need a DRNA permit unless a regulation authorizes them, and we couldn't read DRNA's list. Ask DRNA."
+    },
+    "redclaw": {
+     "status": "gray",
+     "note": "Not named in either law. Exotic species need a DRNA permit unless a regulation authorizes them, and we couldn't read DRNA's list. Ask DRNA."
+    },
+    "mystery-snail": {
+     "status": "gray",
+     "note": "Not named in either law. Exotic species need a DRNA permit unless a regulation authorizes them, and we couldn't read DRNA's list. Ask DRNA."
+    },
+    "tilapia": {
+     "status": "gray",
+     "note": "Not named in either law. Exotic species need a DRNA permit unless a regulation authorizes them, and we couldn't read DRNA's list. Ask DRNA."
+    },
+    "electric-eel": {
+     "status": "gray",
+     "note": "Not named in either law. Exotic species need a DRNA permit unless a regulation authorizes them, and we couldn't read DRNA's list. Ask DRNA."
+    },
+    "axolotl": {
+     "status": "gray",
+     "note": "Not named in either law. Exotic species need a DRNA permit unless a regulation authorizes them, and we couldn't read DRNA's list. Ask DRNA."
+    },
+    "gar": {
+     "status": "gray",
+     "note": "Not named in either law. Exotic species need a DRNA permit unless a regulation authorizes them, and we couldn't read DRNA's list. Ask DRNA."
+    },
+    "flowerhorn": {
+     "status": "gray",
+     "note": "Not named in either law. Exotic species need a DRNA permit unless a regulation authorizes them, and we couldn't read DRNA's list. Ask DRNA."
+    },
+    "snakehead": {
+     "status": "prohibited",
+     "note": "Federally injurious: import into Puerto Rico is barred."
+    },
+    "walking-catfish": {
+     "status": "prohibited",
+     "note": "Federally injurious: import into Puerto Rico is barred."
+    },
+    "arowana": {
+     "status": "gray",
+     "note": "Not named locally; the Asian arowana is banned federally. Ask DRNA about others."
+    }
+   },
+   "groups": [
+    {
+     "group": "Exotic species in general",
+     "taxa": "Any species that is not native or migratory in Puerto Rico",
+     "status": "permit",
+     "note": "Importing or possessing one needs the Secretary's prior permit unless a DRNA regulation authorizes it (Law 241-1999, Art. 6(c))."
+    },
+    {
+     "group": "Exotic pets not on DRNA's list",
+     "taxa": "Species missing from DRNA's list of exotic species allowed as pets",
+     "status": "prohibited",
+     "note": "Import and possession are prohibited (Law 241-1999, Art. 4). We could not read the list itself."
+    },
+    {
+     "group": "Prohibited introduced species",
+     "taxa": "Species DRNA designates as prohibited under Law 93-2025",
+     "status": "prohibited",
+     "note": "May not be possessed, imported, bought, sold, bred or transported without a permit. No list has been published yet."
+    },
+    {
+     "group": "Unclassified introduced species",
+     "taxa": "Species DRNA has not yet classified",
+     "status": "permit",
+     "note": "May not be imported or possessed without authorization (Law 93-2025, Art. 8)."
+    },
+    {
+     "group": "Federally injurious and endangered fish",
+     "taxa": "Snakeheads (Channa, Parachanna); walking catfishes (Clariidae); Asian arowana",
+     "status": "prohibited",
+     "note": "Federal law bars importing injurious wildlife into Puerto Rico."
+    }
+   ]
+  },
+  "AS": {
+   "name": "American Samoa",
+   "url": "https://fishlegality.com/american-samoa/",
+   "rule": "American Samoa Administrative Code §§ 24.0315 and 24.0318 (animal import rules, 1955 and 1978) and § 24.0984 (importation of living aquatic organisms, amended Nov. 1, 2012), as published by the American Samoa Bar Association",
+   "sources": [
+    [
+     "A.S. Admin. Code § 24.0318, miscellaneous pet importation prohibited (ASBA)",
+     "https://asbar.org/regulation/24-0318-miscellaneous-pet-importation-prohibited/"
+    ],
+    [
+     "A.S. Admin. Code § 24.0315, nondomestic animals: prior permission (ASBA)",
+     "https://asbar.org/regulation/24-0315-nondomestic-animals-prior-permission/"
+    ],
+    [
+     "A.S. Admin. Code § 24.0984, importation of living aquatic organisms (ASBA)",
+     "https://asbar.org/regulation/24-0984-importation-of-living-aquatic-organisms/"
+    ],
+    [
+     "A.S. Admin. Code § 24.0901, fishing definitions (ASBA)",
+     "https://asbar.org/regulation/24-0901-definitions/"
+    ]
+   ],
+   "species": {
+    "piranha": {
+     "status": "gray",
+     "note": "Tropical fish kept as pets are on the 1978 import ban, but a 2012 rule allows living aquatic organisms by DMWR permit. Ask DMWR."
+    },
+    "pacu": {
+     "status": "gray",
+     "note": "Tropical fish kept as pets are on the 1978 import ban, but a 2012 rule allows living aquatic organisms by DMWR permit. Ask DMWR."
+    },
+    "stingray": {
+     "status": "gray",
+     "note": "Tropical fish kept as pets are on the 1978 import ban, but a 2012 rule allows living aquatic organisms by DMWR permit. Ask DMWR."
+    },
+    "arapaima": {
+     "status": "gray",
+     "note": "Tropical fish kept as pets are on the 1978 import ban, but a 2012 rule allows living aquatic organisms by DMWR permit. Ask DMWR."
+    },
+    "tilapia": {
+     "status": "gray",
+     "note": "Tropical fish kept as pets are on the 1978 import ban, but a 2012 rule allows living aquatic organisms by DMWR permit. Ask DMWR."
+    },
+    "electric-eel": {
+     "status": "gray",
+     "note": "Tropical fish kept as pets are on the 1978 import ban, but a 2012 rule allows living aquatic organisms by DMWR permit. Ask DMWR."
+    },
+    "gar": {
+     "status": "gray",
+     "note": "Tropical fish kept as pets are on the 1978 import ban, but a 2012 rule allows living aquatic organisms by DMWR permit. Ask DMWR."
+    },
+    "flowerhorn": {
+     "status": "gray",
+     "note": "Tropical fish kept as pets are on the 1978 import ban, but a 2012 rule allows living aquatic organisms by DMWR permit. Ask DMWR."
+    },
+    "snakehead": {
+     "status": "prohibited",
+     "note": "Federally injurious: import into U.S. territories is barred."
+    },
+    "walking-catfish": {
+     "status": "prohibited",
+     "note": "Federally injurious: import into U.S. territories is barred."
+    },
+    "arowana": {
+     "status": "gray",
+     "note": "Tropical pet fish are on the 1978 import ban; the Asian arowana is also banned federally. Ask DMWR."
+    },
+    "crayfish": {
+     "status": "gray",
+     "note": "Not named. Live aquatic invertebrates need a DMWR import permit; the pet ban may also apply. Ask DMWR."
+    },
+    "redclaw": {
+     "status": "gray",
+     "note": "Not named. Live aquatic invertebrates need a DMWR import permit; the pet ban may also apply. Ask DMWR."
+    },
+    "mystery-snail": {
+     "status": "gray",
+     "note": "Not named. Live aquatic invertebrates need a DMWR import permit; the pet ban may also apply. Ask DMWR."
+    },
+    "axolotl": {
+     "status": "gray",
+     "note": "Not named. Frogs are on the pet import ban, and the Director of Agriculture decides whether other similar pets count. Ask the Department of Agriculture."
+    }
+   },
+   "groups": [
+    {
+     "group": "Pets",
+     "taxa": "Lizards, snakes, turtles, frogs, tropical fish, parrots, cage birds, monkeys, hamsters, rabbits and similar pets",
+     "status": "prohibited",
+     "note": "Import prohibited (§ 24.0318). The Director of Agriculture decides whether an unlisted animal counts as a pet."
+    },
+    {
+     "group": "Living aquatic organisms",
+     "taxa": "Any live fish or aquatic invertebrate",
+     "status": "permit",
+     "note": "DMWR permit approved by the director before import (§ 24.0984). How this fits with the pet ban is not stated."
+    },
+    {
+     "group": "Non-domestic animals",
+     "taxa": "Any animal other than domestic animals",
+     "status": "permit",
+     "note": "Prior written permission from the Governor (§ 24.0315)."
+    },
+    {
+     "group": "Pacific boa",
+     "taxa": "Candoia bibroni",
+     "status": "prohibited",
+     "note": "Import, sale and possession prohibited (§ 24.1108)."
+    },
+    {
+     "group": "Federally injurious and endangered fish",
+     "taxa": "Snakeheads (Channa, Parachanna); walking catfishes (Clariidae); Asian arowana",
+     "status": "prohibited",
+     "note": "Federal law bars importing injurious wildlife into U.S. territories."
+    }
+   ]
   }
  }
 }
