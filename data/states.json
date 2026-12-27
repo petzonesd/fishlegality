@@ -1,6 +1,6 @@
 {
  "name": "Fish Legality",
- "checked": "2026-12-16",
+ "checked": "2026-12-27",
  "license": "CC BY 4.0, attribute fishlegality.com",
  "federal": {
   "snakehead": "Channa and Parachanna are injurious wildlife under the Lacey Act (50 CFR §16.13): no import or interstate transport.",
@@ -526,7 +526,7 @@
   "OR": {
    "name": "Oregon",
    "url": "https://fishlegality.com/oregon/",
-   "rule": "Oregon Administrative Rules 635-056 (Importation, Possession, Confinement, Transportation and Sale of Nonnative Wildlife), as amended August 2025, and ORS 498.242 (walking catfish and piranha)",
+   "rule": "Oregon Administrative Rules 635-056 (Importation, Possession, Confinement, Transportation and Sale of Nonnative Wildlife), last amended effective October 6, 2025 (OAR 635-056-0050), and ORS 498.242 (walking catfish and piranha)",
    "sources": [
     [
      "OAR 635-056, Division 56 (Cornell LII)",
@@ -535,6 +535,10 @@
     [
      "ODFW permanent rule filing for Division 56, filed Aug. 19, 2025 (PDF)",
      "https://www.dfw.state.or.us/OARs/perm/Permanent%20Filing_Div%2056_Tracked%20Changes_Filed%208-19-25.pdf"
+    ],
+    [
+     "OAR 635-056-0050, Prohibited species, effective Oct. 6, 2025 (Cornell LII)",
+     "https://www.law.cornell.edu/regulations/oregon/Or-Admin-Code-SS-635-056-0050_v2"
     ],
     [
      "ORS Chapter 498, including 498.242 (Oregon Legislature)",
@@ -575,8 +579,8 @@
      "note": "All Parastacidae are Controlled, same terms as other crayfish."
     },
     "mystery-snail": {
-     "status": "gray",
-     "note": "Oregon prohibits 'mystery snails', meaning family Viviparidae. The aquarium mystery snail is an apple snail (Pomacea), which is not named. Because the common names overlap, ask ODFW."
+     "status": "not-listed",
+     "note": "Oregon prohibits the Chinese and Japanese mystery snails (Cipangopaludina). The aquarium mystery snail is an apple snail (Pomacea), which is not named."
     },
     "tilapia": {
      "status": "permit",
@@ -647,14 +651,14 @@
      "note": "The oriental weatherfish (dojo loach) is on the list."
     },
     {
-     "group": "Mystery snails",
-     "taxa": "Family Viviparidae, all species and hybrids",
+     "group": "Chinese and Japanese mystery snails",
+     "taxa": "Cipangopaludina chinensis, C. japonica (family Viviparidae)",
      "status": "prohibited",
-     "note": "See the mystery snail note above."
+     "note": "Only these two species are named. See the mystery snail note above."
     },
     {
-     "group": "Zebra, quagga and golden mussels; Asian clam",
-     "taxa": "Dreissenidae; Limnoperna (Mytilidae); Corbiculidae",
+     "group": "Zebra and quagga mussels; Asian clam",
+     "taxa": "Dreissenidae; Corbiculidae",
      "status": "prohibited",
      "note": ""
     },

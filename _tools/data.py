@@ -8,8 +8,8 @@ status values:
   not-listed  - not named in 14 CCR 671(c) as of the check date (other laws may still apply)
 """
 
-CHECKED = "2026-12-16"
-CHECKED_HUMAN = "December 16, 2026"
+CHECKED = "2026-12-27"
+CHECKED_HUMAN = "December 27, 2026"
 
 CCR = "https://www.law.cornell.edu/regulations/california/14-CCR-671"
 CFR = "https://www.law.cornell.edu/cfr/text/50/16.13"
