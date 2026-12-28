@@ -1135,7 +1135,7 @@
   "WA": {
    "name": "Washington",
    "url": "https://fishlegality.com/washington/",
-   "rule": "Washington Administrative Code chapter 220-640 (Invasive species classifications), as amended by WSR 25-20-117 (effective November 1, 2025), and RCW 77.135.040",
+   "rule": "Washington Administrative Code chapter 220-640 (Invasive species classifications), as amended by WSR 25-20-117 (effective November 1, 2025), with emergency WAC 220-640-03000D (WSR 26-20-024, effective September 28, 2026) adding golden mussel to prohibited level 1; and RCW 77.135.040",
    "sources": [
     [
      "WAC chapter 220-640 (Washington Legislature)",
@@ -1156,6 +1156,10 @@
     [
      "WAC 220-640-100, Possession of prohibited species",
      "https://apps.leg.wa.gov/wac/default.aspx?cite=220-640-100"
+    ],
+    [
+     "WSR 26-20-024, emergency rule on golden mussels (Washington State Register)",
+     "https://lawfilesext.leg.wa.gov/law/wsr/2026/20/26-20-024.htm"
     ],
     [
      "RCW 77.135.040 (Washington Legislature)",
@@ -1244,10 +1248,10 @@
      "note": "Prohibited level 1."
     },
     {
-     "group": "Zebra and quagga mussels; mitten and green crabs",
-     "taxa": "Dreissena bugensis, D. polymorpha; Eriocheir (all); Carcinus maenas",
+     "group": "Zebra, quagga and golden mussels; mitten and green crabs",
+     "taxa": "Dreissena bugensis, D. polymorpha; Limnoperna fortunei; Eriocheir (all); Carcinus maenas",
      "status": "prohibited",
-     "note": "Prohibited level 1. Other Dreissena are level 3."
+     "note": "Prohibited level 1. Golden mussel is listed by emergency rule (WAC 220-640-03000D, effective September 28, 2026) while WDFW completes a permanent rule. Other Dreissena are level 3."
     },
     {
      "group": "Piranhas",
@@ -2448,7 +2452,7 @@
   "NC": {
    "name": "North Carolina",
    "url": "https://fishlegality.com/north-carolina/",
-   "rule": "15A NCAC 10C .0211 (Possession of Certain Fishes), as amended through 2021, with a 2026 amendment adding two mussels; and 15A NCAC 10B .0123 (Limitations on Certain Exotic Species), readopted August 1, 2022",
+   "rule": "15A NCAC 10C .0211 (Possession of Certain Fishes), as amended through August 1, 2021; and 15A NCAC 10B .0123 (Limitations on Certain Exotic Species), readopted August 1, 2022",
    "sources": [
     [
      "15A NCAC 10C .0211, Possession of certain fishes (Cornell LII)",
@@ -2461,6 +2465,10 @@
     [
      "NCWRC: Restricted species permit",
      "https://www.ncwildlife.gov/hunting/hunting-licenses/other-licenses-permits/restricted-species-permit"
+    ],
+    [
+     "NCWRC: 2026-2027 annual cycle rule proposals, Inland Fisheries (fiscal note, PDF)",
+     "https://www.ncwildlife.gov/media/4601/download"
     ]
    ],
    "species": {
@@ -2588,9 +2596,9 @@
     },
     {
      "group": "Mussels",
-     "taxa": "Dreissenidae (zebra and quagga); Asian pond mussel (Sinanodonta) and golden mussel (Limnoperna) under the 2026 amendment",
+     "taxa": "Dreissenidae (zebra and quagga), any species",
      "status": "prohibited",
-     "note": "Zebra mussels have arrived in moss ball shipments."
+     "note": "Zebra mussels have arrived in moss ball shipments. An amendment proposed in NCWRC's 2026-2027 rule cycle would add Asian pond mussels (Sinanodonta) and golden mussels (Limnoperna); it is not in effect yet."
     },
     {
      "group": "Clawed frogs, Cuban treefrog, greenhouse frog",
