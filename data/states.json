@@ -3553,11 +3553,11 @@
   "AL": {
    "name": "Alabama",
    "url": "https://fishlegality.com/alabama/",
-   "rule": "Ala. Admin. Code r. 220-2-.26 (Restrictions on possession, sale, importation and/or release of certain animals and fish), last amended effective October 14, 2024",
+   "rule": "Ala. Admin. Code r. 220-2-.26 (Restrictions on possession, sale, importation and/or release of certain animals and fish), last amended effective October 15, 2026",
    "sources": [
     [
      "Ala. Admin. Code r. 220-2-.26 (Alabama Administrative Code)",
-     "https://admincode.legislature.state.al.us/api/rule/220-2-.26"
+     "https://admincode.alaleg.gov/api/rule/220-2-.26"
     ],
     [
      "ADCNR: Prohibited animal regulation",
@@ -3599,15 +3599,15 @@
     },
     "crayfish": {
      "status": "not-listed",
-     "note": "Not named; only federally injurious crustaceans are covered."
+     "note": "Dwarf crayfish are not named. Since October 15, 2026, rusty and virile crayfish and all Cherax are banned, along with federally injurious crayfish."
     },
     "redclaw": {
-     "status": "not-listed",
-     "note": "Not named; only the yabby (Cherax destructor) is federally injurious."
+     "status": "prohibited",
+     "note": "All Cherax, including redclaw, are banned since October 15, 2026."
     },
     "mystery-snail": {
-     "status": "not-listed",
-     "note": "Not named; the only snail listed is the giant African land snail."
+     "status": "prohibited",
+     "note": "All Pomacea apple snails, which include the aquarium mystery snail, are banned since October 15, 2026."
     },
     "tilapia": {
      "status": "not-listed",
@@ -3619,7 +3619,7 @@
     },
     "electric-eel": {
      "status": "not-listed",
-     "note": "Not named; the eel clause covers Anguillidae only."
+     "note": "Not named; the eel clause covers Anguillidae and Synbranchidae, and the electric eel is in neither."
     },
     "axolotl": {
      "status": "not-listed",
@@ -3661,15 +3661,45 @@
     },
     {
      "group": "Carps and other Eurasian fish",
-     "taxa": "Black carp; mud carp (Cirrhinus); Prussian and crucian carp; rudd, roach and hybrids; Eurasian minnow; zander; European perch; wels catfish; Amur sleeper; non-native sturgeons and Anguillidae eels",
+     "taxa": "Black carp; mud carp (Cirrhinus); Prussian and crucian carp; rudd, roach and hybrids; Eurasian minnow; zander; European perch; wels catfish; Amur sleeper; non-native sturgeons",
      "status": "prohibited",
      "note": ""
+    },
+    {
+     "group": "Apple snails",
+     "taxa": "Genus Pomacea, any species",
+     "status": "prohibited",
+     "note": "Added effective October 15, 2026. Includes the aquarium mystery snail."
+    },
+    {
+     "group": "Australian crayfish",
+     "taxa": "Genus Cherax, any species",
+     "status": "prohibited",
+     "note": "Added effective October 15, 2026. Includes redclaw."
+    },
+    {
+     "group": "Swamp eels and freshwater eels",
+     "taxa": "Non-native species of families Synbranchidae and Anguillidae",
+     "status": "prohibited",
+     "note": "Synbranchidae (Asian swamp eel) added effective October 15, 2026."
+    },
+    {
+     "group": "Red shiner and listed crayfish",
+     "taxa": "Red shiner (Cyprinella lutrensis); rusty crayfish (Faxonius rusticus); virile crayfish (Faxonius virilis)",
+     "status": "prohibited",
+     "note": "Added effective October 15, 2026."
+    },
+    {
+     "group": "Clams and mussels",
+     "taxa": "Asian clam (Corbicula fluminea); zebra mussel (Dreissena polymorpha)",
+     "status": "prohibited",
+     "note": "Added effective October 15, 2026."
     },
     {
      "group": "Giant African land snail",
      "taxa": "Lissachatina (Achatina) fulica",
      "status": "prohibited",
-     "note": "The only snail named."
+     "note": ""
     },
     {
      "group": "Federally injurious wildlife",
@@ -3688,7 +3718,7 @@
   "MS": {
    "name": "Mississippi",
    "url": "https://fishlegality.com/mississippi/",
-   "rule": "40 Miss. Admin. Code Pt. 3, R. 1.1 (Prohibited or invasive species), copy current through December 10, 2024; and 2 Miss. Admin. Code Pt. 1, Subpt. 4, Ch. 11, R. 104 (Prohibited species, aquaculture guidelines), amended October 20, 2024",
+   "rule": "40 Miss. Admin. Code Pt. 3, R. 1.1 (Prohibited or invasive species), copy current through December 10, 2024; and 2 Miss. Admin. Code Pt. 1, Subpt. 4, Ch. 11, R. 104 (Prohibited species, aquaculture guidelines), amended October 20, 2024; and 2 Miss. Admin. Code Pt. 1, Subpt. 3, Ch. 1, R. 134 (Applesnail regulation), adopted January 22, 2002",
    "sources": [
     [
      "40 Miss. Admin. Code Pt. 3, R. 1.1 (Mississippi Administrative Code)",
@@ -3697,6 +3727,10 @@
     [
      "2 Miss. Code R. 1-4-11-104, Prohibited species (Cornell LII)",
      "https://www.law.cornell.edu/regulations/mississippi/2-Miss-Code-R-SS-1-4-11-104"
+    ],
+    [
+     "2 Miss. Code R. 1-3-01-134, Applesnail regulation (Cornell LII)",
+     "https://www.law.cornell.edu/regulations/mississippi/2-Miss-Code-R-SS-1-3-01-134"
     ],
     [
      "MDWFP: Aquatic nuisance species",
@@ -3737,8 +3771,8 @@
      "note": "Not named; only Cherax destructor is listed."
     },
     "mystery-snail": {
-     "status": "not-listed",
-     "note": "Not named."
+     "status": "gray",
+     "note": "Mystery snails are apple snails (Ampullariidae). MDAC's applesnail quarantine bans moving live ones into or within Mississippi, so buying or shipping one is barred; the rule doesn't separately address keeping one you already have. Ask MDAC."
     },
     "tilapia": {
      "status": "not-listed",
@@ -3837,6 +3871,12 @@
      "taxa": "Yabby (Cherax destructor); Tasmanian giant crayfish (Astacopsis); zebra mussel",
      "status": "prohibited",
      "note": "Redclaw is not named."
+    },
+    {
+     "group": "Apple snails",
+     "taxa": "Family Ampullariidae, all",
+     "status": "gray",
+     "note": "MDAC applesnail quarantine (2002): moving live apple snails into or within Mississippi is prohibited. Possession isn't addressed separately."
     }
    ]
   },
