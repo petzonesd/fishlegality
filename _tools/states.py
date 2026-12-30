@@ -951,7 +951,7 @@ STATES = {
         },
     ),
     "KY": dict(
-        name="Kentucky", slug="kentucky", agency="Kentucky Department of Fish and Wildlife Resources (KDFWR)", checked="2026-12-21",
+        name="Kentucky", slug="kentucky", agency="Kentucky Department of Fish and Wildlife Resources (KDFWR)", checked="2026-12-30",
         rule="301 KAR 1:122 (Importation, possession, and prohibited aquatic species), effective November 16, 2023; and 301 KAR 2:082 (Transportation and holding of exotic wildlife), effective November 6, 2025",
         sources=[("301 KAR 1:122 (Kentucky Legislature)", "https://apps.legislature.ky.gov/law/kar/titles/301/001/122/"),
                  ("301 KAR 1:122 (Cornell LII)", "https://www.law.cornell.edu/regulations/kentucky/301-KAR-1-122"),
@@ -989,7 +989,7 @@ STATES = {
         },
     ),
     "IN": dict(
-        name="Indiana", slug="indiana", agency="Indiana Department of Natural Resources (DNR) and Natural Resources Commission", checked="2026-12-21",
+        name="Indiana", slug="indiana", agency="Indiana Department of Natural Resources (DNR) and Natural Resources Commission", checked="2026-12-30",
         rule="312 IAC 9-6-7 (Exotic fish), readopted 2019, with definitions in 312 IAC 9-6-1; 312 IAC 9-9 (Invertebrates); 312 IAC 9-10-15 (Fish importation permit)",
         sources=[("312 IAC 9-6-7, Exotic fish (Cornell LII)", "https://www.law.cornell.edu/regulations/indiana/312-IAC-9-6-7"),
                  ("312 IAC 9-6-1, Definitions (Cornell LII)", "https://www.law.cornell.edu/regulations/indiana/312-IAC-9-6-1"),
@@ -1063,7 +1063,7 @@ STATES = {
         },
     ),
     "MN": dict(
-        name="Minnesota", slug="minnesota", agency="Minnesota Department of Natural Resources (DNR)", checked="2026-12-21",
+        name="Minnesota", slug="minnesota", agency="Minnesota Department of Natural Resources (DNR)", checked="2026-12-30",
         rule="Minn. Stat. ch. 84D; Minn. R. 6216.0250 (Prohibited invasive species, amended July 1, 2024), 6216.0260 (Regulated invasive species) and 6216.0270 (Unregulated nonnative species); Minn. R. 6259.1000 subp. 4 (crayfish importation)",
         sources=[("Minn. R. 6216.0250, Prohibited invasive species (Revisor)", "https://www.revisor.mn.gov/rules/6216.0250/"),
                  ("Minn. R. 6216.0260, Regulated invasive species (Revisor)", "https://www.revisor.mn.gov/rules/6216.0260/"),
@@ -1102,7 +1102,7 @@ STATES = {
         },
     ),
     "MO": dict(
-        name="Missouri", slug="missouri", agency="Missouri Department of Conservation (MDC)", checked="2026-12-21",
+        name="Missouri", slug="missouri", agency="Missouri Department of Conservation (MDC)", checked="2026-12-30",
         rule="Wildlife Code of Missouri: 3 CSR 10-4.117 (Prohibited Species), amended effective August 30, 2024; and 3 CSR 10-9.110 (General Prohibition; Applications), amended effective August 30, 2021. Amendments to both were proposed in the Missouri Register on December 1, 2026 and were not yet in effect when checked.",
         sources=[("3 CSR 10-4 (Missouri Secretary of State, PDF)", "https://www.sos.mo.gov/cmsimages/adrules/csr/current/3csr/3c10-4.pdf"),
                  ("3 CSR 10-9 (Missouri Secretary of State, PDF)", "https://www.sos.mo.gov/cmsimages/adrules/csr/current/3csr/3c10-9.pdf"),
@@ -1112,7 +1112,7 @@ STATES = {
         groups=[
             ("Snakeheads", "Genera Channa and Parachanna (and their old synonyms)", "prohibited", ""),
             ("Walking catfishes", "Family Clariidae, all", "prohibited", ""),
-            ("Other fish", "Black carp; round goby; tubenose goby; and other listed carps", "prohibited", ""),
+            ("Other fish", "Black carp (Mylopharyngodon piceus); round goby; tubenose goby (Proterorhinus semilunaris)", "prohibited", ""),
             ("Crayfish", "All Cherax (redclaw, yabby and others); electric blue crayfish (Procambarus alleni); marbled crayfish (Procambarus virginalis); rusty crayfish (Faxonius rusticus)", "prohibited", ""),
             ("Snails, mussels and crabs", "Mystery snails of the genus Cipangopaludina; New Zealand mud snail; zebra and quagga mussels; mitten crabs (Eriocheir)", "prohibited", "A pending amendment would add Sinanodonta and Limnoperna mussels. Apple snails (Pomacea) are not named."),
             ("Other crayfish", "Live crayfish not on the banned list", "gray", "May be imported, bought or sold only for human consumption, research, or food for zoo or institution animals; aquarium sale is not a listed purpose."),
@@ -1137,7 +1137,7 @@ STATES = {
         },
     ),
     "AR": dict(
-        name="Arkansas", slug="arkansas", agency="Arkansas Game and Fish Commission (AGFC)", checked="2026-12-22",
+        name="Arkansas", slug="arkansas", agency="Arkansas Game and Fish Commission (AGFC)", checked="2026-12-30",
         rule="AGFC Code 26.13 (Certain Exotic Aquatic Species Prohibited) and Addendum J1.04 (Prohibited Exotic Aquatic Species List: Fish, Crustaceans and Mollusks), effective January 1, 2025",
         sources=[("AGFC: Prohibited species list (J1.04)", "https://apps.agfc.com/regulations/detail/d63d9879-b9f3-4697-bec3-9af23f49479a"),
                  ("AGFC Code 26.13 (PDF)", "https://agfc-omnibus.s3.amazonaws.com/eregs/regulation_pdfs/small/agfc_regulation_26.13_small.pdf"),
@@ -1179,7 +1179,7 @@ STATES = {
         },
     ),
     "KS": dict(
-        name="Kansas", slug="kansas", agency="Kansas Department of Wildlife and Parks (KDWP)", checked="2026-12-22",
+        name="Kansas", slug="kansas", agency="Kansas Department of Wildlife and Parks (KDWP)", checked="2026-12-30",
         rule="K.A.R. 115-18-10 (Importation and possession of certain wildlife; prohibition, permit requirement and restrictions), as amended September 15, 2023; no later amendment appeared in the Kansas Register index through May 2026. K.A.R. 115-20-3 covers other exotic wildlife.",
         sources=[("Kansas Register, Aug. 31, 2023 (K.A.R. 115-18-10 as amended)", "https://sos.ks.gov/publications/Register/Volume-42/Issues/Issue-35/08-31-23-51444.html"),
                  ("K.A.R. 115-18-10 (Justia)", "https://regulations.justia.com/states/kansas/agency-115/article-18/section-115-18-10"),
@@ -1249,7 +1249,7 @@ STATES = {
         },
     ),
     "IA": dict(
-        name="Iowa", slug="iowa", agency="Iowa Department of Natural Resources (DNR)", checked="2026-12-22",
+        name="Iowa", slug="iowa", agency="Iowa Department of Natural Resources (DNR)", checked="2026-12-30",
         rule="Iowa Administrative Code 571, Chapter 90 (Aquatic Invasive Species), rules 90.2 and 90.3, as amended by ARC 0278D effective June 17, 2026; implements Iowa Code § 456A.37",
         sources=[("571 IAC ch. 90 (Iowa Legislature, PDF)", "https://www.legis.iowa.gov/docs/iac/chapter/05-27-2026.571.90.pdf"),
                  ("571 IAC 90.2, Aquatic invasive species (PDF)", "https://www.legis.iowa.gov/docs/iac/rule/05-13-2026.571.90.2.pdf"),
