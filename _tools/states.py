@@ -1214,7 +1214,7 @@ STATES = {
         },
     ),
     "NE": dict(
-        name="Nebraska", slug="nebraska", agency="Nebraska Game and Parks Commission", checked="2026-12-22",
+        name="Nebraska", slug="nebraska", agency="Nebraska Game and Parks Commission", checked="2026-12-31",
         rule="163 Neb. Admin. Code ch. 2, § 012 (Aquatic Invasive Species Regulations), amended effective March 17, 2025; Neb. Rev. Stat. §§ 37-524.02, 37-548 and 37-549",
         sources=[("163 NAC ch. 2, § 012 (Cornell LII)", "https://law.cornell.edu/regulations/nebraska/163-Neb-Admin-Code-ch-2-SS-012"),
                  ("Neb. Rev. Stat. 37-524.02", "https://nebraskalegislature.gov/laws/statutes.php?statute=37-524.02"),
@@ -1282,7 +1282,7 @@ STATES = {
         },
     ),
     "SC": dict(
-        name="South Carolina", slug="south-carolina", agency="South Carolina Department of Natural Resources (SCDNR)", checked="2026-12-22",
+        name="South Carolina", slug="south-carolina", agency="South Carolina Department of Natural Resources (SCDNR)", checked="2026-12-31",
         rule="S.C. Code § 50-13-1630 (importing, possessing or selling certain fish unlawful), last amended by 2016 Act No. 169; and S.C. Code Title 50, Chapter 16 (Importation of Wildlife)",
         sources=[("S.C. Code Title 50, Chapter 13 (SC Legislature, 2024 Code)", "https://www.scstatehouse.gov/Archives/CodeofLaws2024/t50c013.php"),
                  ("S.C. Code Title 50, Chapter 16 (SC Legislature)", "https://scstatehouse.gov/code/t50c016.php"),
@@ -1318,7 +1318,7 @@ STATES = {
         },
     ),
     "MD": dict(
-        name="Maryland", slug="maryland", agency="Maryland Department of Natural Resources (DNR), Fishing and Boating Services", checked="2026-12-23",
+        name="Maryland", slug="maryland", agency="Maryland Department of Natural Resources (DNR), Fishing and Boating Services", checked="2026-12-31",
         rule="COMAR 08.02.19 (Nuisance and Prohibited Species): .04 Classification of Nonnative Aquatic Organisms and .06 Snakehead Prohibitions",
         sources=[("COMAR 08.02.19.04 (Maryland Division of State Documents)", "https://regs.maryland.gov/us/md/exec/comar/08.02.19.04"),
                  ("COMAR 08.02.19.06 (Maryland Division of State Documents)", "https://regs.maryland.gov/us/md/exec/comar/08.02.19.06"),
@@ -1356,8 +1356,8 @@ STATES = {
         },
     ),
     "DE": dict(
-        name="Delaware", slug="delaware", agency="Delaware Department of Natural Resources and Environmental Control (DNREC), Division of Fish and Wildlife", checked="2026-12-23",
-        rule="7 Del. Admin. Code 3545 (Invasive Finfish), effective June 11, 2013, and 7 Del. Admin. Code 3308 (Fish Stocking Practices) §2.0",
+        name="Delaware", slug="delaware", agency="Delaware Department of Natural Resources and Environmental Control (DNREC), Division of Fish and Wildlife", checked="2026-12-31",
+        rule="7 Del. Admin. Code 3545 (Invasive Finfish), 17 DE Reg. 7 (July 1, 2013), and 7 Del. Admin. Code 3308 (Fish Stocking Practices) §§ 1.0 and 2.0",
         sources=[("7 DE Admin. Code 3545 Invasive Finfish (Delaware Regulations)", "https://archive.regulations.delaware.gov/AdminCode/title7/3000/3500/3545.shtml"),
                  ("7 Del. Admin. Code 3308 (Cornell LII)", "https://www.law.cornell.edu/regulations/delaware/7-Del-Admin-Code-SS-3300-3308"),
                  ("DNREC: Snakeheads", "https://dnrec.delaware.gov/fish-wildlife/fishing/invasive-species/snakeheads"),
@@ -1390,7 +1390,7 @@ STATES = {
         },
     ),
     "CT": dict(
-        name="Connecticut", slug="connecticut", agency="Connecticut Department of Energy and Environmental Protection (DEEP)", checked="2026-12-23",
+        name="Connecticut", slug="connecticut", agency="Connecticut Department of Energy and Environmental Protection (DEEP)", checked="2026-12-31",
         rule="Regs. Conn. State Agencies § 26-55-1 (importation, transportation or liberation of live fish), last amended March 6, 2015; Conn. Gen. Stat. §§ 26-55 and 26-114a",
         sources=[("Regs. Conn. State Agencies § 26-55-1 (Cornell LII)", "https://www.law.cornell.edu/regulations/connecticut/Regs-Conn-State-Agencies-SS-26-55-1"),
                  ("Conn. Gen. Stat. Chapter 490, incl. §§ 26-55 and 26-114a (CT General Assembly)", "https://cga.ct.gov/current/pub/chap_490.htm"),
@@ -1427,7 +1427,7 @@ STATES = {
         },
     ),
     "VT": dict(
-        name="Vermont", slug="vermont", agency="Vermont Fish and Wildlife Department", checked="2026-12-23",
+        name="Vermont", slug="vermont", agency="Vermont Fish and Wildlife Department", checked="2026-12-31",
         rule="10 V.S.A. App. § 121 (Rule establishing a list for prohibited, restricted and unrestricted fish species), effective Jan. 10, 2010, amended eff. Feb. 1, 2018; and Code Vt. R. 12-010-021 (importation and possession of wild animals, excluding fish)",
         sources=[("10 V.S.A. App. § 121 (Vermont Legislature)", "https://legislature.vermont.gov/statutes/section/10APPENDIX/002/00121"),
                  ("Code Vt. R. 12-010-077 fish species lists (Cornell LII)", "https://www.law.cornell.edu/regulations/vermont/12-077-Code-Vt-R-12-010-077-X"),
@@ -1465,7 +1465,7 @@ STATES = {
         },
     ),
     "NH": dict(
-        name="New Hampshire", slug="new-hampshire", agency="New Hampshire Fish and Game Department", checked="2026-12-23",
+        name="New Hampshire", slug="new-hampshire", agency="New Hampshire Fish and Game Department", checked="2026-12-31",
         rule="N.H. Admin. Rules Fis 800 (Importation, Possession and Use of All Wildlife), Fis 803 and Fis 804, readopted effective April 21, 2026",
         sources=[("N.H. Admin. Rules Chapter Fis 800 (NH General Court)", "https://gc.nh.gov/rules/state_agencies/fis800.html"),
                  ("Fis 804.03 Prohibited species (Justia)", "https://regulations.justia.com/states/new-hampshire/fis/chapter-fis-800/part-fis-804/section-fis-804-03")],
