@@ -4151,7 +4151,7 @@
   "WI": {
    "name": "Wisconsin",
    "url": "https://fishlegality.com/wisconsin/",
-   "rule": "Wis. Admin. Code ch. NR 40 (Invasive Species Identification, Classification and Control), Register April 2022 No. 796, especially NR 40.02, 40.04 and 40.05; revised by Natural Resources Board Order NH-08-25, effective January 1, 2027",
+   "rule": "Wis. Admin. Code ch. NR 40 (Invasive Species Identification, Classification and Control), Register April 2022 No. 796, especially NR 40.02, 40.04 and 40.05; as revised by Natural Resources Board Order NH-08-25, in effect since January 1, 2027",
    "sources": [
     [
      "Wis. Admin. Code ch. NR 40 (Wisconsin Legislature, PDF)",
@@ -4209,7 +4209,7 @@
     },
     "mystery-snail": {
      "status": "not-listed",
-     "note": "The mystery snail (Pomacea diffusa) is not named, but from January 1, 2027 the channeled and giant apple snails (P. canaliculata, P. maculata) are prohibited, so check the species before buying. Chinese and Japanese mystery snails are restricted: no sale or transport."
+     "note": "The mystery snail (Pomacea diffusa) is not named, but since January 1, 2027 the channeled and giant apple snails (P. canaliculata, P. maculata) are prohibited, so check the species before buying. Chinese and Japanese mystery snails are restricted: no sale or transport."
     },
     "tilapia": {
      "status": "gray",
@@ -4277,25 +4277,25 @@
      "group": "Asian swamp eels",
      "taxa": "Genus Monopterus",
      "status": "prohibited",
-     "note": "Listed by genus from January 1, 2027."
+     "note": "Listed by genus since January 1, 2027."
     },
     {
      "group": "Apple snails",
      "taxa": "Channeled apple snail (Pomacea canaliculata); giant apple snail (Pomacea maculata)",
      "status": "prohibited",
-     "note": "Newly prohibited from January 1, 2027. Other Pomacea, including the mystery snail usually sold as P. diffusa, are not named."
+     "note": "Prohibited since January 1, 2027. Other Pomacea, including the mystery snail usually sold as P. diffusa, are not named."
     },
     {
      "group": "Snails and other invertebrates",
-     "taxa": "Quagga and golden mussels; Chinese mitten crab; killer and bloody shrimp; fishhook water flea; from January 1, 2027 also the quilted melania (Tarebia granifera), gravel snail, dark falsemussel and Chinese pond mussel",
+     "taxa": "Quagga and golden mussels; Chinese mitten crab; killer and bloody shrimp; fishhook water flea; since January 1, 2027 also the quilted melania (Tarebia granifera), gravel snail, dark falsemussel and Chinese pond mussel",
      "status": "prohibited",
      "note": ""
     },
     {
-     "group": "Malaysian trumpet snail and others moving to restricted",
-     "taxa": "Malaysian trumpet snail (Melanoides tuberculata); faucet snail; New Zealand mud snail; Asian (golden) clam; spiny water flea",
-     "status": "prohibited",
-     "note": "Prohibited through December 31, 2026. From January 1, 2027 they are restricted: possession is allowed, but they may not be transported, sold, given away or released."
+     "group": "Malaysian trumpet snail and others moved to restricted",
+     "taxa": "Malaysian trumpet snail (Melanoides tuberculata); faucet snail; New Zealand mud snail; Asian (golden) clam (Corbicula fluminea); spiny water flea",
+     "status": "not-listed",
+     "note": "Restricted since January 1, 2027 (prohibited before then): possession is allowed, but they may not be transported, sold, given away or released."
     },
     {
      "group": "Mystery snails",
